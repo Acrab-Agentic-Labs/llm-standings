@@ -1,6 +1,257 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-11-29",
  "entries": [
+  {
+   "date": "2026-11-29",
+   "kind": "highlight",
+   "text": "New models: Sber's GigaChat 4 (708B total / 41B active, MIT-licensed weights) and GigaChat 4 37B (37B / 4B active, weights under a non-commercial license for individuals), both unveiled on 2026-11-26. Their scores so far are vendor-reported figures from the model cards (16 and 14 results)."
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "highlight",
+   "text": "Epoch AI recomputed its Capabilities Index and added five tracked models. Gemini 4 Neon enters at 171.79, between Claude Fable 5.2 (173.16) and GPT-6.2 Astra (171.64); GPT-6.2 Sol (162.63), Qwen4-Max (159.97) and Inkling 2 Mini (153.0) are also new."
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "highlight",
+   "text": "Epoch AI published model pages for Muse Ember (OTIS Mock AIME 99, Chess Puzzles 43, MirrorCode 40) and Inkling 2 Mini (GPQA Diamond 87, OTIS Mock AIME 93)."
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "highlight",
+   "text": "Vals.ai updated GPT-6.2 Astra on four boards dated 11-25: Vals Index 66.27 → 66.36, Tax Agent Bench 21.84 → 24.33, Finance Index 57.31 → 57.90, Legal Index 69.68 → 69.83."
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "highlight",
+   "text": "Design Arena: Qwen4-Max appears on the 3D board at 1429; Mistral Large 4 (open-weights release) rises on Game Dev from 1284 to 1308."
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "highlight",
+   "text": "OpenRouter weekly usage (data through 11-27): the same nine tracked models remain in the top 10; Kimi K3.1 Pro moves up to #7 (4.85T tokens) ahead of MiniMax M3.1 Flash (#8, 4.73T)."
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "highlight",
+   "text": "Reputation: Gemini 4 Neon now has 55 first-hand opinions on Hacker News, 75% positive; Claude Fable 5.2 has 229 (39% positive), including new reports about machine-learning research tasks."
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "summary",
+   "text": "This update: 45 new scores, 145 best-score changes"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "new_scores",
+   "text": "GigaChat 4 gets its first scores (16)"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "new_scores",
+   "text": "GigaChat 4 37B gets its first scores (14)"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "new_scores",
+   "text": "Ling 3.2 Flash gets its first scores (1)"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "chg",
+   "text": "Hy4 flash · OpenRouter weekly tokens: 32.1 → 38.7"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "chg",
+   "text": "DeepSeek V4.1 Flash · OpenRouter weekly tokens: 73.7 → 83.1"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "chg",
+   "text": "GPT-6.2 Astra · Vals Tax Agent Bench: 21.84 → 24.33"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "chg",
+   "text": "Kimi K3.1 Pro · OpenRouter weekly tokens: 4.37 → 4.85"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "chg",
+   "text": "GLM-5.3 · OpenRouter weekly tokens: 3.85 → 4.16"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "chg",
+   "text": "GPT-6 Luna · OpenRouter weekly tokens: 7.82 → 7.42"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "chg",
+   "text": "Mistral Large 4 · Design Arena · Game Dev: 1284 → 1308"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "chg",
+   "text": "Claude Opus 5.5 · OpenRouter weekly tokens: 6.46 → 6.36"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "chg",
+   "text": "GPT-6.2 Astra · Vals Finance Index: 57.31 → 57.9"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "chg",
+   "text": "GPT-5.6 Sol · Design Arena · Blender 3D (agents): 1103 → 1114"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "chg",
+   "text": "Beam 1.0 · Design Arena · 3D Design: 1107 → 1097"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "chg",
+   "text": "Muse Glimmer · Design Arena · 3D Design: 1043 → 1034"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "new_source",
+   "text": "New source: Sber - GigaChat 4 37B-A4B model card (Hugging Face)",
+   "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "new_source",
+   "text": "New source: Sber - GigaChat 4 708B-A41B model card (Hugging Face)",
+   "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "new_model",
+   "text": "New model: GigaChat 4 37B (Sber)",
+   "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "new_model",
+   "text": "New model: GigaChat 4 (Sber)",
+   "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "highlight",
+   "text": "New model: Raon-1 mini (KRAFTON), the final release after the October preview, with open weights under Apache-2.0 (28.8B total / 4.3B active parameters, 262,144-token context). Its 13 results so far are reported by KRAFTON on the model card, e.g. 82.7 on MMLU Pro and 86.0 on GPQA Diamond. Raon-1 mini preview moves to the previous generation."
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "highlight",
+   "text": "SemiAnalysis GDPx now shows results for GPT-6.2 Astra, GPT-6.2 Sol, Gemini 4 Neon, Qwen4-Max and Kimi K3.1 Pro. GPT-6.2 Astra leads at 19.3% ($46.76 per task), ahead of Claude Fable 5.2 (16.4%) and Claude Opus 5.5 (11.9%)."
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "highlight",
+   "text": "Artificial Analysis adds ERNIE 5.5 Flash Preview to its Intelligence Index at 31 ($1.14 per task) and lists Gemma 4 26B A4B (reasoning) at 4. Its cost per task changed for eight models with unchanged index values, e.g. Gemini 4 Argon (high) from $9.95 to $7.06."
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "highlight",
+   "text": "Epoch AI publishes its first results for Qwen4-Max: 94 on GPQA Diamond, 79 on FrontierMath tiers 1-3 and 54 on Tier 4. Scale Labs updated its HLE Diamond leaderboard: Claude Opus 5.5 is listed at 53.2 and GLM 5.3 at 18.0."
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "highlight",
+   "text": "Arena's Vision board (snapshot 2026-11-25) adds Inkling 2 Small at 1222.4 and Inkling 2 Mini at 1172.1."
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "highlight",
+   "text": "Reputation: Gemini 4 Neon now has 38 first-hand opinions, 80% positive. GPT-6.2 Sol reaches 29 opinions and GPT-6.2 Astra 39, both mostly negative (35% and 37% positive); users report tasks stopped early and instructions not followed, while others praise their mathematics and cost."
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "summary",
+   "text": "This update: 49 new scores, 146 best-score changes"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "new_scores",
+   "text": "Raon-1 mini gets its first scores (13)"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "chg",
+   "text": "ERNIE 5.5 Flash Preview · Terminal-Bench-Science 0.1: 21 → 13.3"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "chg",
+   "text": "Hy4 flash · OpenRouter weekly tokens: 23.5 → 32.1"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "chg",
+   "text": "DeepSeek V4.1 Flash · OpenRouter weekly tokens: 66.8 → 73.7"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "chg",
+   "text": "Mistral Large 4 · Design Arena · Game Dev: 1189 → 1284"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "chg",
+   "text": "Kimi K3.1 Pro · OpenRouter weekly tokens: 4.07 → 4.37"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "chg",
+   "text": "GLM-5.3 · OpenRouter weekly tokens: 3.59 → 3.85"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "chg",
+   "text": "MiniMax M3.1 Flash · OpenRouter weekly tokens: 4.45 → 4.73"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "chg",
+   "text": "Nemotron 3 Ultra 550B-A55B · OpenRouter weekly tokens: 4 → 4.25"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "chg",
+   "text": "GPT-6 Luna · OpenRouter weekly tokens: 8.34 → 7.82"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "chg",
+   "text": "Claude Opus 5.5 · OpenRouter weekly tokens: 6.61 → 6.46"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "chg",
+   "text": "GLM-5.3 Flash · OpenRouter weekly tokens: 12.9 → 13.1"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "chg",
+   "text": "Gemini 4 Neon · Design Arena · Website: 1357 → 1339"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "new_source",
+   "text": "New source: KRAFTON - Raon-1 mini model card (Hugging Face)",
+   "url": "https://huggingface.co/KRAFTON/Raon-1-mini"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "new_model",
+   "text": "New model: Raon-1 mini (KRAFTON)",
+   "url": "https://huggingface.co/KRAFTON/Raon-1-mini"
+  },
   {
    "date": "2026-11-25",
    "kind": "highlight",
@@ -1859,265 +2110,6 @@
    "date": "2026-11-02",
    "kind": "new_scores",
    "text": "Nanbeige4.3-33B gets its first scores (20)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "new_source",
-   "text": "New source: Nanbeige4.3-33B model card (Hugging Face)",
-   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-33B"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "new_source",
-   "text": "New source: CWE-bench v1 (Collinear AI)",
-   "url": "https://cwe-bench.com"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "new_source",
-   "text": "New source: Google – Introducing Gemini 4 Carbon",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "new_source",
-   "text": "New source: Mistral – Mistral Large 4 (Le Chonk) is now open weight",
-   "url": "https://mistral.ai/news/mistral-large-4-oss/"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "status",
-   "text": "Inkling Small now open weights",
-   "url": "https://huggingface.co/thinkingmachines/Inkling-Small"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "status",
-   "text": "Inkling now open weights",
-   "url": "https://huggingface.co/thinkingmachines/Inkling"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "status",
-   "text": "Mistral Large 4 now open weights",
-   "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "highlight",
-   "text": "Artificial Analysis Intelligence Index upgraded to v5.0 (9 evals, not comparable with v4.3.2): Opus 5.5 max 58 · GPT-6 Astra max 57 · GPT-6.1 Sol max 55 · Sonnet 5.5 max 54; v4.3.2 frozen",
-   "url": "https://artificialanalysis.ai/leaderboards/models"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "highlight",
-   "text": "GPT-6.1 Terra (released 10-26) enters the boards: Vals Vibe Code 84.0 · Terminal-Bench 4.0 49.5 · AA v5 51"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "highlight",
-   "text": "New models: Mercury 3 (Inception diffusion LLM) · Recursive Flint (40B code) · Solar Mini 4 · K2 Horizon 375B · North Mini Code · Gemma 4 12B"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "highlight",
-   "text": "New board: AA Code2Video (video generated via code)",
-   "url": "https://artificialanalysis.ai"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "highlight",
-   "text": "Reputation filled in for 21 models: Qwen3.8 Flash-Next n=45 · GLM-5.3 Flash n=20 · Qwen3.8 27B n=57 ...; OpenRouter weekly: Hy4 preview enters top 10 for the first time (#5)"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "highlight",
-   "text": "Fix: original \"Muse Spark\" and non-Pro \"MiMo V2.5\" no longer mis-mapped to 1.3 / V2.5-Pro (7 entries removed)"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "summary",
-   "text": "This update: 845 new scores, 39 best-score changes"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "new_bench",
-   "text": "New benchmark: Artificial Analysis Intelligence Index v5.0 (37 models)"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "new_bench",
-   "text": "New benchmark: AA-Omniscience Index v1.1 (26 models)"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "new_bench",
-   "text": "New benchmark: Code2Video-AA (27 models)"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "new_bench",
-   "text": "New benchmark: CritPt v2 (Hard Subset) (27 models)"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "new_bench",
-   "text": "New benchmark: FrontierCode 2.0 (26 models)"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "new_scores",
-   "text": "Gemma 4 12B gets its first scores (2)"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "new_scores",
-   "text": "K2 Horizon 375B A23B gets its first scores (2)"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "new_scores",
-   "text": "Mercury 3 gets its first scores (8)"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "new_scores",
-   "text": "North Mini Code gets its first scores (1)"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "new_scores",
-   "text": "Solar Mini 4 gets its first scores (1)"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "chg",
-   "text": "Muse Wonder · Harvey Legal Agent Benchmark (LAB): 10 → 23.75"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "chg",
-   "text": "Muse Wonder Full · Harvey Legal Agent Benchmark (LAB): 13.1 → 23.33"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "chg",
-   "text": "DeepSeek V4 Pro · Humanity's Last Exam (Diamond): 13.4 → 20"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "chg",
-   "text": "Claude Sonnet 5.5 · Humanity's Last Exam (Diamond): 37.5 → 53"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "chg",
-   "text": "Gemini 4 Argon · Harvey Legal Agent Benchmark (LAB): 19.6 → 27.08"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "chg",
-   "text": "Muse Spark 1.3 · Humanity's Last Exam (Diamond): 25.4 → 34"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "chg",
-   "text": "Muse Spark 1.3 · Terminal-Bench 4.0: 24.75 → 33"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "chg",
-   "text": "Claude Opus 5.5 · Humanity's Last Exam (Diamond): 55 → 68"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "chg",
-   "text": "Kimi K3 · Humanity's Last Exam (Diamond): 22.2 → 27"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "chg",
-   "text": "Gemini 3.8 Flash · Harvey Legal Agent Benchmark (LAB): 10 → 12.08"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "chg",
-   "text": "Claude Fable 5.1 · Humanity's Last Exam (Diamond): 51.3 → 60"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "chg",
-   "text": "Grok 4.7 · GDP.pdf (Surge AI): 20 → 23"
-  },
-  {
-   "date": "2026-10-27",
-   "kind": "summary",
-   "text": "Small and mid-size models filled in: 20 new models, 1081 scores; parameter counts labeled for all open-weights models"
-  },
-  {
-   "date": "2026-10-27",
-   "kind": "summary",
-   "text": "Initial data: 76 models · 3157 scores · 120 sources"
-  },
-  {
-   "date": "2026-10-26",
-   "kind": "new_model",
-   "text": "New model: GPT-6.1 Terra",
-   "url": "https://openai.com/index/introducing-gpt-6-1-terra/"
-  },
-  {
-   "date": "2026-10-23",
-   "kind": "new_model",
-   "text": "New model: Kimi K3.1 Pro",
-   "url": "https://platform.kimi.com/docs/guide/kimi-k3-1-pro-quickstart"
-  },
-  {
-   "date": "2026-10-19",
-   "kind": "new_model",
-   "text": "New model: MiniMax M3.1 Flash",
-   "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
-  },
-  {
-   "date": "2026-10-17",
-   "kind": "new_model",
-   "text": "New model: DeepSeek V4.1 Flash",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-  },
-  {
-   "date": "2026-10-15",
-   "kind": "new_model",
-   "text": "New model: Muse Spark Open",
-   "url": "https://dev.meta.ai/models/muse-spark-open"
-  },
-  {
-   "date": "2026-10-15",
-   "kind": "new_model",
-   "text": "New model: Nemotron 3.5 Super VL",
-   "url": "https://huggingface.co/nvidia"
-  },
-  {
-   "date": "2026-10-12",
-   "kind": "new_model",
-   "text": "New model: Muse Wonder",
-   "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/"
-  },
-  {
-   "date": "2026-10-12",
-   "kind": "new_model",
-   "text": "New model: Muse Wonder Full",
-   "url": "https://research.meta.ai/blog/muse-wonder"
-  },
-  {
-   "date": "2026-10-08",
-   "kind": "new_model",
-   "text": "New model: Step 5 Preview",
-   "url": "https://github.com/stepfun-ai/Step-5-Preview"
-  },
-  {
-   "date": "2026-10-07",
-   "kind": "new_model",
-   "text": "New model: Claude Haiku 5.5",
-   "url": "https://www.anthropic.com/claude-haiku-5-5"
   }
  ]
 }
