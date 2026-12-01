@@ -1,6 +1,117 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "entries": [
+  {
+   "date": "2026-12-01",
+   "kind": "highlight",
+   "text": "New model: StepFun's Step 5, released 2026-11-30 as the production successor of Step 5 Preview (which moves to the previous generation). StepFun lists a 1M-token context and $1.00 / $2.70 per 1M input / output tokens; weights are not published. Artificial Analysis scores it 40 on its Intelligence Index (Step 5 Preview: 29), and Plotly's data-analytics benchmark gives it 38 of 43."
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "highlight",
+   "text": "Price change: Gemini 4 Argon and Gemini 4 Carbon now list at $4 / $20 per 1M input / output tokens. Google Cloud's pricing page shows the introductory $2 / $10 price ending on 2026-11-30."
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "highlight",
+   "text": "Scale Labs' HLE Diamond leaderboard re-scored Muse Wonder at 34.4 (previously 37.3) and added Inkling 2 Small (23.0) and Mistral Large 4 (12.3). Gemini 4 Hydrogen enters Scale's Remote Labor Index at 15.0."
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "highlight",
+   "text": "Epoch AI's model page for GPT-6.2 Sol now lists results, including GPQA Diamond 96, OTIS Mock AIME 100 and MirrorCode 70."
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "highlight",
+   "text": "Vectara's hallucination leaderboard (dated 2026-11-30) adds Qwen3.6 27B (9.9% hallucination rate) and Mistral Small 4 (9.5%)."
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "highlight",
+   "text": "Design Arena: GPT-6.2 Astra rises to 1436 on 3D Design (from 1425), and most models on the preliminary Blender board gained 10 to 16 points."
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "highlight",
+   "text": "OpenRouter (usage through 2026-11-29): DeepSeek V4.1 Flash stays first at 100T weekly tokens; Hy4 flash stays second (26.6T, down from 38.7T); MiniMax M3.1 Flash and Kimi K3.1 Pro swap places at #7 and #8."
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "summary",
+   "text": "This update: 29 new scores, 56 best-score changes"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "new_scores",
+   "text": "Step 5 gets its first scores (11)"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "chg",
+   "text": "Hy4 flash · OpenRouter weekly tokens: 38.7 → 26.6"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "chg",
+   "text": "DeepSeek V4.1 Flash · OpenRouter weekly tokens: 83.1 → 100"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "chg",
+   "text": "GLM-5.3 Flash · OpenRouter weekly tokens: 13.2 → 12"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "chg",
+   "text": "GLM-5.3 · OpenRouter weekly tokens: 4.16 → 4.37"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "chg",
+   "text": "Mistral Large 4 · Design Arena · 3D Design: 1223 → 1271"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "chg",
+   "text": "Claude Opus 5.5 · OpenRouter weekly tokens: 6.36 → 6.55"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "chg",
+   "text": "Kimi K3.1 Pro · OpenRouter weekly tokens: 4.85 → 4.71"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "chg",
+   "text": "MiniMax M3 · Design Arena · Blender 3D (agents): 1073 → 1089"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "chg",
+   "text": "Nemotron 3 Ultra 550B-A55B · OpenRouter weekly tokens: 4.27 → 4.33"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "chg",
+   "text": "Beam 1.0 · Design Arena · 3D Design: 1097 → 1112"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "chg",
+   "text": "Gemini 4 Argon · Design Arena · Blender 3D (agents): 1334 → 1348"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "chg",
+   "text": "GPT-6.1 Sol · Design Arena · Blender 3D (agents): 1341 → 1355"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "new_model",
+   "text": "New model: Step 5 (StepFun)",
+   "url": "https://platform.stepfun.ai/docs/en/guides/models/step-5"
+  },
   {
    "date": "2026-11-29",
    "kind": "highlight",
@@ -1999,117 +2110,6 @@
    "kind": "new_source",
    "text": "New source: GDPx (SemiAnalysis)",
    "url": "https://gdpx.semianalysis.com/"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "new_model",
-   "text": "New model: LongCat-2.5 (Meituan)",
-   "url": "https://longcat.ai/blog/longcat-2.5/"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "highlight",
-   "text": "Google releases Gemini 4 Carbon (10-28, restricted release): #1 on AA v5 (59) · #1 Arena text (1527.5) · #2 Vals Index (70.4) · Vals TB4 63.1"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "highlight",
-   "text": "Mistral Large 4 GA on 10-29 with open weights (1T-A52B), API cut to $0.70/$2.10; TB4 from 28 (preview) → 41"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "highlight",
-   "text": "AA v5 coverage expanded: GLM-5.3 Flash 28 · Mistral Large 4 high 26 · Qwen3.8 27B medium 17 · Mistral Small 4 4; Gemini 4 Argon cost per task doubled (at new pricing)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "highlight",
-   "text": "Epoch ECI refit: GPT-6 Astra 169.1 rises to #1, Opus 5.5 168.4; GPT-6.1 Terra 168.1 debuts"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "highlight",
-   "text": "Kimi K3.1 Pro enters the EQ-Bench Creative Writing board for the first time at #2 (2172.6); Design Arena adds 141 entries (GPT-6.1 Terra, Beam, Mercury 3, etc.)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "highlight",
-   "text": "New source: CWE-bench v1 (Collinear, vulnerability repair) · New model: Nanbeige4.3-33B (33B dense, open weights)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "highlight",
-   "text": "Reputation: Opus 5.5 sample 60→171 (10-29 Ask HN thread about a perceived quality drop, unconfirmed) · Argon 56→92 (main complaint: quota drains fast) · Mistral Large 4 9→20; ranking now adjusted for sample size"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "highlight",
-   "text": "Correction: Inkling / Inkling Small have been open weights since July; Vals SAGE upgraded to v1.1 (methodology change, scores not comparable with v1)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "highlight",
-   "text": "OpenRouter weekly: DeepSeek V4.1 Flash #1 at 47.8T; Step 5 Preview rises to #7; Opus 5.5 drops to #6"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "summary",
-   "text": "This update: 410 new scores, 257 best-score changes"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "new_bench",
-   "text": "New benchmark: Artificial Analysis Cyber Index (1 model)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "new_bench",
-   "text": "New benchmark: CWE-bench v1 cost per rollout (11 models)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "new_bench",
-   "text": "New benchmark: CWE-bench v1 (LLM-judge pass@4) (11 models)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "new_bench",
-   "text": "New benchmark: CWE-bench v1 (programmatic pass@4) (11 models)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "new_bench",
-   "text": "New benchmark: EnterpriseOps-Gym (1 model)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "new_bench",
-   "text": "New benchmark: Finch (FinWorkBench) (1 model)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "new_bench",
-   "text": "New benchmark: Gray Swan IPI (attack success rate) (1 model)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "new_bench",
-   "text": "New benchmark: Lakera B3 Agent Security Benchmark (1 model)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "new_scores",
-   "text": "Recursive Flint gets its first scores (2)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "new_scores",
-   "text": "Gemini 4 Carbon gets its first scores (27)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "new_scores",
-   "text": "Nanbeige4.3-33B gets its first scores (20)"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "models": [
   {
    "id": "qwen3.8-27b",
@@ -942,8 +942,8 @@
     "high"
    ],
    "default_effort": "medium",
-   "price_in": 2.0,
-   "price_out": 10.0,
+   "price_in": 4.0,
+   "price_out": 20.0,
    "context": 1048576,
    "aliases": [
     "Gemini 4 Argon",
@@ -953,7 +953,7 @@
    ],
    "tier": "flagship",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
-   "note": "introductory $2/$10 through 2026-11-30, then $4/$20; unified 1M in+out window, output up to 1M with long decode",
+   "note": "$4/$20 per 1M since 2026-12-01 (introductory $2/$10 through 2026-11-30); unified 1M in+out window, output up to 1M with long decode",
    "hidden": false,
    "search_terms": [
     "Gemini 4 Argon",
@@ -2603,7 +2603,7 @@
    "name": "Step 5 Preview",
    "vendor": "StepFun",
    "family": "Step 5",
-   "gen": 0,
+   "gen": 1,
    "released": "2026-10-08",
    "open_weights": true,
    "efforts": [
@@ -2617,8 +2617,7 @@
     "Step 5 Preview",
     "Step 5 Preview (High)",
     "Step-5-Preview",
-    "step-5-preview",
-    "step5"
+    "step-5-preview"
    ],
    "tier": "flagship",
    "url": "https://github.com/stepfun-ai/Step-5-Preview",
@@ -3341,8 +3340,8 @@
     "high"
    ],
    "default_effort": "high",
-   "price_in": 2.0,
-   "price_out": 10.0,
+   "price_in": 4.0,
+   "price_out": 20.0,
    "context": 1000000,
    "aliases": [
     "Gemini 4 Carbon",
@@ -3357,7 +3356,7 @@
    "params_active_b": null,
    "arch": null,
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-   "note": "First released 2026-10-28 as a restricted model (Google Fairwind program for cyber defenders). Generally available since 2026-11-10 ('Gemini 4 Carbon is now available'): Gemini API paid tier in Google AI Studio and Android Studio, Gemini for business, Google Antigravity and CodeMender for paying developers and enterprises; rolling out to Google AI Ultra subscribers in the Gemini app, AI Mode and Antigravity; also listed on OpenRouter as google/gemini-4-carbon (Google Vertex and AI Studio) since 2026-11-10. The public model ships with cyber safeguards; 'Carbon for cyber' remains limited to the Fairwind program. Introductory price $2/$10 per 1M (same as Argon) until 2026-11-30, then $4/$20. Up to 1M tokens of input and output combined (OpenRouter lists 1,048,576), thinking levels low/medium/high, knowledge cutoff March 2026 per the model card (published November 2026).",
+   "note": "First released 2026-10-28 as a restricted model (Google Fairwind program for cyber defenders). Generally available since 2026-11-10 ('Gemini 4 Carbon is now available'): Gemini API paid tier in Google AI Studio and Android Studio, Gemini for business, Google Antigravity and CodeMender for paying developers and enterprises; rolling out to Google AI Ultra subscribers in the Gemini app, AI Mode and Antigravity; also listed on OpenRouter as google/gemini-4-carbon (Google Vertex and AI Studio) since 2026-11-10. The public model ships with cyber safeguards; 'Carbon for cyber' remains limited to the Fairwind program. $4/$20 per 1M since 2026-12-01 per Google Cloud pricing (introductory $2/$10, same as Argon, through 2026-11-30). Up to 1M tokens of input and output combined (OpenRouter lists 1,048,576), thinking levels low/medium/high, knowledge cutoff March 2026 per the model card (published November 2026).",
    "hidden": false,
    "added_by": "import",
    "added": "2026-11-02",
@@ -3898,7 +3897,7 @@
    "params_active_b": 12,
    "arch": "moe",
    "url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/",
-   "note": "Smaller, lower-cost model of the Hy4 family, released 2026-11-16 ('Tencent Launches Hy4 flash'). The model card gives 220B total parameters including 64B Engram parameters (Tencent's launch post says 224B) and 12B active per token (11.3B text plus 0.43B vision); 42-layer backbone with hybrid sparse and sliding-window attention, LatentMoE (16 of 512 routed experts plus one shared) and Engram n-gram embeddings; text and image input; context up to 1M tokens (1,048,576). Weights of Hy4 flash, Hy4 flash-FP8 and the pre-trained Hy4 flash-base are published on Hugging Face (tencent/Hy4-flash, created 2026-11-17), ModelScope and GitCode under the Tencent Hy License (derived from Apache 2.0, with additional commercial terms for large Model-as-a-Service operators). Tencent states list prices of about US$0.070 / US$0.281 per 1M input / output tokens (cached input US$0.003; RMB 0.5 / 2 according to press reports), with 50% off on Tencent Cloud TokenHub until 2026-11-30. Available on TokenHub, WorkBuddy, Yuanbao, WeCom, QQ, ima and Marvis; on OpenRouter as tencent/hy4-flash since 2026-11-16 (1,048,576 context, billed at $0.035 / $0.1405 per 1M during the discount). Tencent reports its WorkIndex evaluation and public agent benchmarks only as charts; the model card's text table covers the pre-trained base model.",
+   "note": "Smaller, lower-cost model of the Hy4 family, released 2026-11-16 ('Tencent Launches Hy4 flash'). The model card gives 220B total parameters including 64B Engram parameters (Tencent's launch post says 224B) and 12B active per token (11.3B text plus 0.43B vision); 42-layer backbone with hybrid sparse and sliding-window attention, LatentMoE (16 of 512 routed experts plus one shared) and Engram n-gram embeddings; text and image input; context up to 1M tokens (1,048,576). Weights of Hy4 flash, Hy4 flash-FP8 and the pre-trained Hy4 flash-base are published on Hugging Face (tencent/Hy4-flash, created 2026-11-17), ModelScope and GitCode under the Tencent Hy License (derived from Apache 2.0, with additional commercial terms for large Model-as-a-Service operators). Tencent states list prices of about US$0.070 / US$0.281 per 1M input / output tokens (cached input US$0.003; RMB 0.5 / 2 according to press reports). A 50% launch discount on Tencent Cloud TokenHub ran until 2026-11-30. Available on TokenHub, WorkBuddy, Yuanbao, WeCom, QQ, ima and Marvis; on OpenRouter as tencent/hy4-flash since 2026-11-16 (1,048,576 context; DeepInfra and Fireworks list $0.070 / $0.281, Pearl Research $0.050 / $0.200). Tencent reports its WorkIndex evaluation and public agent benchmarks only as charts; the model card's text table covers the pre-trained base model.",
    "added_by": "import",
    "added": "2026-11-17",
    "hidden": false
@@ -4254,6 +4253,44 @@
    "note": "Compact GigaChat 4 model from Sber, unveiled 2026-11-26. The model card describes a MoE trained from scratch with 37B total / 4B active parameters (Hugging Face metadata: 38B), 32 layers (24 Gated DeltaNet, 8 DeepSeek Sparse Attention), 192 routed experts (8 active) plus 1 shared, 1,048,576-token context, instant and reasoning modes. Weights on Hugging Face under a non-commercial license for individuals (not an open-source license). No hosted price published.",
    "added_by": "import",
    "added": "2026-11-29",
+   "hidden": false
+  },
+  {
+   "id": "step-5",
+   "name": "Step 5",
+   "vendor": "StepFun",
+   "family": "Step 5",
+   "gen": 0,
+   "line": "flagship",
+   "released": "2026-11-30",
+   "open_weights": false,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "price_in": 1.0,
+   "price_out": 2.7,
+   "context": 1000000,
+   "aliases": [
+    "Step 5",
+    "Step-5",
+    "StepFun Step 5",
+    "step-5",
+    "step5",
+    "stepfun/step-5"
+   ],
+   "tier": "flagship",
+   "params_total_b": 600,
+   "params_active_b": 27,
+   "arch": "moe",
+   "params_note": "Parameter count from Artificial Analysis; not stated in StepFun's documentation",
+   "url": "https://platform.stepfun.ai/docs/en/guides/models/step-5",
+   "note": "Production release of StepFun's Step 5, following Step 5 Preview (open weights, 2026-10-08). StepFun's platform documentation lists model ID step-5 with a 1M-token context window, up to 64K output tokens, text, image and video input and reasoning effort low/medium/high/xhigh/max; its pricing page lists $1.00 / $2.70 per 1M input / output tokens (cached input $0.10), the same as step-5-preview. Available on the StepFun API by 2026-11-30 (OpenRouter id stepfun/step-5 created that day). No weights published and no launch post or model card found as of 2026-12-01. Artificial Analysis added it on 2026-11-30 (Intelligence Index v5.0.2: 40; Step 5 Preview 29) and lists 600B total / 27B active parameters with weights not available.",
+   "added_by": "import",
+   "added": "2026-12-01",
    "hidden": false
   }
  ],
