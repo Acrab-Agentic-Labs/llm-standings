@@ -159,10 +159,12 @@ Category rankings are used in the heatmap, each category tab and the Size tab. E
 - Old values are not silently overwritten: earlier best scores remain in the dated snapshots and the changelog.
 - Changes made by a benchmark's own publisher, such as a new version or a revised dataset, are logged too, because they replace data.
 
-**Log** (as of 2026-11-29; the live list is in `data/corrections.json`):
+**Log** (as of 2026-12-03; the live list is in `data/corrections.json`):
 
 | Date | Type | What was wrong / changed | Fix |
 |---|---|---|---|
+| 2026-12-03 | Upstream | Vals AI re-scored its Terminal-Bench-Science board on 2026-12-02, re-attempting tasks that had ended in infrastructure or provider errors (same 70 tasks); 22 of the 44 stored values rose, by up to 10.0 points (GPT-6.2 Astra 71.43 to 81.43), and the Hy4 Preview entry is no longer listed. | Rows replaced with the current values; the Hy4 Preview row was removed. |
+| 2026-12-03 | Upstream | Epoch AI recomputed its Epoch Capabilities Index; all 62 stored values for tracked models moved, most by 0.1 to 0.3 points, GPT-6.2 Sol by 5.45 (162.63 to 168.08). | Rows replaced with the current values. |
 | 2026-11-29 | Upstream | Epoch AI re-fit its Epoch Capabilities Index when it added Gemini 4 Neon, GPT-6.2 Sol, Qwen4-Max, Muse Ember and Inkling 2 Mini; 56 of the 61 stored values for tracked models moved, by up to 1.18 points (GPT-6.2 Astra 172.82 to 171.64, Claude Fable 5.2 173.4 to 173.16). | Rows replaced with the current values. |
 | 2026-11-25 | Upstream | Vals AI re-scored its Vals Index (v2.2) on 2026-11-21, when Vibe Code Bench v1.1.1 became its coding component; all 43 stored values moved down, by 0.09 to 3.14 points (Claude Fable 5.2 71.31 to 70.06). | Rows replaced with the current values. |
 | 2026-11-25 | Upstream | Arena relabeled the Gemini 4 Neon and Gemini 4 Hydrogen WebDev entries from High to xHigh effort (same entries, similar vote counts). | The two High rows were removed; the entries are stored once, as xhigh. |

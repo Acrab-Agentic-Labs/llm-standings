@@ -1,6 +1,128 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "entries": [
+  {
+   "date": "2026-12-03",
+   "kind": "highlight",
+   "text": "New model: Amazon's Ergo 1.0, released 2026-12-01 with open weights under the Amazon Ergo Open Weight License (1.1T total / 55B active parameters and $1.00 / $3.00 per 1M input / output tokens, per Artificial Analysis). In its first days it appears on boards from Artificial Analysis, Vals, Scale, Arena, Plotly, Surge and Lech Mazur: Artificial Analysis Intelligence Index 38, Vals Index 56.24, Scale's SWE Atlas 64.51, Arena WebDev 1612 and Lech Mazur's NYT Connections 75.2."
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "highlight",
+   "text": "New model: Upstage's Solar Mini 4.5 (35B total / 3B active, 512K context, $0.10 / $0.40 per 1M tokens, closed weights), which Upstage's documentation lists for general release on 2026-12-03 as the successor of Solar Mini 4 (moved to the previous generation). Its first independent results are from Design Arena (3D 1131, Game Dev 1092, as the preview)."
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "highlight",
+   "text": "Status change: GLM-5.4 is now available on a pay-per-token API, listed at $1.40 / $4.40 per 1M input / output tokens with Z.ai as a provider on OpenRouter. Its first independent result is on Arena WebDev (1689.7, 2026-12-02 snapshot)."
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "highlight",
+   "text": "Epoch AI recomputed its Epoch Capabilities Index: most values moved by 0.1 to 0.3 points, while GPT-6.2 Sol rose from 162.63 to 168.08."
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "highlight",
+   "text": "Vals AI re-scored Terminal-Bench-Science after re-attempting tasks that had ended in infrastructure errors: 22 tracked scores rose, GPT-6.2 Astra from 71.43% to 81.43%."
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "highlight",
+   "text": "Arena's WebDev leaderboard has a new snapshot (2026-12-02): GPT-6.2 Astra rises from 1760.7 to 1769.8."
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "summary",
+   "text": "This update: 53 new scores, 322 best-score changes"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "new_scores",
+   "text": "Ergo 1.0 gets its first scores (28)"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "new_scores",
+   "text": "GLM-5.4 gets its first scores (1)"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "new_scores",
+   "text": "Solar Mini 4.5 gets its first scores (2)"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "chg",
+   "text": "Gemini 4 Argon · Vals Robo-bench: 0.83 → 10.83"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "chg",
+   "text": "Grok 4.7 · Vals Robo-bench: 0.21 → 0.83"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "chg",
+   "text": "Kimi K3.1 Pro · Vals Robo-bench: 0.42 → 1.46"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "chg",
+   "text": "DeepSeek V4.1 Flash · Vals Robo-bench: 4.17 → 12.5"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "chg",
+   "text": "Claude Fable 5.1 · Vals Robo-bench: 5.83 → 14.38"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "chg",
+   "text": "Gemini 3.1 Pro · Terminal-Bench-Science 0.1: 1.43 → 2.86"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "chg",
+   "text": "Step 5 Preview · Terminal-Bench-Science 0.1: 2.86 → 5.71"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "chg",
+   "text": "GPT-6 Astra · Vals Robo-bench: 23.33 → 33.13"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "chg",
+   "text": "GPT-6.2 Astra · Vals Robo-bench: 32.71 → 44.17"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "chg",
+   "text": "Hy4 flash · OpenRouter weekly tokens: 26.6 → 20.7"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "chg",
+   "text": "GPT-5.6 Sol · Terminal-Bench-Science 0.1: 20 → 24.29"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "chg",
+   "text": "GPT-5.6 Terra · Terminal-Bench-Science 0.1: 10 → 11.43"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "new_model",
+   "text": "New model: Solar Mini 4.5 (Upstage)",
+   "url": "https://console.upstage.ai/docs/models/solar-mini-4-5-preview"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "new_model",
+   "text": "New model: Ergo 1.0 (Amazon)",
+   "url": "https://www.vals.ai/models/amazon_ergo-1.0"
+  },
   {
    "date": "2026-12-01",
    "kind": "highlight",
@@ -1984,132 +2106,6 @@
    "date": "2026-11-04",
    "kind": "highlight",
    "text": "AA Index minor update v5.0.1 (CritPt v2 switched to the revised dataset): Gemini 4 Carbon high 60 · Opus 5.5 max 59 · Sonnet 5.5 max 55; old CritPt v2 data removed, 17 models retested"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "highlight",
-   "text": "New SemiAnalysis board GDPx (11-02): Opus 5.5 12.0% · Gemini 4 Carbon 10.9% · GPT-6 Astra 9.6% · Muse Wonder Full 9.0%"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "highlight",
-   "text": "CWE-bench upgraded to v2 (250 tasks, 185 vulnerability classes, not comparable with v1): Opus 5.5 67.1 · Muse Wonder 66.1 · Gemini 4 Argon 65.0; DeepSeek V4.1 Flash 57.6 at just $0.04 per run"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "highlight",
-   "text": "New model: LongCat-2.5 (Meituan, 1.6T-A48B, natively multimodal, weights pending); MiniMax M3.1 Flash scores 96.6 on SWE-Bench Pro V2 (#7)"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "highlight",
-   "text": "Kimi K3.1 Pro: weights still not on HF as of 11-04 noon (promised by 11-04); parameter count 2.8T-A104B added"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "highlight",
-   "text": "Vals renaming: the 10-29 open-weights version is now \"Mistral Large 4\", the 10-06 version is now \"Preview\" (both grouped under Mistral Large 4)"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "highlight",
-   "text": "Design Arena Blender board releases preview data: Argon 1408 · Astra 1350 · GPT-6.1 Sol 1296 (evaluation pool changed, old data removed)"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "highlight",
-   "text": "Reputation: Opus 5.5 sample 171→237; new HN feedback mostly positive, negatives center on safety-filter false positives; the earlier thread about a perceived quality drop has had no new replies since 11-02"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "highlight",
-   "text": "OpenRouter weekly: DeepSeek V4.1 Flash #1 at 50.4T · GLM-5.3 Flash #2 · GPT-6.1 Sol enters top 10 for the first time"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "summary",
-   "text": "This update: 104 new scores, 109 best-score changes"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "new_bench",
-   "text": "New benchmark: CWE-bench v2 (11 models)"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "new_bench",
-   "text": "New benchmark: CWE-bench v2 (pass@4) (11 models)"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "new_bench",
-   "text": "New benchmark: GDPx (SemiAnalysis) (13 models)"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "chg",
-   "text": "Nanbeige4.3-33B · Terminal-Bench 4.0: 23.8 → 30"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "chg",
-   "text": "Muse Wonder · Terminal-Bench-Science 0.1: 22.86 → 26"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "chg",
-   "text": "Mistral Large 4 · Vals Tax Agent Bench: 27.33 → 30.67"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "chg",
-   "text": "Grok 4.7 · Terminal-Bench-Science 0.1: 10 → 11"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "chg",
-   "text": "Gemini 4 Carbon · GDP.pdf (Surge AI): 28 → 30"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "chg",
-   "text": "Gemini 4 Carbon · Vals Tax Agent Bench: 48.86 → 51.78"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "chg",
-   "text": "Muse Wonder · Humanity's Last Exam (Diamond): 37.3 → 39"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "chg",
-   "text": "Ling 3.1 Flash · Artificial Analysis Intelligence Index v5.0: 29 → 30"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "chg",
-   "text": "DeepSeek V4.1 Flash · Artificial Analysis Intelligence Index v5.0: 32 → 33"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "chg",
-   "text": "Muse Wonder · Artificial Analysis Intelligence Index v5.0: 43 → 44"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "chg",
-   "text": "Claude Sonnet 5.5 · Artificial Analysis Intelligence Index v5.0: 54 → 55"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "chg",
-   "text": "Claude Opus 5.5 · Artificial Analysis Intelligence Index v5.0: 58 → 59"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "new_source",
-   "text": "New source: GDPx (SemiAnalysis)",
-   "url": "https://gdpx.semianalysis.com/"
   }
  ]
 }

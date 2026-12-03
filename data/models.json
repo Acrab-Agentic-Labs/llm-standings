@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "models": [
   {
    "id": "qwen3.8-27b",
@@ -3218,7 +3218,7 @@
   },
   {
    "family": "Solar Mini 4",
-   "gen": 0,
+   "gen": 1,
    "efforts": [],
    "default_effort": null,
    "price_in": null,
@@ -4078,8 +4078,8 @@
    "open_weights": false,
    "efforts": [],
    "default_effort": null,
-   "price_in": null,
-   "price_out": null,
+   "price_in": 1.4,
+   "price_out": 4.4,
    "context": 1000000,
    "aliases": [
     "GLM 5.4",
@@ -4091,7 +4091,7 @@
    "params_active_b": null,
    "arch": null,
    "url": "https://z.ai/blog/glm-5.4",
-   "note": "Announced 2026-11-23 for all GLM Coding Plan users (post by Z.ai's Zixuan Li, reposted by Z.ai on X; users with weekly quotas get 50% more GLM-5.4 quota than with GLM-5.3). Z.ai's launch post 'Toward Generalized Coding with Our First Loop Transformer' (z.ai/blog/glm-5.4) and its developer documentation describe GLM-5.4 as Z.ai's latest flagship and the first built on its Loop Transformer architecture: 1M-token context, up to 128K output tokens, video, image, text and file input. Also offered in Z.ai Chat. The documentation says the Model API will be available after a security assessment; as of 2026-11-25 no API price, weights, parameter count or GLM-5.4 benchmark results are published (the post's only table is an ablation on a separate 30B model). Z.ai's GLM releases before it had open weights.",
+   "note": "Announced 2026-11-23 for all GLM Coding Plan users; Z.ai's launch post 'Toward Generalized Coding with Our First Loop Transformer' and developer documentation describe it as Z.ai's latest flagship and the first built on its Loop Transformer architecture: 1M-token context (1,048,576), up to 128K output tokens, video, image, text and file input. Pay-per-token API since 2026-12-02: Z.ai's documentation lists API model code glm-5.4 and no longer carries the security-assessment notice; OpenRouter lists z-ai/glm-5.4 (created 2026-12-02) with Z.ai as a provider at $1.40 / $4.40 per 1M input / output tokens (cached input $0.26), the same as GLM-5.3; other hosts on OpenRouter list the same price except one at $0.40 / $2.464. Z.ai's own pricing page does not list GLM-5.4 yet. No weights on Z.ai's Hugging Face organisation as of 2026-12-03; no parameter count or GLM-5.4 benchmark results published. Z.ai's GLM releases before it had open weights.",
    "search_terms": [
     "GLM-5.4",
     "GLM 5.4"
@@ -4286,11 +4286,85 @@
    "params_total_b": 600,
    "params_active_b": 27,
    "arch": "moe",
-   "params_note": "Parameter count from Artificial Analysis; not stated in StepFun's documentation",
+   "params_note": "About 600B total / 27B active per StepFun's 2026-12-01 announcement (as reported by Shanghai Securities News) and Artificial Analysis",
    "url": "https://platform.stepfun.ai/docs/en/guides/models/step-5",
-   "note": "Production release of StepFun's Step 5, following Step 5 Preview (open weights, 2026-10-08). StepFun's platform documentation lists model ID step-5 with a 1M-token context window, up to 64K output tokens, text, image and video input and reasoning effort low/medium/high/xhigh/max; its pricing page lists $1.00 / $2.70 per 1M input / output tokens (cached input $0.10), the same as step-5-preview. Available on the StepFun API by 2026-11-30 (OpenRouter id stepfun/step-5 created that day). No weights published and no launch post or model card found as of 2026-12-01. Artificial Analysis added it on 2026-11-30 (Intelligence Index v5.0.2: 40; Step 5 Preview 29) and lists 600B total / 27B active parameters with weights not available.",
+   "note": "Production release of StepFun's Step 5, announced by StepFun on 2026-12-01 as its new flagship base model (reported by Shanghai Securities News): sparse MoE with about 600B total / about 27B active parameters, 1M-token context, text, image and video input, same base architecture as Step 5 Preview (open weights, 2026-10-08). StepFun's platform documentation lists model ID step-5 (64K max output, reasoning effort low/medium/high/xhigh/max) and $1.00 / $2.70 per 1M input / output tokens (cached $0.10), the same as step-5-preview. Available on the StepFun API by 2026-11-30 (OpenRouter stepfun/step-5 created that day). No weights published. StepFun's announcement cites Artificial Analysis Intelligence Index 40 (Step 5 Preview 29), Terminal-Bench 4.1 44.4% and AA-Briefcase Elo 1479 (Preview 1421).",
    "added_by": "import",
    "added": "2026-12-01",
+   "hidden": false
+  },
+  {
+   "id": "ergo-1.0",
+   "name": "Ergo 1.0",
+   "vendor": "Amazon",
+   "family": "Ergo",
+   "gen": 0,
+   "line": "flagship",
+   "released": "2026-12-01",
+   "open_weights": true,
+   "efforts": [
+    "high",
+    "max"
+   ],
+   "default_effort": null,
+   "price_in": 1.0,
+   "price_out": 3.0,
+   "context": 1000000,
+   "aliases": [
+    "Amazon Ergo",
+    "Amazon Ergo 1.0",
+    "Ergo 1.0",
+    "Ergo-1.0",
+    "amazon/ergo-1.0",
+    "amazon_ergo-1.0",
+    "ergo-1.0"
+   ],
+   "tier": "flagship",
+   "params_total_b": 1100,
+   "params_active_b": 55,
+   "arch": "moe",
+   "params_note": "Parameter count from Artificial Analysis",
+   "url": "https://www.vals.ai/models/amazon_ergo-1.0",
+   "note": "Amazon model released 2026-12-01. Artificial Analysis lists it with open weights under the Amazon Ergo Open Weight License, 1.1T total / 55B active parameters, 1M-token context and $1.00 / $3.00 per 1M input / output tokens; Vals lists the same context and price. First Amazon model tracked here.",
+   "added_by": "import",
+   "added": "2026-12-03",
+   "hidden": false
+  },
+  {
+   "id": "solar-mini-4.5",
+   "name": "Solar Mini 4.5",
+   "vendor": "Upstage",
+   "family": "Solar Mini 4.5",
+   "gen": 0,
+   "line": "small",
+   "released": "2026-12-03",
+   "open_weights": false,
+   "efforts": [
+    "default"
+   ],
+   "default_effort": "default",
+   "price_in": 0.1,
+   "price_out": 0.4,
+   "context": 512000,
+   "aliases": [
+    "Solar Mini 4.5",
+    "Solar Mini 4.5 (Preview)",
+    "Solar Mini 4.5 Preview",
+    "Upstage: Solar Mini 4.5 (Preview)",
+    "solar-mini-4-5",
+    "solar-mini-4-5-preview",
+    "upstage/solar-mini-4-5"
+   ],
+   "tier": "small",
+   "params_total_b": 35,
+   "params_active_b": 3,
+   "arch": "moe",
+   "url": "https://console.upstage.ai/docs/models/solar-mini-4-5-preview",
+   "params_url": "https://console.upstage.ai/docs/models/solar-mini-4-5-preview",
+   "note": "Successor of Solar Mini 4 in Upstage's compact line. Preview solar-mini-4-5-preview released 2026-11-23 (OpenRouter upstage/solar-mini-4-5, listed 2026-11-24). Upstage's model documentation states that Solar Mini 4.5 is officially released on 2026-12-03, that requests to the preview id are then routed to solar-mini-4-5, and that from 2026-12-03 (KST) the solar-mini-4 and solar-mini4 aliases point to solar-mini-4-5; Solar Mini 4 (solar-mini-4-260922) is fully deprecated on 2026-12-30 (KST). Documentation: 35B total / 3B active parameters (MoE), 512K context, 128K max output, training data cut-off Aug 2026, English, Korean and Japanese, chat, reasoning mode, structured outputs and tool calling; weights not published. List price $0.10 / $0.40 per 1M input / output tokens (cached $0.01); Upstage's pricing page shows a 90% discount ($0.01 / $0.04) to 2026-12-16 and $0.05 / $0.20 from 2026-12-16. No launch post or benchmark table from Upstage as of 2026-12-03.",
+   "params_note": "Parameter count from Upstage's model documentation",
+   "added_by": "import",
+   "added": "2026-12-03",
    "hidden": false
   }
  ],

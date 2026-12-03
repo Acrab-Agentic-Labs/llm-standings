@@ -2,6 +2,18 @@
  "note": "Errors found in this leaderboard's data or method, and upstream benchmark changes that forced data to be replaced. Newest first. Add an entry whenever published data is changed for a reason other than a normal source update.",
  "entries": [
   {
+   "date": "2026-12-03",
+   "type": "upstream",
+   "what": "Vals AI re-scored its Terminal-Bench-Science board on 2026-12-02, re-attempting tasks that had ended in infrastructure or provider errors (same 70 tasks); 22 of the 44 stored values rose, by up to 10.0 points (GPT-6.2 Astra 71.43 to 81.43), and the Hy4 Preview entry is no longer listed.",
+   "fix": "Rows replaced with the current values; the Hy4 Preview row was removed."
+  },
+  {
+   "date": "2026-12-03",
+   "type": "upstream",
+   "what": "Epoch AI recomputed its Epoch Capabilities Index; all 62 stored values for tracked models moved, most by 0.1 to 0.3 points, GPT-6.2 Sol by 5.45 (162.63 to 168.08).",
+   "fix": "Rows replaced with the current values."
+  },
+  {
    "date": "2026-11-29",
    "type": "upstream",
    "what": "Epoch AI re-fit its Epoch Capabilities Index when it added Gemini 4 Neon, GPT-6.2 Sol, Qwen4-Max, Muse Ember and Inkling 2 Mini; 56 of the 61 stored values for tracked models moved, by up to 1.18 points (GPT-6.2 Astra 172.82 to 171.64, Claude Fable 5.2 173.4 to 173.16).",
@@ -206,5 +218,5 @@
    "fix": "Source priority added (independent > paper > vendor > aggregator); ProgramBench split into 'fully resolved' and 'almost resolved'."
   }
  ],
- "updated": "2026-11-29"
+ "updated": "2026-12-03"
 }
