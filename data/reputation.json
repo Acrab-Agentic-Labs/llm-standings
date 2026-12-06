@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-06",
  "sentiment": [
   {
    "model": "claude-sonnet-5.5",
@@ -3608,6 +3608,73 @@
    "date": "2026-12-03",
    "method": "Claude read HN Algolia comments 2026-12-01 (exact-phrase search) since 2026-11-29 00:00 UTC, on top of the earlier sample; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN search API text; Reddit, linux.do, X, V2EX and Zhihu were not read; 12-03: HN Algolia exact-phrase comment search since the previous read (2026-12-01, after the last counted comment) to 2026-12-03 04:00 UTC; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update",
    "quotes_withheld": 7
+  },
+  {
+   "model": "ergo-1.0",
+   "pos": 0.42,
+   "neg": 0.58,
+   "neu": 0.0,
+   "n_samples": 13,
+   "channels": [
+    "hn"
+   ],
+   "aspects": {
+    "coding": 0.3,
+    "agent": -0.6,
+    "writing": null,
+    "reasoning": 0.0,
+    "speed": 0.2,
+    "cost": null,
+    "stability": -0.3,
+    "instruction": -0.2,
+    "hallucination": null
+   },
+   "praise": [
+    "fast generation in early tests, about 117 tok/s in one report",
+    "no issues on coding tasks in one early report",
+    "top grade on one company's data-analytics exam (one report)",
+    "quick to integrate into an existing product (one report)"
+   ],
+   "complaints": [
+    "tool calling failed or was unsupported on early OpenRouter endpoints (several reports)",
+    "speed and latency degraded under launch load (one report)",
+    "instruction following slightly behind Claude Sonnet 5.5 (one report)",
+    "no raw reasoning traces on Bedrock (one report)",
+    "odd fixation during a chess test (one report)"
+   ],
+   "quotes": [
+    {
+     "text": "Seeing about 117 TPS generation and 4.5s TTFT on a small coding task",
+     "url": "https://news.ycombinator.com/item?id=50722087",
+     "channel": "hn",
+     "date": "2026-12-01"
+    },
+    {
+     "text": "the OpenRouter endpoint partially works but doesn't allow tool calling",
+     "url": "https://news.ycombinator.com/item?id=50719754",
+     "channel": "hn",
+     "date": "2026-12-01",
+     "note": "excerpt"
+    },
+    {
+     "text": "its instruction following is slightly worse than sonnet 5.5",
+     "url": "https://news.ycombinator.com/item?id=50724183",
+     "channel": "hn",
+     "date": "2026-12-02",
+     "note": "excerpt; the commenter also calls it fast"
+    },
+    {
+     "text": "It's down to 35 tok/s now and the latency is astronomical.",
+     "url": "https://news.ycombinator.com/item?id=50730717",
+     "channel": "hn",
+     "date": "2026-12-02"
+    }
+   ],
+   "summary": "Mixed early Hacker News evidence in the first days after launch (13 first-hand opinions). Users report fast generation in early tests, smooth coding use and a good result on one company's data-analytics exam; critical reports concern tool calling that failed or was unsupported on early OpenRouter endpoints, slower generation and high latency under launch load, instruction following slightly behind Claude Sonnet 5.5 and missing reasoning traces on Bedrock. Most of the large launch discussion is about the license terms, Amazon's strategy and the model's size without stated own use; those comments are not counted.",
+   "sample_breakdown": "13 first-hand opinions from Hacker News, 12-01..12-04: launch thread 50718402 (aboutamazon.com post, about 270 comments read) plus exact-word comment search 'ergo' since 2026-12-02 00:00 UTC (Latin uses excluded). 4 positive (50722087 speed, 50722739 coding, 50726191 data-analytics exam, 50721031 integration), 6 negative (50719754, 50720614, 50720644 tool calling; 50730717 speed and latency; 50751837 no reasoning traces on Bedrock; 50724830 chess test), 3 mixed (50725703, 50724183 instruction following, 50762386 tool use). Not counted: license, strategy, size and benchmark discussion without own use, a promotional post by an inference-engine builder (50744431), questions and hosting notes. Several comments with allegations or insults did not report own use and are not counted.",
+   "date": "2026-12-06",
+   "method": "Claude read HN Algolia (launch thread item API and exact-word comment search since 2026-12-02) on 2026-12-06; mixed counted as 0.5 positive + 0.5 negative; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read",
+   "quotes_withheld": 0
   }
  ],
  "signals": [
@@ -3957,154 +4024,194 @@
    "model": "deepseek-v4.1-flash",
    "signal": "openrouter_rank_week",
    "value": 1,
-   "date": "2026-12-03",
+   "date": "2026-12-06",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-01"
+   "note": "weekly top models, data through 2026-12-04"
   },
   {
    "model": "deepseek-v4.1-flash",
    "signal": "openrouter_tokens_week",
-   "value": 111,
+   "value": 107.0,
    "unit": "T tokens",
-   "date": "2026-12-03",
+   "date": "2026-12-06",
    "source": "openrouter-rankings",
-   "note": "+59% week over week"
+   "note": "+29% week over week"
   },
   {
    "model": "hy4-flash",
    "signal": "openrouter_rank_week",
    "value": 2,
-   "date": "2026-12-03",
+   "date": "2026-12-06",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-01"
+   "note": "weekly top models, data through 2026-12-04"
   },
   {
    "model": "hy4-flash",
    "signal": "openrouter_tokens_week",
-   "value": 20.7,
+   "value": 13.7,
    "unit": "T tokens",
-   "date": "2026-12-03",
+   "date": "2026-12-06",
    "source": "openrouter-rankings",
-   "note": "-28% week over week"
+   "note": "-65% week over week"
   },
   {
    "model": "glm-5.3-flash",
    "signal": "openrouter_rank_week",
    "value": 4,
-   "date": "2026-12-03",
+   "date": "2026-12-06",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-01"
+   "note": "weekly top models, data through 2026-12-04"
   },
   {
    "model": "glm-5.3-flash",
    "signal": "openrouter_tokens_week",
-   "value": 11.1,
+   "value": 12.2,
    "unit": "T tokens",
-   "date": "2026-12-03",
+   "date": "2026-12-06",
    "source": "openrouter-rankings",
-   "note": "-16% week over week"
+   "note": "-8% week over week"
   },
   {
-   "model": "gpt-6-luna",
+   "model": "claude-opus-5.5",
    "signal": "openrouter_rank_week",
    "value": 5,
-   "date": "2026-12-03",
+   "date": "2026-12-06",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-01"
+   "note": "weekly top models, data through 2026-12-04"
+  },
+  {
+   "model": "claude-opus-5.5",
+   "signal": "openrouter_tokens_week",
+   "value": 8.18,
+   "unit": "T tokens",
+   "date": "2026-12-06",
+   "source": "openrouter-rankings",
+   "note": "+29% week over week"
+  },
+  {
+   "model": "gpt-6-luna",
+   "signal": "openrouter_rank_week",
+   "value": 6,
+   "date": "2026-12-06",
+   "source": "openrouter-rankings",
+   "note": "weekly top models, data through 2026-12-04"
   },
   {
    "model": "gpt-6-luna",
    "signal": "openrouter_tokens_week",
-   "value": 7.19,
+   "value": 7.29,
    "unit": "T tokens",
-   "date": "2026-12-03",
+   "date": "2026-12-06",
    "source": "openrouter-rankings",
-   "note": "-12% week over week"
-  },
-  {
-   "model": "claude-opus-5.5",
-   "signal": "openrouter_rank_week",
-   "value": 6,
-   "date": "2026-12-03",
-   "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-01"
-  },
-  {
-   "model": "claude-opus-5.5",
-   "signal": "openrouter_tokens_week",
-   "value": 7.1,
-   "unit": "T tokens",
-   "date": "2026-12-03",
-   "source": "openrouter-rankings",
-   "note": "+10% week over week"
+   "note": "-2% week over week"
   },
   {
    "model": "minimax-m3.1-flash",
    "signal": "openrouter_rank_week",
    "value": 7,
-   "date": "2026-12-03",
+   "date": "2026-12-06",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-01"
+   "note": "weekly top models, data through 2026-12-04"
   },
   {
    "model": "minimax-m3.1-flash",
    "signal": "openrouter_tokens_week",
-   "value": 4.95,
+   "value": 4.8,
    "unit": "T tokens",
-   "date": "2026-12-03",
+   "date": "2026-12-06",
    "source": "openrouter-rankings",
-   "note": "+8% week over week"
+   "note": "+1% week over week"
   },
   {
-   "model": "glm-5.3",
+   "model": "kimi-k3.1-pro",
    "signal": "openrouter_rank_week",
    "value": 8,
-   "date": "2026-12-03",
+   "date": "2026-12-06",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-01"
-  },
-  {
-   "model": "glm-5.3",
-   "signal": "openrouter_tokens_week",
-   "value": 4.48,
-   "unit": "T tokens",
-   "date": "2026-12-03",
-   "source": "openrouter-rankings",
-   "note": "+19% week over week"
+   "note": "weekly top models, data through 2026-12-04"
   },
   {
    "model": "kimi-k3.1-pro",
+   "signal": "openrouter_tokens_week",
+   "value": 4.76,
+   "unit": "T tokens",
+   "date": "2026-12-06",
+   "source": "openrouter-rankings",
+   "note": "-2% week over week"
+  },
+  {
+   "model": "gemini-4-neon",
    "signal": "openrouter_rank_week",
    "value": 9,
-   "date": "2026-12-03",
+   "date": "2026-12-06",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-01"
+   "note": "weekly top models, data through 2026-12-04"
   },
   {
-   "model": "kimi-k3.1-pro",
+   "model": "gemini-4-neon",
    "signal": "openrouter_tokens_week",
-   "value": 4.37,
+   "value": 4.61,
    "unit": "T tokens",
-   "date": "2026-12-03",
+   "date": "2026-12-06",
    "source": "openrouter-rankings",
-   "note": "0% week over week"
+   "note": "+158% week over week"
   },
   {
    "model": "nemotron-3-ultra",
    "signal": "openrouter_rank_week",
    "value": 10,
-   "date": "2026-12-03",
+   "date": "2026-12-06",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-01"
+   "note": "weekly top models, data through 2026-12-04"
   },
   {
    "model": "nemotron-3-ultra",
    "signal": "openrouter_tokens_week",
-   "value": 4.33,
+   "value": 4.56,
    "unit": "T tokens",
-   "date": "2026-12-03",
+   "date": "2026-12-06",
    "source": "openrouter-rankings",
-   "note": "+4% week over week"
+   "note": "+7% week over week"
+  },
+  {
+   "model": "ergo-1.0",
+   "signal": "openrouter_trending_rank",
+   "value": 1,
+   "unit": "rank",
+   "url": "https://openrouter.ai/rankings",
+   "date": "2026-12-06",
+   "source": "openrouter-rankings",
+   "note": "new this week, 1.47T tokens; data through 2026-12-04; not in top 10"
+  },
+  {
+   "model": "glm-5.4",
+   "signal": "openrouter_trending_rank",
+   "value": 2,
+   "unit": "rank",
+   "url": "https://openrouter.ai/rankings",
+   "date": "2026-12-06",
+   "source": "openrouter-rankings",
+   "note": "new this week, 567B tokens; data through 2026-12-04; not in top 10"
+  },
+  {
+   "model": "minimax-m4",
+   "signal": "openrouter_trending_rank",
+   "value": 3,
+   "unit": "rank",
+   "url": "https://openrouter.ai/rankings",
+   "date": "2026-12-06",
+   "source": "openrouter-rankings",
+   "note": "new this week, 340B tokens; data through 2026-12-04; not in top 10"
+  },
+  {
+   "model": "step-5",
+   "signal": "openrouter_trending_rank",
+   "value": 5,
+   "unit": "rank",
+   "url": "https://openrouter.ai/rankings",
+   "date": "2026-12-06",
+   "source": "openrouter-rankings",
+   "note": "new this week, 85.8B tokens; data through 2026-12-04; not in top 10"
   }
  ],
  "notes": [
@@ -4804,6 +4911,13 @@
    "pos": 0.75,
    "neg": 0.22,
    "n": 70
+  },
+  {
+   "date": "2026-12-06",
+   "model": "ergo-1.0",
+   "pos": 0.42,
+   "neg": 0.58,
+   "n": 13
   }
  ]
 }

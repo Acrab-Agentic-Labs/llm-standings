@@ -1,6 +1,146 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-06",
  "entries": [
+  {
+   "date": "2026-12-06",
+   "kind": "highlight",
+   "text": "New model: MiniMax M4 (MiniMax flagship, released 2026-12-03; 2.74T total / 66B active per MiniMax; weights announced but not yet published). First independent results include an Artificial Analysis Intelligence Index of 47 and a Vals Index of 61.65."
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "highlight",
+   "text": "New model: Qwen4 35B-A3B (Alibaba, open weights under Apache-2.0, released 2026-12-04), the first open-weight Qwen4 model. Artificial Analysis lists an Intelligence Index of 25."
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "highlight",
+   "text": "GLM-5.4 gets its first independent benchmark results: Artificial Analysis Intelligence Index 42, and 44.2 on the Terminal-Bench 4.1 board (Claude Code harness)."
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "highlight",
+   "text": "New board: Vals CUA-bench Work (computer use on desktop work tasks). Claude Opus 5.5 leads with 43.59%, ahead of Gemini 4 Carbon (30.00%) and Gemini 4 Neon (27.50%)."
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "highlight",
+   "text": "Ergo 1.0: Amazon's model card on Hugging Face now confirms 1.1T total / 55B active parameters. New results include CWE-bench v2 55.9, and a first reputation entry from 13 first-hand Hacker News opinions (mixed; tool-calling reports on early endpoints are the main complaint)."
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "highlight",
+   "text": "Solar Mini 4.5 is generally available per Upstage's documentation (34B total / 3B active); it now appears on Design Arena Website and Plotly's data-analytics board. Arena WebDev (snapshot 2026-12-04) and EQ-Bench Creative Writing (recomputed board) were refreshed."
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "summary",
+   "text": "This update: 110 new scores, 288 best-score changes"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "new_scores",
+   "text": "MiniMax M4 gets its first scores (33)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "new_scores",
+   "text": "Qwen4 35B-A3B gets its first scores (14)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "new_bench",
+   "text": "New benchmark: Vals CUA-bench Work (7 models)"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "chg",
+   "text": "Hy4 flash · Terminal-Bench 4.1: 11.8 → 17.2"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "chg",
+   "text": "Hy4 flash · OpenRouter weekly tokens: 20.7 → 13.7"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "chg",
+   "text": "Claude Opus 5.5 · OpenRouter weekly tokens: 7.1 → 8.18"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "chg",
+   "text": "GLM-5.3 Flash · OpenRouter weekly tokens: 11.1 → 12.2"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "chg",
+   "text": "Kimi K3.1 Pro · OpenRouter weekly tokens: 4.37 → 4.76"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "chg",
+   "text": "Nemotron 3 Ultra 550B-A55B · OpenRouter weekly tokens: 4.33 → 4.56"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "chg",
+   "text": "DeepSeek V4.1 Flash · OpenRouter weekly tokens: 111 → 107"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "chg",
+   "text": "MiniMax M3.1 Flash · OpenRouter weekly tokens: 4.95 → 4.8"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "chg",
+   "text": "Hy4 flash · Design Arena · 3D Design: 1199 → 1222"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "chg",
+   "text": "Solar Mini 4 · Design Arena · Website: 1141 → 1122"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "chg",
+   "text": "GPT-6 Luna · OpenRouter weekly tokens: 7.19 → 7.29"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "chg",
+   "text": "Solar Mini 4.5 · Design Arena · Game Dev: 1092 → 1107"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "new_source",
+   "text": "New source: Vals – CUA-bench Work",
+   "url": "https://www.vals.ai/benchmarks/cua_work"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "new_source",
+   "text": "New source: MiniMax - MiniMax-M4 technical report",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "new_source",
+   "text": "New source: Amazon - Ergo model card (Hugging Face)",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "new_model",
+   "text": "New model: Qwen4 35B-A3B (Alibaba)",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "new_model",
+   "text": "New model: MiniMax M4 (MiniMax)",
+   "url": "https://www.minimax.io/blog/m4"
+  },
   {
    "date": "2026-12-03",
    "kind": "highlight",
@@ -1963,149 +2103,6 @@
    "date": "2026-11-05",
    "kind": "new_bench",
    "text": "New benchmark: LongCatClawBench (FORTE) (1 model)"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_bench",
-   "text": "New benchmark: LongCatClawBench-MM (FORTE-MM) (1 model)"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_bench",
-   "text": "New benchmark: DataAnalyticsBench (Plotly) (33 models)"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_bench",
-   "text": "New benchmark: PosterBench (1 model)"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_scores",
-   "text": "Hy4 gets its first scores (11)"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_scores",
-   "text": "LongCat-2.5 gets its first scores (31)"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_scores",
-   "text": "Ripple-65B Preview gets its first scores (18)"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "chg",
-   "text": "MiMo-V2.6-Pro · Terminal-Bench-Science 0.1: 2.86 → 6"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "chg",
-   "text": "MiniMax M3 · Terminal-Bench 4.0: 1.01 → 2"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "chg",
-   "text": "Inkling · Terminal-Bench 4.0: 0.51 → 1"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "chg",
-   "text": "Muse Spark Open · Terminal-Bench 4.0: 6.57 → 8"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "chg",
-   "text": "MiMo-V2.6-Pro · Terminal-Bench 4.0: 31.31 → 35"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "chg",
-   "text": "Nemotron 3.5 Super VL · Vibe Code Bench v1.1: 3.54 → 3.71"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "chg",
-   "text": "Kimi K3.1 Pro · OfficeQA Pro: 64.4 → 67.4"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "chg",
-   "text": "Step 5 Preview · Terminal-Bench 4.0: 31.82 → 33"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "chg",
-   "text": "Muse Spark 1.3 · Artificial Analysis Intelligence Index v5.0: 36 → 37"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "chg",
-   "text": "Muse Spark Open · Design Arena · 3D Design: 1281 → 1263"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "chg",
-   "text": "Nemotron 3.5 Super VL · Design Arena · 3D Design: 1127 → 1133"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "chg",
-   "text": "Claude Sonnet 5 · Design Arena · Blender 3D (agents): 1005 → 1000"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_source",
-   "text": "New source: Meituan LongCat-2.5 blog (Introducing LongCat-2.5)",
-   "url": "https://longcat.ai/blog/longcat-2.5/"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_source",
-   "text": "New source: R40 Research - Kimi K3.1 Pro Recalls and Enforces Hidden Test Rules",
-   "url": "https://r40.org/papers/kimi_k31_benchmark_audit.pdf"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_source",
-   "text": "New source: DataAnalyticsBench (Plotly)",
-   "url": "https://plotly.com/blog/introducing-dataanalyticsbench/"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_source",
-   "text": "New source: Ricursive Ripple-65B Preview model card",
-   "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_source",
-   "text": "New source: Kimi K3.1 Pro model card (Hugging Face)",
-   "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "status",
-   "text": "Kimi K3.1 Pro now open weights",
-   "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_model",
-   "text": "New model: Ripple-65B Preview (Ricursive Intelligence)",
-   "url": "https://www.ricursive.com/ripple"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_model",
-   "text": "New model: Hy4 (Tencent)",
-   "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/"
-  },
-  {
-   "date": "2026-11-04",
-   "kind": "highlight",
-   "text": "AA Index minor update v5.0.1 (CritPt v2 switched to the revised dataset): Gemini 4 Carbon high 60 · Opus 5.5 max 59 · Sonnet 5.5 max 55; old CritPt v2 data removed, 17 models retested"
   }
  ]
 }

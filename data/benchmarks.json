@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-06",
  "benchmarks": [
   {
    "id": "3jsbench",
@@ -6575,6 +6575,82 @@
    "added_by": "auto",
    "added": "2026-11-25",
    "internal": false
+  },
+  {
+   "id": "fmr-bench-ai-swe",
+   "name": "FMR-Bench AI SWE (Amazon internal)",
+   "category": "coding",
+   "scope": "Amazon FMR internal software-engineering tasks",
+   "feature": "Internal benchmark built and run by Amazon; not publicly runnable",
+   "metric": "% pass@1",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "internal": true,
+   "added_by": "auto",
+   "added": "2026-12-06",
+   "leaderboard": null
+  },
+  {
+   "id": "fmr-bench-ultra-long-horizon",
+   "name": "FMR-Bench Ultra Long Horizon (Amazon internal)",
+   "category": "coding",
+   "scope": "Amazon FMR internal very long-horizon coding tasks",
+   "feature": "Internal benchmark built and run by Amazon; not publicly runnable",
+   "metric": "% pass@1",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "internal": true,
+   "added_by": "auto",
+   "added": "2026-12-06",
+   "leaderboard": null
+  },
+  {
+   "id": "fmr-bench-code-quality",
+   "name": "FMR-Bench Code Quality (Amazon internal)",
+   "category": "coding",
+   "scope": "Amazon FMR internal rubric-graded code quality",
+   "feature": "Internal benchmark built and run by Amazon; not publicly runnable",
+   "metric": "rubric score",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "internal": true,
+   "added_by": "auto",
+   "added": "2026-12-06",
+   "leaderboard": null
+  },
+  {
+   "id": "minimax-code-plus-plus",
+   "name": "Code++ (MiniMax internal)",
+   "category": "coding",
+   "scope": "50 internal coding-agent tasks, 8 runs per task",
+   "feature": "Internal benchmark built and run by MiniMax; not publicly runnable",
+   "metric": "% mean pass rate",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "internal": true,
+   "added_by": "auto",
+   "added": "2026-12-06",
+   "leaderboard": null
+  },
+  {
+   "id": "vals-cua-work",
+   "name": "Vals CUA-bench Work",
+   "category": "agentic",
+   "scope": "Computer-use agents doing professional tasks in real desktop applications from screenshots",
+   "feature": "Accuracy over a 40-task test split (5 tasks in each of 8 applications); same system prompt and harness (Vals' Valkyrie) for all models; effort not stated",
+   "size": "40 tasks",
+   "metric": "% accuracy",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://www.vals.ai/benchmarks/cua_work",
+   "added_by": "auto",
+   "added": "2026-12-06",
+   "internal": false,
+   "leaderboard": "https://www.vals.ai/benchmarks/cua_work"
   }
  ]
 }

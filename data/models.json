@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-06",
  "models": [
   {
    "id": "qwen3.8-27b",
@@ -4091,7 +4091,7 @@
    "params_active_b": null,
    "arch": null,
    "url": "https://z.ai/blog/glm-5.4",
-   "note": "Announced 2026-11-23 for all GLM Coding Plan users; Z.ai's launch post 'Toward Generalized Coding with Our First Loop Transformer' and developer documentation describe it as Z.ai's latest flagship and the first built on its Loop Transformer architecture: 1M-token context (1,048,576), up to 128K output tokens, video, image, text and file input. Pay-per-token API since 2026-12-02: Z.ai's documentation lists API model code glm-5.4 and no longer carries the security-assessment notice; OpenRouter lists z-ai/glm-5.4 (created 2026-12-02) with Z.ai as a provider at $1.40 / $4.40 per 1M input / output tokens (cached input $0.26), the same as GLM-5.3; other hosts on OpenRouter list the same price except one at $0.40 / $2.464. Z.ai's own pricing page does not list GLM-5.4 yet. No weights on Z.ai's Hugging Face organisation as of 2026-12-03; no parameter count or GLM-5.4 benchmark results published. Z.ai's GLM releases before it had open weights.",
+   "note": "Announced 2026-11-23 for all GLM Coding Plan users; Z.ai's launch post 'Toward Generalized Coding with Our First Loop Transformer' and developer documentation describe it as Z.ai's latest flagship and the first built on its Loop Transformer architecture: 1M-token context (1,048,576), up to 128K output tokens, video, image, text and file input. Pay-per-token API since 2026-12-02 (API model code glm-5.4); Z.ai's pricing page now lists GLM-5.4 at $1.40 / $4.40 per 1M input / output tokens (cached input $0.26), the same as GLM-5.3; also on OpenRouter (z-ai/glm-5.4, created 2026-12-02) and Mistral's cloud (from 2026-12-02). No weights on Z.ai's Hugging Face organisation as of 2026-12-06 (newest listed repositories are GLM-5.3); no parameter count published. Z.ai's GLM releases before it had open weights.",
    "search_terms": [
     "GLM-5.4",
     "GLM 5.4"
@@ -4323,9 +4323,9 @@
    "params_total_b": 1100,
    "params_active_b": 55,
    "arch": "moe",
-   "params_note": "Parameter count from Artificial Analysis",
-   "url": "https://www.vals.ai/models/amazon_ergo-1.0",
-   "note": "Amazon model released 2026-12-01. Artificial Analysis lists it with open weights under the Amazon Ergo Open Weight License, 1.1T total / 55B active parameters, 1M-token context and $1.00 / $3.00 per 1M input / output tokens; Vals lists the same context and price. First Amazon model tracked here.",
+   "params_note": "Parameter count from Amazon's model card on Hugging Face (also listed by Artificial Analysis)",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "note": "Amazon's first open-weight model, released 2026-12-01 (Amazon launch post 'Amazon Ergo: A fast, cost-effective open-weights model'; model card Amazon-FMR/Ergo on Hugging Face). Per the model card: MoE transformer with 1.1T total / 55B active parameters (256 routed experts, 8 active per token, plus 1 shared), 1M-token context (1,048,576), 128K max output, knowledge cutoff June 2026; it always reasons and exposes no reasoning-effort setting. Weights in MXFP4, MXFP8 and BF16 under the Amazon Ergo Open-Weights License (commercial use allowed subject to an acceptable use policy; AWS's product page says a separate agreement is needed for model-as-a-service offerings above US$20M yearly revenue). Amazon Bedrock price $1.00 / $3.00 per 1M input / output tokens (cached input $0.03); a faster Turbo mode is in limited preview without a published price.",
    "added_by": "import",
    "added": "2026-12-03",
    "hidden": false
@@ -4352,19 +4352,95 @@
     "Solar Mini 4.5 Preview",
     "Upstage: Solar Mini 4.5 (Preview)",
     "solar-mini-4-5",
+    "solar-mini-4-5-261203",
     "solar-mini-4-5-preview",
     "upstage/solar-mini-4-5"
+   ],
+   "tier": "small",
+   "params_total_b": 34,
+   "params_active_b": 3,
+   "arch": "moe",
+   "url": "https://console.upstage.ai/docs/models/solar-mini-4-5-preview",
+   "params_url": "https://console.upstage.ai/docs/models/solar-mini-4-5-preview",
+   "note": "Successor of Solar Mini 4 in Upstage's compact line. Preview solar-mini-4-5-preview released 2026-11-23 (OpenRouter upstage/solar-mini-4-5, listed 2026-11-24). Official release on 2026-12-03 per Upstage's model documentation: version solar-mini-4-5-261203, alias solar-mini-4-5; the preview id and the solar-mini-4 alias are routed to it. Solar Mini 4 (solar-mini-4-260922) is fully deprecated on 2026-12-30 (KST) per Upstage's earlier notice. Documentation: 34B total / 3B active parameters (MoE), 512K context, 128K max output, training data cut-off Aug 2026, English, Korean and Japanese, chat, reasoning, structured outputs and tool calling; weights not published. List price $0.10 / $0.40 per 1M input / output tokens (cached $0.01); currently a 90% promotional discount ($0.01 / $0.04); Upstage's pricing page earlier showed the discount to 2026-12-16 and $0.05 / $0.20 from then. No launch post or benchmark table from Upstage as of 2026-12-06.",
+   "params_note": "Parameter count from Upstage's model documentation (34B total / 3B active since the official release; 35B in the preview documentation)",
+   "added_by": "import",
+   "added": "2026-12-03",
+   "hidden": false
+  },
+  {
+   "id": "minimax-m4",
+   "name": "MiniMax M4",
+   "vendor": "MiniMax",
+   "family": "MiniMax M4",
+   "gen": 0,
+   "line": "flagship",
+   "released": "2026-12-03",
+   "open_weights": false,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "default_effort": null,
+   "price_in": 0.8,
+   "price_out": 3.1,
+   "context": 1000000,
+   "aliases": [
+    "MiniMax M4",
+    "MiniMax-M4",
+    "minimax-m4",
+    "minimax/minimax-m4",
+    "minimax_MiniMax-M4"
+   ],
+   "tier": "flagship",
+   "params_total_b": 2740,
+   "params_active_b": 66,
+   "arch": "moe",
+   "params_note": "Parameter count from MiniMax's technical report and launch post",
+   "url": "https://www.minimax.io/blog/m4",
+   "note": "MiniMax flagship released 2026-12-03 (launch post 'MiniMax M4: The Intelligence Frontier Under Compute Constraints', technical report on GitHub): natively multimodal MoE, 2.74T total / 66B active parameters, MiniMax Sparse Attention 2, 1M-token context, five reasoning effort levels (low to max). API model MiniMax-M4 at $0.80 / $3.10 per 1M input / output tokens (cache read $0.05) per MiniMax's pricing page. Weights not yet published: the GitHub README says 'We will release the weights soon' and the launch post targets 'within the next few weeks'.",
+   "added_by": "import",
+   "added": "2026-12-06",
+   "hidden": false
+  },
+  {
+   "id": "qwen4-35b-a3b",
+   "name": "Qwen4 35B-A3B",
+   "vendor": "Alibaba",
+   "family": "Qwen4",
+   "gen": 0,
+   "line": "small",
+   "released": "2026-12-04",
+   "open_weights": true,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "xhigh"
+   ],
+   "default_effort": "high",
+   "price_in": 0.06,
+   "price_out": 0.36,
+   "context": 1048576,
+   "aliases": [
+    "Qwen/Qwen4-35B-A3B",
+    "Qwen4 35B A3B",
+    "Qwen4 35B-A3B",
+    "Qwen4-35B-A3B",
+    "qwen4-35b-a3b"
    ],
    "tier": "small",
    "params_total_b": 35,
    "params_active_b": 3,
    "arch": "moe",
-   "url": "https://console.upstage.ai/docs/models/solar-mini-4-5-preview",
-   "params_url": "https://console.upstage.ai/docs/models/solar-mini-4-5-preview",
-   "note": "Successor of Solar Mini 4 in Upstage's compact line. Preview solar-mini-4-5-preview released 2026-11-23 (OpenRouter upstage/solar-mini-4-5, listed 2026-11-24). Upstage's model documentation states that Solar Mini 4.5 is officially released on 2026-12-03, that requests to the preview id are then routed to solar-mini-4-5, and that from 2026-12-03 (KST) the solar-mini-4 and solar-mini4 aliases point to solar-mini-4-5; Solar Mini 4 (solar-mini-4-260922) is fully deprecated on 2026-12-30 (KST). Documentation: 35B total / 3B active parameters (MoE), 512K context, 128K max output, training data cut-off Aug 2026, English, Korean and Japanese, chat, reasoning mode, structured outputs and tool calling; weights not published. List price $0.10 / $0.40 per 1M input / output tokens (cached $0.01); Upstage's pricing page shows a 90% discount ($0.01 / $0.04) to 2026-12-16 and $0.05 / $0.20 from 2026-12-16. No launch post or benchmark table from Upstage as of 2026-12-03.",
-   "params_note": "Parameter count from Upstage's model documentation",
+   "params_note": "35B total / 3B active per Qwen's model card, plus about 20B n-gram embedding and 2B MTP parameters (57B in the safetensors metadata)",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "note": "First open-weight model of Alibaba's Qwen4 series, released about 2026-12-04 (Hugging Face card, BibTeX December 2026; Alibaba Cloud documentation updated 2026-12-04). Apache-2.0. Sparse MoE with Gated DeltaNet and Qwen Sparse Attention layers, text, image and video input, 1,048,576-token native context; reasoning_effort xhigh / high (default) / low / off. Alibaba Cloud Model Studio list price $0.06 / $0.36 per 1M input / output tokens (Singapore; cache hit $0.003).",
    "added_by": "import",
-   "added": "2026-12-03",
+   "added": "2026-12-06",
    "hidden": false
   }
  ],
@@ -4411,6 +4487,7 @@
   "space-bunny-alpha",
   "SWE-1.7 Lightning",
   "SWE-2 Flash",
-  "Ultramarine 1 Flash"
+  "Ultramarine 1 Flash",
+  "GPT-5.6 Cyber"
  ]
 }
