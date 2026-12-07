@@ -1,6 +1,128 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "entries": [
+  {
+   "date": "2026-12-07",
+   "kind": "highlight",
+   "text": "Scale Labs boards added: Cooperation Bench (21 models; GPT-6.2 Astra leads at 38.67% Pass^3, Claude Fable 5.2 36.0%) and RSI Bench (13 models; GPT-6.2 Astra 29.7%, Claude Fable 5.2 27.4%, Claude Opus 5.5 26.4%)."
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "highlight",
+   "text": "GLM-5.4 gets its first Epoch AI results: GPQA Diamond 91%, FrontierMath Tiers 1-3 67%, Tier 4 41%, OTIS Mock AIME 97%."
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "highlight",
+   "text": "Ling 3.2 Flash appears in the Artificial Analysis Intelligence Index (v5.0.2) for the first time, at 33; AA lists no public API price."
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "highlight",
+   "text": "Ergo 1.0 enters the official Terminal-Bench 4.1 board at 33.9% (mini-swe-agent, max effort); Artificial Analysis reports 49.0 for it with the same harness."
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "highlight",
+   "text": "Design Arena (now served at intelligence.ai) adds GLM-5.4 on 3D (1327) and Website (1250), and Qwen4 35B-A3B on Website (1205)."
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "highlight",
+   "text": "Reputation: Qwen4 35B-A3B gets its first entry (24 first-hand Hacker News opinions, mostly positive, many about local speed); Claude Opus 5.5, Claude Fable 5.2, Gemini 4 Neon and GPT-6.2 Astra / Sol updated."
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "highlight",
+   "text": "OpenRouter weekly tokens (data through 2026-12-06): Claude Opus 5.5 rises from 8.18T to 9.21T; GLM-5.3 returns to the top 10 and Gemini 4 Neon leaves it."
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "summary",
+   "text": "This update: 54 new scores, 97 best-score changes"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "new_bench",
+   "text": "New benchmark: Cooperation Bench (Scale Labs) (21 models)"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "new_bench",
+   "text": "New benchmark: RSI Bench (Scale Labs) (13 models)"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "chg",
+   "text": "Hy4 flash · OpenRouter weekly tokens: 13.7 → 10.7"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "chg",
+   "text": "DeepSeek V4.1 Flash · OpenRouter weekly tokens: 107 → 85.9"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "chg",
+   "text": "Claude Opus 5.5 · OpenRouter weekly tokens: 8.18 → 9.21"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "chg",
+   "text": "GPT-6 Luna · OpenRouter weekly tokens: 7.29 → 7.42"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "chg",
+   "text": "GLM-5.3 Flash · OpenRouter weekly tokens: 12.2 → 12"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "chg",
+   "text": "Nemotron 3 Ultra 550B-A55B · OpenRouter weekly tokens: 4.56 → 4.63"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "chg",
+   "text": "MiniMax M4 · Design Arena · Game Dev: 1299 → 1317"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "chg",
+   "text": "MiniMax M3.1 Flash · OpenRouter weekly tokens: 4.8 → 4.76"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "chg",
+   "text": "GLM-5.4 · Design Arena · Game Dev: 1296 → 1306"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "chg",
+   "text": "Qwen4 35B-A3B · Design Arena · Game Dev: 1243 → 1236"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "chg",
+   "text": "Ergo 1.0 · Design Arena · 3D Design: 1331 → 1338"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "chg",
+   "text": "Qwen4 35B-A3B · Design Arena · 3D Design: 1183 → 1189"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "new_source",
+   "text": "New source: Scale Labs – RSI Bench",
+   "url": "https://labs.scale.com/leaderboard/rsi-bench"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "new_source",
+   "text": "New source: Scale Labs – Cooperation Bench",
+   "url": "https://labs.scale.com/leaderboard/cooperation-bench"
+  },
   {
    "date": "2026-12-06",
    "kind": "highlight",
@@ -1977,132 +2099,6 @@
    "date": "2026-11-10",
    "kind": "chg",
    "text": "Claude Opus 5.5 · FACTS Benchmark Suite: 64 → 66.5"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_source",
-   "text": "New source: Tencent Hy blog: Introducing Hy4",
-   "url": "https://hy.tencent.ai/research/hy4"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_source",
-   "text": "New source: Scale Labs – SWE Atlas v1.1",
-   "url": "https://labs.scale.com/leaderboard/swe-atlas?tab=overall"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_source",
-   "text": "New source: Doubleword - I Spent $1000 Making LLMs Play Competitive Pokemon",
-   "url": "https://blog.doubleword.ai/llms-play-pokemon"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_source",
-   "text": "New source: Meta - Muse Ember launch post",
-   "url": "https://research.meta.ai/blog/muse-ember"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_source",
-   "text": "New source: Thinking Machines - Inkling 2 Small launch post",
-   "url": "https://thinkingmachines.ai/news/inkling-2-small/"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_source",
-   "text": "New source: Anthropic - Claude Fable 5.2 and Mythos 5.2 launch post",
-   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "status",
-   "text": "LongCat-2.5 now open weights",
-   "url": "https://huggingface.co/meituan-longcat/LongCat-2.5"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_model",
-   "text": "New model: Inkling 2 Small (Thinking Machines)",
-   "url": "https://thinkingmachines.ai/news/inkling-2-small/"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_model",
-   "text": "New model: Muse Ember (Meta)",
-   "url": "https://research.meta.ai/blog/muse-ember"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_model",
-   "text": "New model: Claude Mythos 5.2 (Anthropic)",
-   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_model",
-   "text": "New model: Claude Fable 5.2 (Anthropic)",
-   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "highlight",
-   "text": "Tencent Hy4 GA released (11-04, 770B MoE, weights pending): Vals Index 59.35 (#13, 6.1 above Hy4 preview); Hy4 preview moved to previous generation, Hy3 removed from the leaderboard"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "highlight",
-   "text": "Kimi K3.1 Pro open weights (11-04, Hugging Face, modified MIT license); an R40 Research audit (11-03) reports that it reproduces hidden benchmark test rules. Reputation sample 47→59, positive 0.47 / negative 0.30"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "highlight",
-   "text": "New board DataAnalyticsBench (Plotly, 43 data-analysis tasks, saturated at the top): GPT-6.1 Sol, GPT-6 Astra 43 · Grok 4.7, Kimi K3.1 Pro, Hy4 42"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "highlight",
-   "text": "AA CritPt v2 (dataset revised 11-04) fills in the remaining 25 models: Muse Spark 1.3 max 48 · GPT-6 Luna max 43 · GLM-5.3 max 34 · MiMo-V2.6-Pro 34"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "highlight",
-   "text": "New model Ripple-65B Preview (Ricursive Intelligence, 65B dense, Apache-2.0): self-reported Terminal-Bench 2.1 80.5, no independent evaluation yet"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "highlight",
-   "text": "LongCat-2.5 official blog scores added (31, all self-reported): Terminal-Bench 2.1 88.4 · BrowseComp 91.9 · Terminal-Bench 4.0 38.5"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "highlight",
-   "text": "Scale HLE-Diamond: GPT-6.1 Terra 35.7 and DeepSeek V4.1 Flash 20.5 restored (the 11-04 read hit a stale cached page; they were never removed)"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "summary",
-   "text": "This update: 203 new scores, 87 best-score changes"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_bench",
-   "text": "New benchmark: 3DCodeBench (Text→3D) (1 model)"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_bench",
-   "text": "New benchmark: FinSearchComp (T3) (1 model)"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_bench",
-   "text": "New benchmark: LongCat AppDev (Meituan internal) (1 model)"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "new_bench",
-   "text": "New benchmark: LongCatClawBench (FORTE) (1 model)"
   }
  ]
 }

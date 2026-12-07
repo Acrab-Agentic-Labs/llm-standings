@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "benchmarks": [
   {
    "id": "3jsbench",
@@ -6651,6 +6651,38 @@
    "added": "2026-12-06",
    "internal": false,
    "leaderboard": "https://www.vals.ai/benchmarks/cua_work"
+  },
+  {
+   "id": "scale-cooperation-bench",
+   "name": "Cooperation Bench (Scale Labs)",
+   "category": "agentic",
+   "scope": "75 enterprise tasks whose completion depends on interacting with other people",
+   "feature": "Primary metric Pass^3: share of tasks on which all three of a model's runs pass; each model in its vendor or open agent harness",
+   "size": "75 tasks",
+   "metric": "% Pass^3",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://labs.scale.com/leaderboard/cooperation-bench",
+   "added_by": "auto",
+   "added": "2026-12-07",
+   "internal": false,
+   "leaderboard": "https://labs.scale.com/leaderboard/cooperation-bench"
+  },
+  {
+   "id": "scale-rsi-bench",
+   "name": "RSI Bench (Scale Labs)",
+   "category": "agentic",
+   "scope": "45 real research and development tasks where agents improve on a working baseline",
+   "feature": "Score = fraction of the gap between a calibrated baseline and the theoretical best that the agent closes; 0-100 scale",
+   "size": "45 tasks",
+   "metric": "% of gap closed",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://labs.scale.com/leaderboard/rsi-bench",
+   "added_by": "auto",
+   "added": "2026-12-07",
+   "internal": false,
+   "leaderboard": "https://labs.scale.com/leaderboard/rsi-bench"
   }
  ]
 }
