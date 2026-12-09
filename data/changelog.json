@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "entries": [
+  {
+   "date": "2026-12-09",
+   "kind": "highlight",
+   "text": "New model: Muse Ember 1.1 (Meta, announced 2026-12-07, closed weights, $0.07 / $0.35 per 1M tokens). First independent results: Artificial Analysis Intelligence Index 41 (Muse Ember 1.0: 36), Vals Index 61.73%, Arena WebDev 1641.9. Muse Ember 1.0 moves to the previous generation."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "highlight",
+   "text": "GLM-5.4 and MiniMax M4 appear on more Vals.ai boards: GLM-5.4 scores 56.17% on the Vals Index; MiniMax M4 scores 83.81% on LegalBench."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "highlight",
+   "text": "New board: PreTrainBench, where coding agents train a base model from scratch on 16 H100s in 24 hours. Gemini 4 Neon (Antigravity) leads with an average of 35.6, ahead of GPT-6.2 Astra (Codex CLI) at 34.7 and Claude Opus 5.5 (Claude Code) at 31.8."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "highlight",
+   "text": "Deepnote re-ran its Agent Initiative Benchmark with 150 task variants. The new version is stored as a separate benchmark and the earlier one is marked superseded; GPT-6 Astra leads at 9.06."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "highlight",
+   "text": "Kaggle FACTS adds Gemini 4 Neon (81.0), GPT-6.2 Sol (78.1) and GPT-6.2 Astra (77.7)."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "highlight",
+   "text": "Solar Mini 4.5 gets its first Artificial Analysis Intelligence Index score: 24."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "highlight",
+   "text": "Reputation: Qwen4 35B-A3B now has 44 first-hand opinions on Hacker News, mostly positive; Claude Opus 5.5 reaches 518."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "summary",
+   "text": "This update: 107 new scores, 219 best-score changes"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "new_scores",
+   "text": "Muse Ember 1.1 gets its first scores (23)"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "new_bench",
+   "text": "New benchmark: Agent Initiative Benchmark (Deepnote), 150 variants (11 models)"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "new_bench",
+   "text": "New benchmark: PreTrainBench (benchmark average) (9 models)"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "new_bench",
+   "text": "New benchmark: PreTrainBench (test bits per byte) (9 models)"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "chg",
+   "text": "MiniMax M4 · ProgramBench: 40 → 1.5"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "chg",
+   "text": "Hy4 flash · OpenRouter weekly tokens: 10.7 → 8.55"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "chg",
+   "text": "DeepSeek V4.1 Flash · OpenRouter weekly tokens: 85.9 → 77.8"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "chg",
+   "text": "Inkling 2 Mini · Epoch Chess Puzzles: 39 → 42"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "chg",
+   "text": "GLM-5.3 · OpenRouter weekly tokens: 3.99 → 3.72"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "chg",
+   "text": "Claude Opus 5.5 · OpenRouter weekly tokens: 9.21 → 9.82"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "chg",
+   "text": "GLM-5.3 Flash · OpenRouter weekly tokens: 12 → 12.6"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "chg",
+   "text": "Kimi K3.1 Pro · OpenRouter weekly tokens: 4.78 → 4.98"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "chg",
+   "text": "MiniMax M3.1 Flash · OpenRouter weekly tokens: 4.76 → 4.64"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "chg",
+   "text": "GLM-5.4 · Design Arena · 3D Design: 1327 → 1297"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "chg",
+   "text": "Qwen4 35B-A3B · Design Arena · Website: 1205 → 1230"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "chg",
+   "text": "Nemotron 3 Ultra 550B-A55B · OpenRouter weekly tokens: 4.63 → 4.56"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "new_source",
+   "text": "New source: PreTrainBench",
+   "url": "https://pretrainbench.org"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "new_model",
+   "text": "New model: Muse Ember 1.1 (Meta)",
+   "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"
+  },
   {
    "date": "2026-12-07",
    "kind": "highlight",
@@ -1969,136 +2101,6 @@
    "date": "2026-11-10",
    "kind": "highlight",
    "text": "Kaggle Game Arena: Gemini 4 Carbon debuts at #1 (unified 627, chess 1643). Epoch recomputed its Capabilities Index (GPT-6.1 Sol 167.8 → 168.9, Mistral Large 4 150.6 → 154.7)"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "highlight",
-   "text": "Reputation: Claude Opus 5.5 sample 237 → 315. A large Hacker News thread (11-09) reports a perceived reasoning change since about Nov 3; users who re-ran their own tests and the LiveNerf tracker report no measurable change. Claude Fable 5.2 (27 opinions): praise for coding and speed, complaints mostly about subscription quota"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "highlight",
-   "text": "New boards: Doubleword Pokémon Showdown tournament (8 models); Plotly DataAnalyticsBench adds 7 models, including Ripple-65B Preview (35 / 43)"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "summary",
-   "text": "This update: 303 new scores, 426 best-score changes"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_scores",
-   "text": "Claude Fable 5.2 gets its first scores (37)"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_scores",
-   "text": "Claude Mythos 5.2 gets its first scores (4)"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_scores",
-   "text": "Inkling 2 Small gets its first scores (55)"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_scores",
-   "text": "Muse Ember gets its first scores (27)"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_bench",
-   "text": "New benchmark: SWE Atlas v1.1 (Overall) (16 models)"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_bench",
-   "text": "New benchmark: SWE Atlas v1.1 – Codebase QnA (16 models)"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_bench",
-   "text": "New benchmark: SWE Atlas v1.1 – Refactoring (16 models)"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_bench",
-   "text": "New benchmark: SWE Atlas v1.1 – Test Writing (16 models)"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_bench",
-   "text": "New benchmark: Doubleword Pokemon Showdown tournament (Elo) (8 models)"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_bench",
-   "text": "New benchmark: CyScenarioBench (3 models)"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "new_bench",
-   "text": "+3 more new benchmarks: WANDR (relaxed score), PMPP-Hard (AUC, task-hours 0-10h), PostTrainBench v1.2"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "chg",
-   "text": "gpt-oss-120b · AutomationBench-AA: 0 → 0.2"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "chg",
-   "text": "Gemini 3.1 Pro · FACTS Benchmark Suite: 60.6 → 69.1"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "chg",
-   "text": "Claude Opus 5.5 · Design Arena · Blender 3D (agents): 1275 → 1409"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "chg",
-   "text": "Claude Opus 5.5 · OSWorld 2.0: 81.8 → 87.2"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "chg",
-   "text": "Claude Opus 5.5 · AutomationBench: 40 → 42.5"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "chg",
-   "text": "GPT-6 Astra · Design Arena · Blender 3D (agents): 1351 → 1427"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "chg",
-   "text": "GPT-6.1 Sol · Design Arena · Blender 3D (agents): 1296 → 1364"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "chg",
-   "text": "gpt-oss-120b · GDP.pdf (Surge AI): 4 → 4.2"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "chg",
-   "text": "gpt-oss-120b · Humanity's Last Exam (Diamond): 4 → 3.8"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "chg",
-   "text": "GPT-6 Luna · FACTS Benchmark Suite: 62.3 → 64.8"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "chg",
-   "text": "Gemini 3.8 Flash · FACTS Benchmark Suite: 68.5 → 71.2"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "chg",
-   "text": "Claude Opus 5.5 · FACTS Benchmark Suite: 64 → 66.5"
   }
  ]
 }

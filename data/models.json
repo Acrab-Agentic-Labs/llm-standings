@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "models": [
   {
    "id": "qwen3.8-27b",
@@ -3577,7 +3577,7 @@
    "name": "Muse Ember",
    "vendor": "Meta",
    "family": "Muse Ember",
-   "gen": 0,
+   "gen": 1,
    "line": "small",
    "released": "2026-11-09",
    "open_weights": false,
@@ -4441,6 +4441,45 @@
    "note": "First open-weight model of Alibaba's Qwen4 series, released about 2026-12-04 (Hugging Face card, BibTeX December 2026; Alibaba Cloud documentation updated 2026-12-04). Apache-2.0. Sparse MoE with Gated DeltaNet and Qwen Sparse Attention layers, text, image and video input, 1,048,576-token native context; reasoning_effort xhigh / high (default) / low / off. Alibaba Cloud Model Studio list price $0.06 / $0.36 per 1M input / output tokens (Singapore; cache hit $0.003).",
    "added_by": "import",
    "added": "2026-12-06",
+   "hidden": false
+  },
+  {
+   "id": "muse-ember-1.1",
+   "name": "Muse Ember 1.1",
+   "vendor": "Meta",
+   "family": "Muse Ember",
+   "gen": 0,
+   "line": "small",
+   "released": "2026-12-07",
+   "open_weights": false,
+   "efforts": [
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "default_effort": null,
+   "price_in": 0.07,
+   "price_out": 0.35,
+   "context": 1000000,
+   "aliases": [
+    "Muse Ember 1.1",
+    "Muse Ember 1.1 (Max)",
+    "Muse Ember 1.1 (max)",
+    "Muse Ember 1.1 Max",
+    "meta/muse-ember-1.1",
+    "muse-ember-1.1"
+   ],
+   "tier": "small",
+   "params_total_b": null,
+   "params_active_b": null,
+   "arch": null,
+   "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+   "note": "Successor of Muse Ember 1.0, announced 2026-12-07; closed weights, parameter count not disclosed. Meta Model API id muse-ember-1.1. $0.07 / $0.35 per 1M tokens (cached input $0.002), no long-context premium; free on Meta Model API and partner platforms until 2026-12-15 (list price stored). 1M context. Effort list = generic Meta API values minus 'none' (Meta's charts use max).",
+   "added_by": "import",
+   "added": "2026-12-09",
    "hidden": false
   }
  ],

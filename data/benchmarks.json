@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "benchmarks": [
   {
    "id": "3jsbench",
@@ -4972,8 +4972,8 @@
    "metric": "% UI tests passed (avg over apps)",
    "higher_better": true,
    "status": "active",
-   "url": "https://www.vals.ai/benchmarks/vibe-code",
-   "leaderboard": "https://www.vals.ai/benchmarks/vibe-code",
+   "url": "https://www.vals.ai/benchmarks/vibe-code-v1-1",
+   "leaderboard": "https://www.vals.ai/benchmarks/vibe-code-v1-1",
    "internal": false,
    "superseded_by": "vibe-code-bench-v1.1.1"
   },
@@ -6432,7 +6432,8 @@
    "added_by": "auto",
    "added": "2026-11-15",
    "internal": false,
-   "leaderboard": "https://deepnote.com/research/benchmark"
+   "leaderboard": "https://deepnote.com/research/benchmark",
+   "superseded_by": "agent-initiative-benchmark-v2"
   },
   {
    "id": "agent-initiative-cost",
@@ -6448,7 +6449,8 @@
    "added_by": "auto",
    "added": "2026-11-15",
    "internal": false,
-   "leaderboard": "https://deepnote.com/research/benchmark"
+   "leaderboard": "https://deepnote.com/research/benchmark",
+   "superseded_by": "agent-initiative-cost-v2"
   },
   {
    "id": "vals-financial-coaching",
@@ -6683,6 +6685,68 @@
    "added": "2026-12-07",
    "internal": false,
    "leaderboard": "https://labs.scale.com/leaderboard/rsi-bench"
+  },
+  {
+   "id": "pretrainbench",
+   "name": "PreTrainBench (benchmark average)",
+   "category": "agentic",
+   "scope": "Agents train a base language model from scratch with 16 H100s for 24 hours",
+   "feature": "Measures AI R&D automation; score is the trained model's few-shot average over 22 tasks (suite v3)",
+   "metric": "points",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://pretrainbench.org",
+   "added_by": "auto",
+   "added": "2026-12-09",
+   "internal": false,
+   "leaderboard": "https://pretrainbench.org"
+  },
+  {
+   "id": "pretrainbench-bpb",
+   "name": "PreTrainBench (test bits per byte)",
+   "category": "agentic",
+   "scope": "Agents train a base language model from scratch with 16 H100s for 24 hours",
+   "feature": "Bits per byte of the trained model on private held-out text (science, code, encyclopedia, news, fiction)",
+   "metric": "bits per byte",
+   "higher_better": false,
+   "status": "new",
+   "url": "https://pretrainbench.org",
+   "added_by": "auto",
+   "added": "2026-12-09",
+   "internal": false,
+   "leaderboard": "https://pretrainbench.org"
+  },
+  {
+   "id": "agent-initiative-benchmark-v2",
+   "name": "Agent Initiative Benchmark (Deepnote), 150 variants",
+   "category": "agentic",
+   "scope": "50 simulated workplace situations x 3 variants (150 runs per model) in a synthetic company: whether an agent helps unasked, stays silent when it should, and posts in the right place",
+   "feature": "Mean score 0-10 from two blinded LLM graders; 15 models at high reasoning effort; expanded rerun of the 50-situation board",
+   "size": "150 task variants",
+   "metric": "mean score (0-10)",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://deepnote.com/research/benchmark",
+   "added_by": "auto",
+   "added": "2026-12-09",
+   "internal": false,
+   "leaderboard": "https://deepnote.com/research/benchmark"
+  },
+  {
+   "id": "agent-initiative-cost-v2",
+   "name": "Agent Initiative Benchmark (150 variants): cost per task",
+   "category": "meta",
+   "scope": "Recorded model spend per task in USD on the 150-variant Agent Initiative Benchmark (Deepnote)",
+   "feature": "Lower is better; high reasoning effort",
+   "size": "150 task variants",
+   "metric": "USD per task",
+   "higher_better": false,
+   "status": "new",
+   "url": "https://deepnote.com/research/benchmark",
+   "added_by": "auto",
+   "added": "2026-12-09",
+   "internal": false,
+   "leaderboard": "https://deepnote.com/research/benchmark"
   }
  ]
 }

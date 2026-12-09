@@ -8,7 +8,7 @@ How close is a 100B open model to the frontier? Updated every two days.
 **[Live leaderboard →](https://acrab-agentic-labs.github.io/llm-standings/)**
 
 <!-- badges:start -->
-![updated every 2 days](https://img.shields.io/badge/updated-every%202%20days-4c78a8) ![code MIT](https://img.shields.io/badge/code-MIT-555) ![data CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-555) ![models 126](https://img.shields.io/badge/models-126-d9734e) ![benchmarks 454](https://img.shields.io/badge/benchmarks-454-d9734e) ![sources 214](https://img.shields.io/badge/sources-214-d9734e)
+![updated every 2 days](https://img.shields.io/badge/updated-every%202%20days-4c78a8) ![code MIT](https://img.shields.io/badge/code-MIT-555) ![data CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-555) ![models 127](https://img.shields.io/badge/models-127-d9734e) ![benchmarks 458](https://img.shields.io/badge/benchmarks-458-d9734e) ![sources 215](https://img.shields.io/badge/sources-215-d9734e)
 <!-- badges:end -->
 
 ---
@@ -31,15 +31,15 @@ The full method, including how saturated and stale benchmarks are handled, is in
 
 ## Snapshot
 
-Overall percentile across categories, independent results only. As of **2026-12-07**; see the [live leaderboard](https://acrab-agentic-labs.github.io/llm-standings/) for today's numbers.
+Overall percentile across categories, independent results only. As of **2026-12-09**; see the [live leaderboard](https://acrab-agentic-labs.github.io/llm-standings/) for today's numbers.
 
 | | Model | Size | Overall | Rank | Evidence |
 |---|---|---|---:|---:|---|
-| Closed frontier | Claude Fable 5.2 | undisclosed | 79.9 | 1 / 100 | 58 evals · 9 categories |
-| Best open model | Kimi K3.1 Pro | 2.8T, 104B active | 60.1 | 20 / 100 | 59 evals · 10 categories |
-| Best open, 40–150B | Qwen3.8 Flash-Next | 125B, 6B active | 50.9 | 35 / 100 | 11 evals · 4 categories |
+| Closed frontier | Claude Fable 5.2 | undisclosed | 79.3 | 1 / 102 | 60 evals · 9 categories |
+| Best open model | Kimi K3.1 Pro | 2.8T, 104B active | 59.9 | 20 / 102 | 61 evals · 10 categories |
+| Best open, 40–150B | Qwen3.8 Flash-Next | 125B, 6B active | 50.8 | 36 / 102 | 11 evals · 4 categories |
 
-Claude Fable 5.2 (released Nov 9) leads with results in 9 of 11 categories. Gemini 4 Neon is second (77.1) with results in 8 categories, ahead of Claude Opus 5.5 (76.0, 77 evals across all 11 categories) and GPT-6.2 Astra (75.9, 9 categories).
+Claude Fable 5.2 (released Nov 9) leads with results in 9 of 11 categories. Gemini 4 Neon is second (78.1) with results in 8 categories, ahead of GPT-6.2 Astra (76.2, 9 categories) and Claude Opus 5.5 (75.7, 79 evals across all 11 categories).
 
 ## Using the data
 

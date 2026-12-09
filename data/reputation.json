@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "sentiment": [
   {
    "model": "claude-sonnet-5.5",
@@ -2841,78 +2841,136 @@
    "quotes_withheld": 4
   },
   {
-   "model": "ergo-1.0",
-   "pos": 0.42,
-   "neg": 0.58,
-   "neu": 0.0,
-   "n_samples": 13,
+   "model": "gpt-6.2-astra",
+   "pos": 0.37,
+   "neg": 0.61,
+   "neu": 0.02,
+   "n_samples": 58,
    "channels": [
     "hn"
    ],
    "aspects": {
-    "coding": 0.3,
-    "agent": -0.6,
-    "writing": null,
+    "coding": -0.3,
+    "agent": -0.4,
+    "writing": 0.0,
     "reasoning": 0.0,
-    "speed": 0.2,
-    "cost": null,
+    "speed": -0.2,
+    "cost": -0.2,
     "stability": -0.3,
-    "instruction": -0.2,
+    "instruction": -0.5,
     "hallucination": null
    },
    "praise": [
-    "fast generation in early tests, about 117 tok/s in one report",
-    "no issues on coding tasks in one early report",
-    "top grade on one company's data-analytics exam (one report)",
-    "quick to integrate into an existing product (one report)"
+    "concise, literal answers that do what is asked (Hacker News reports)",
+    "low cost per fix and short summaries in one user's coding benchmark",
+    "better structured responses and plans than GPT-6 Astra (one report)",
+    "fun, visually strong games from short prompts (one report)",
+    "at the frontier for 3D modeling and engineering tasks when pushed to keep going (Hacker News reports)",
+    "completes a series of tasks reliably and does proper code reviews (one report)",
+    "strong on complex codebases with adapted prompting and on hard logic (Hacker News reports since 11-25)",
+    "handles long overnight runs at high effort (one report)",
+    "won every game in one user's AI pickleball simulation (11-30)",
+    "formalising research papers in Lean; used for serious work alongside Gemini 4 Neon (Hacker News reports since 12-03)"
    ],
    "complaints": [
-    "tool calling failed or was unsupported on early OpenRouter endpoints (several reports)",
-    "speed and latency degraded under launch load (one report)",
-    "instruction following slightly behind Claude Sonnet 5.5 (one report)",
-    "no raw reasoning traces on Bedrock (one report)",
-    "odd fixation during a chess test (one report)"
+    "ignores instructions or adds unrequested work (several Hacker News reports)",
+    "loops or over-complicates simple bug fixes (one report)",
+    "stops tasks early or reports unfinished work as done (Hacker News reports)",
+    "seen as weaker than Claude models for coding (Hacker News reports)",
+    "gets sidetracked by unrelated setup steps (one report)",
+    "more expensive than GPT-6.2 Sol for similar scores at medium effort (one report)",
+    "short default answers that need follow-up prompts (one report)",
+    "needs closer supervision than GPT-6 Astra (one report)",
+    "refuses some tasks that Opus 5.5 completes (Hacker News reports since 11-25)",
+    "seen as a regression from GPT-6 Astra on investigative agent tasks (one report)",
+    "terse, compressed prose (Hacker News reports)",
+    "refused to complete a script retrieving the user's own credential (one report)",
+    "minimal implementations and heavy testing that never finish the work (Hacker News reports since 11-29)",
+    "lazy on multi-step tasks and short deep-research output (one report since 12-03)"
    ],
    "quotes": [
     {
-     "text": "Seeing about 117 TPS generation and 4.5s TTFT on a small coding task",
-     "url": "https://news.ycombinator.com/item?id=50722087",
+     "text": "I've found Astra 6.2 amazing to work with.",
+     "url": "https://news.ycombinator.com/item?id=50593137",
      "channel": "hn",
-     "date": "2026-12-01"
+     "date": "2026-11-21",
+     "note": "excerpt; the commenter values concise, literal answers"
     },
     {
-     "text": "the OpenRouter endpoint partially works but doesn't allow tool calling",
-     "url": "https://news.ycombinator.com/item?id=50719754",
+     "text": "The 6.2's responses were noticeably better.",
+     "url": "https://news.ycombinator.com/item?id=50535819",
      "channel": "hn",
-     "date": "2026-12-01",
-     "note": "excerpt"
+     "date": "2026-11-17",
+     "note": "compared with GPT-6 Astra on the commenter's own task"
     },
     {
-     "text": "its instruction following is slightly worse than sonnet 5.5",
-     "url": "https://news.ycombinator.com/item?id=50724183",
+     "text": "I switched back to 6-Astra and it had no trouble.",
+     "url": "https://news.ycombinator.com/item?id=50541470",
      "channel": "hn",
-     "date": "2026-12-02",
-     "note": "excerpt; the commenter also calls it fast"
+     "date": "2026-11-18",
+     "note": "after about 15 minutes of looping on a simple bug fix"
     },
     {
-     "text": "It's down to 35 tok/s now and the latency is astronomical.",
-     "url": "https://news.ycombinator.com/item?id=50730717",
+     "text": "It immediately got stuck trying to get gcloud auth sorted out",
+     "url": "https://news.ycombinator.com/item?id=50535806",
      "channel": "hn",
-     "date": "2026-12-02"
+     "date": "2026-11-17",
+     "note": "excerpt; a CSV analysis task"
+    },
+    {
+     "text": "Even 6.2 Astra is nowhere near as good as Claude models for coding.",
+     "url": "https://news.ycombinator.com/item?id=50558936",
+     "channel": "hn",
+     "date": "2026-11-19"
+    },
+    {
+     "text": "I've been extremely impressed with it.",
+     "url": "https://news.ycombinator.com/item?id=50610397",
+     "channel": "hn",
+     "date": "2026-11-23",
+     "note": "3D modeling, engineering and research tasks; the commenter notes short default answers"
+    },
+    {
+     "text": "Astra 6.2 was very disappointing.",
+     "url": "https://news.ycombinator.com/item?id=50607063",
+     "channel": "hn",
+     "date": "2026-11-23",
+     "note": "compared with GPT-6 Astra; more supervision needed"
+    },
+    {
+     "text": "it still falls behind unless your work is in science or math.",
+     "url": "https://news.ycombinator.com/item?id=50649102",
+     "channel": "hn",
+     "date": "2026-11-25",
+     "note": "excerpt; compared with Opus 5.5"
+    },
+    {
+     "text": "Astra 6.2 would not write the script to display it",
+     "url": "https://news.ycombinator.com/item?id=50704491",
+     "channel": "hn",
+     "date": "2026-11-30",
+     "note": "excerpt; retrieving the user's own credential from Jenkins"
+    },
+    {
+     "text": "i've had a ton of luck just pointing 6.2 Astra at random papers",
+     "url": "https://news.ycombinator.com/item?id=50789711",
+     "channel": "hn",
+     "date": "2026-12-07",
+     "note": "Lean formalisation of papers"
     }
    ],
-   "summary": "Mixed early Hacker News evidence in the first days after launch (13 first-hand opinions). Users report fast generation in early tests, smooth coding use and a good result on one company's data-analytics exam; critical reports concern tool calling that failed or was unsupported on early OpenRouter endpoints, slower generation and high latency under launch load, instruction following slightly behind Claude Sonnet 5.5 and missing reasoning traces on Bedrock. Most of the large launch discussion is about the license terms, Amazon's strategy and the model's size without stated own use; those comments are not counted.",
-   "sample_breakdown": "13 first-hand opinions from Hacker News, 12-01..12-04: launch thread 50718402 (aboutamazon.com post, about 270 comments read) plus exact-word comment search 'ergo' since 2026-12-02 00:00 UTC (Latin uses excluded). 4 positive (50722087 speed, 50722739 coding, 50726191 data-analytics exam, 50721031 integration), 6 negative (50719754, 50720614, 50720644 tool calling; 50730717 speed and latency; 50751837 no reasoning traces on Bedrock; 50724830 chess test), 3 mixed (50725703, 50724183 instruction following, 50762386 tool use). Not counted: license, strategy, size and benchmark discussion without own use, a promotional post by an inference-engine builder (50744431), questions and hosting notes. Several comments with allegations or insults did not report own use and are not counted.",
-   "date": "2026-12-06",
-   "method": "Claude read HN Algolia (launch thread item API and exact-word comment search since 2026-12-02) on 2026-12-06; mixed counted as 0.5 positive + 0.5 negative; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read",
-   "quotes_withheld": 0
+   "summary": "Hacker News evidence about three weeks after launch is mostly negative (58 first-hand opinions). Supporters describe concise, literal answers, better-structured plans than GPT-6 Astra, low cost per fix in one user's coding benchmark and, since 11-23, frontier-level 3D modeling, engineering and research work when users push it beyond its short default answers, plus reliable task series and code reviews. More users report instruction-following problems: ignoring explicit instructions, adding unrequested features, looping on simple fixes, getting sidetracked and stopping early or describing unfinished work as done; several rate it below Claude models for coding, and one finds it needs closer supervision than GPT-6 Astra. Many comments discuss mathematics results attributed to OpenAI models, refusal rates or the model's reasoning visibility without own use; those are not counted. A Hacker News discussion on 11-26 of a report that the GPT-6.2 models were tuned for lower cost added 14 version-specific opinions: some users find it strong on complex codebases, hard logic and long overnight runs, while more report that it stops tasks early, refuses some tasks, over-applies simplicity rules into skipped work, writes poor prose or falls behind Opus 5.5 outside science and mathematics. Since 11-27 three more Hacker News opinions: two users prefer other models for their coding work, and one finds it useful for formalising physics problems but prone to tangents and overstated results. Since 11-29 nine more Hacker News opinions, seven negative: users report minimal implementations, a refusal to finish a script for the user's own credential and moves to Google models; one user's pickleball simulation and one comparison with Fable 5.2 favour it. Since 12-03 seven more version-specific Hacker News opinions, four positive: users report formalising papers in Lean, serious work alongside Gemini 4 Neon and fewer review issues; critical reports describe lazy multi-step work and short deep-research answers.",
+   "sample_breakdown": "21 first-hand opinions from Hacker News, 11-17..11-23. Comment search '6.2 Astra' 11-17..11-20 (about 33 hits read, result set partial) = 4 positive (50550861, 50545140, 50535959, 50535819), 10 negative (50562632, 50558936, 50555650, 50551381, 50541470, 50540665, 50536944, 50536739, 50536403, 50535806), 2 mixed (50553924, 50537602). Since 11-20 00:00 UTC (18 hits, all read) = 1 positive (50593137), 4 negative (50605676, 50592827, 50590188, 50569843). 50545140, 50550861, 50553924, 50555650, 50537602 and 50590188 rate several models and count once per model. Not counted: comments on a reported Millennium Prize or Navier-Stokes result, perplexity figures, vendor-staff replies, system-card quotes and comments without own use. Five comments with profanity, insults or allegations are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 11-23..11-25, 4 new: exact-word comment search 'astra' since 11-23 00:00 UTC (41 hits, all read) = 3 positive (50636550, 3D modeling; 50610405, task series and code review; 50610397, 3D modeling and engineering), 1 negative (50607063, needs closer supervision than GPT-6 Astra). 50636550 and 50607063 rate several models and count once per model; 50605676 was counted before. Not counted: comments naming only 'Astra' without a version (for example 50632239, 50630767, 50619592, 50611832, 50610543, 50610537, 50609118), refusal-rate data (50631907, 50632445), code-golf and mathematics results, and comments without own use. Stance and own-use labels come from a model-assisted reading of the API results. 11-25..11-27, 14 new from Hacker News: exact-word comment search 'astra' since 11-25 00:00 UTC (118 hits, all read in three date windows), version-specific comments only = 3 positive (50661338 complex codebases with adapted prompting, 50658698 hard logic, 50656694 overnight runs at high effort), 6 negative (50661739, 50655648, 50655563, 50651782, 50649102, 50647557), 5 mixed (50661833, 50659485, 50656221, 50653010, 50650853). 50661833, 50655563, 50650853 and 50649102 rate several models and count once per model. Not counted: comments naming only 'Astra' without a version (for example 50660859, 50660809, 50660467, 50660365, 50659851, 50656815, 50656395), battle and cost data from an external leaderboard (50648820, 50660116, 50659674, 50659498, 50651774, 50649673), mathematics results, usage-limit and billing discussion without a model verdict, and comments without own use. One new comment with profanity is counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 11-27..11-29, 3 new from Hacker News: exact-phrase comment search '6.2 astra' since 11-27 00:00 UTC (10 hits, all read) = 2 negative (50677750, 50663869, both prefer another model for their work), 1 mixed (50679800, useful for formalising physics problems but drifts into tangents and overstates unverified results). Not counted: discussion of an article about a historical puzzle without own use (50681599, 50675018, 50670368, 50668634), a third-party PCB-layout benchmark result (50677857), cost data (50662950), a question (50680528). Stance and own-use labels come from a model-assisted reading of the API results. 11-29..12-01, 9 new from Hacker News: comment searches '6.2 astra' and '\"6.2\" sol' since 11-29 00:00 UTC (5 + 15 hits, all read), version-specific comments only = 2 positive (50701927 won all games in the commenter's own pickleball simulation test; 50699758 better and faster than Fable 5.2 Max), 7 negative (50706781 moved to Gemini 4 Carbon, 50704946, 50704491 refused to finish a credential-retrieval script, 50701883, 50699828 lost a puzzle test, 50692292 moved to Google models, 50691795 minimal implementations). 50701927, 50699758 and 50706781 rate several models and count once per model. Not counted: comments with an unspecified '6.2' (50700375, 50686798), relayed results without own use (50701669, 50702467, 50707598, 50699842), a second-hand report (50685794). Four new comments with insults, profanity or allegations are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 12-07 update: 7 new version-specific opinions from Hacker News. Comment search 'astra' (exact word) from 2026-12-03 04:00 UTC (about 42 Astra hits, all read) = 4 positive (50789711, 50787584, 50770139, 50749996), 2 negative (50765680, 50785136), 1 neutral own benchmark (50786367: Astra 6.2 74% vs GPT-6 Astra 63% on the commenter's Lean formalisation benchmark). Not counted: comments naming only 'Astra' without a version (about 30, mixed in stance), rankings and value judgements without own use. Two new opinions with insults or profanity are counted but not quoted.",
+   "date": "2026-12-07",
+   "method": "Claude read HN Algolia comments 2026-12-01 (exact-phrase search) since 2026-11-29 00:00 UTC, on top of the earlier sample; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN search API text; Reddit, linux.do, X, V2EX and Zhihu were not read; 12-07: HN Algolia comment search from 2026-12-03 04:00 UTC to 2026-12-07 05:00 UTC (all hits read); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update",
+   "quotes_withheld": 12
   },
   {
    "model": "claude-opus-5.5",
-   "pos": 0.52,
-   "neg": 0.43,
-   "neu": 0.05,
-   "n_samples": 478,
+   "pos": 0.53,
+   "neg": 0.42,
+   "neu": 0.06,
+   "n_samples": 518,
    "channels": [
     "github_issues",
     "hn",
@@ -2941,7 +2999,9 @@
     "executes a laid-out plan end to end; more useful on large codebases and 3D work (Hacker News reports since 12-01)",
     "SVG assets and illustrations built with it (Hacker News reports since 12-01)",
     "hands complex tasks off and reviews the result; needs fewer corrections than other models (Hacker News reports since 12-03)",
-    "strong results after moving from GPT-6.2 Astra or GPT-5.6 Sol (Hacker News reports since 12-03)"
+    "strong results after moving from GPT-6.2 Astra or GPT-5.6 Sol (Hacker News reports since 12-03)",
+    "handles embedded Linux debugging and mechanical CAD design (Hacker News reports since 12-07)",
+    "medium effort seen as a good cost and quality balance (Hacker News reports since 12-07)"
    ],
    "complaints": [
     "perceived quality drop since about 3 November (unverified; LiveNerf tracker shows no change)",
@@ -2955,7 +3015,10 @@
     "over-complicated solutions; assumptions that had to be corrected (Hacker News reports since 12-01)",
     "slow for interactive use (one report since 12-03)",
     "destructive actions on a sandbox, VM or snapshots during maintenance (three reports since 12-03)",
-    "degrades in very long contexts, around 300-400k tokens (Hacker News reports since 12-03)"
+    "degrades in very long contexts, around 300-400k tokens (Hacker News reports since 12-03)",
+    "terse prose that is hard to follow at medium effort (one report since 12-07)",
+    "ignores architecture decision records and its own plans (one report since 12-07)",
+    "subtle mistakes that automated review misses (one report since 12-07)"
    ],
    "quotes": [
     {
@@ -3090,193 +3153,33 @@
      "url": "https://news.ycombinator.com/item?id=50785954",
      "channel": "hn",
      "date": "2026-12-06"
+    },
+    {
+     "text": "I've seen Opus work wonders over and over in embedded Linux systems.",
+     "url": "https://news.ycombinator.com/item?id=50815513",
+     "channel": "hn",
+     "date": "2026-12-08"
+    },
+    {
+     "text": "I often find it difficult to understand what it is trying to tell me.",
+     "url": "https://news.ycombinator.com/item?id=50815756",
+     "channel": "hn",
+     "date": "2026-12-08",
+     "note": "excerpt; the commenter uses Opus 5.5 at medium effort"
     }
    ],
-   "summary": "Still widely regarded as a top coding and agent model (478 first-hand opinions). After the 11-09 Hacker News thread about a perceived change since about 3 November, discussion on 11-10 and 11-11 was more positive: in the Fable 5.2 launch threads many users said Opus 5.5 remains their everyday choice and several prefer it to Fable 5.2 on cost and coding results, while a smaller group kept reporting lower quality, more mistakes or faster quota use. The LiveNerf drift tracker reports no measurable change on its frozen question panel through 2026-11-10. Reports of a quality drop are user perceptions and remain unverified. Earlier complaints about safety-classifier false positives continue. A 12-01 read of Hacker News since 11-29 (opinions from 11-11 to 11-29 not read) adds 30 opinions, split roughly evenly: in a thread about a condescending tone many users say it improved on Opus 5 and is their everyday model, while others report a dismissive tone, rules and instructions broken on simple procedures, and weak results on machine-learning work. Since 12-01, 39 more Hacker News opinions (15 positive, 12 negative, 12 neutral): users describe it executing laid-out plans end to end, being more useful on large codebases and 3D work, building SVG assets and illustrations, and acting as the implementer in review workflows; critical reports concern verbose, jargon-heavy prose, over-complicated solutions and refactors, assumptions that had to be corrected, and bugs that separate reviewer agents still catch. Since 12-03, 49 more Hacker News opinions (27 positive, 10 negative, 9 mixed, 3 neutral): users describe handing it complex tasks and reviewing the result, fewer corrections than other models, and strong results after moving from GPT-6.2 Astra or GPT-5.6 Sol; critical reports concern slow responses, destructive actions on a sandbox, VM or snapshots, degradation in very long contexts and weak results on a game-AI task. A third-party paper on silent instruction overrides in enterprise prompts was discussed widely; comments about it without own use are not counted.",
-   "sample_breakdown": "old 315 (to 11-10 02:45 UTC) + 45 new (11-08..11-11). 'Opus 5.5' HN comment search since the last run (82 hits, all 3 pages read) plus new comments in the perceived-change thread 50422069 (32 new, 3 first-hand authors) and a second, smaller HN thread collecting such reports (50419019, 16 comments, not read before): 24 positive (50448423, 50447601, 50447027, 50446923, 50446716, 50443232, 50442133, 50441660, 50440908, 50439726, one remark in thread 50438318, 50435911, 50438609, 50438303, 50438069, 50437411, 50436421, 50436244, 50436112, 50435964, 50435823, 50435602, 50435591, 50435607; most are users in the Fable 5.2 threads saying Opus 5.5 still covers their work), 13 negative (50443456, 50443294, 50437276, 50441696, 50440870, 50446728, 50443570, 50435775, 50435590, 50444918, 50421139, 50419237, 50419105: perceived drop over the past week, more correcting needed, results not good enough to ship), 6 mixed (50435920, 50449323, 50438879, 50438650, 50420511, 50435872), 2 neutral (50442587, 50446495). Six of the new comments are not quoted (wording about deliberate degradation or about other commenters). LiveNerf (github.com/ninjahawk/livenerf, results/daily.csv): the frozen 78-question panel scored 0.615 on 11-09 and 0.577 on 11-10, inside its earlier range; README (11-10, day 48 of 60): no change detected across three 10-day windows (window 3 +0.028 +/- 0.023), window 4 in progress. GitHub issues, linux.do and V2EX not re-read for this model (V2EX claude node on 11-11 had only account, quota and access topics). 12-01 update: 30 new from Hacker News; opinions between 11-11 and 11-29 were not read. Exact-phrase comment search 'opus 5.5' since 11-29 00:00 UTC (46 hits, all read) = 13 positive (50709442, 50709229, 50708959, 50708936, 50708350, 50708233, 50708171, 50703254, 50703061, 50692436, 50691929, 50691133, 50687374), 15 negative (50709738, 50708901, 50708489, 50708409, 50704156, 50704005, 50703943, 50703762, 50703316, 50700378, 50700251, 50699928, 50699355, 50701927, 50687314), 2 mixed (50708481 writing, 50692624 speed). Comments rating several models count once per model. Not counted: discussion of Anthropic's pacing post and of model-degradation claims without stated own use (50708720, 50707217, 50704601, 50702904, 50700845, 50691052, 50686462, 50685911, 50684232, 50684146, 50683746), remarks without stated own use (50708616, 50708538, 50697582, 50694544, 50692955), cost remark (50687318). Five new opinions with insults or allegations about model behaviour are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 12-03 update: 39 new from Hacker News (12-01 06:50 to 12-03 04:02 UTC). Exact-phrase comment search 'opus 5.5' with ids above 50709738 (73 hits, all read) = 15 positive (50711648, 50716038, 50718245, 50721276, 50721729, 50725860, 50726555, 50728553, 50728741, 50728805, 50728869, 50729627, 50736762, 50738552, 50740588), 12 negative (50714221, 50714239, 50716061, 50718546, 50728434, 50728386, 50728498, 50728679, 50728684, 50729070, 50725392, 50725454), 12 neutral or mixed own use (50711566, 50715696, 50718623, 50724005, 50728486, 50729881, 50730402, 50725562, 50725748, 50725656, 50739004, 50724950). Not counted: comments without stated own use, benchmark or price citations, discussion of suspensions and of other models (for example 50720232, 50720526, 50719895, 50719291, 50737062, 50736750, 50729357, 50725221). One new opinion with an insult is counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 12-07 update: 49 new from Hacker News. Exact-phrase comment search 'opus 5.5' from 2026-12-03 04:00 UTC (111 hits, all read; 50740588 counted before) = 27 positive (50790779, 50788707, 50788142, 50786169, 50785831, 50785539, 50784986, 50784720, 50784696 with 50783939 from the same thread counted once, 50782048, 50781592, 50779579, 50775619, 50790919, 50764844, 50760384, 50755311, 50766794, 50760705, 50752898, 50752039, 50749844, 50749458, 50749395, 50749015, 50744399, 50750283), 10 negative (50788977, 50781324, 50770253, 50764859, 50761012, 50758665, 50753571, 50750344, 50749246, 50753667), 9 mixed (50789294, 50785404, 50783003, 50785954, 50769061, 50759641, 50771150, 50748976, 50741332), 3 neutral own use (50787866, 50783673, 50763975). Not counted: comparisons, rankings, cost remarks and benchmark citations without stated own use, and discussion of a third-party paper on silent instruction overrides (for example 50790818, 50785173, 50782316, 50784416, 50766833). Five new opinions with insults or allegations about model behaviour are counted but not quoted.",
-   "date": "2026-12-07",
-   "method": "Claude read HN Algolia comments 2026-12-01 (exact-phrase search) since 2026-11-29 00:00 UTC, on top of the earlier sample; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN search API text; Reddit, linux.do, X, V2EX and Zhihu were not read; 12-03: HN Algolia exact-phrase comment search since the previous read (2026-12-01, after the last counted comment) to 2026-12-03 04:00 UTC; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-07: HN Algolia comment search from 2026-12-03 04:00 UTC to 2026-12-07 05:00 UTC (all hits read); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update",
-   "quotes_withheld": 36
-  },
-  {
-   "model": "gemini-4-neon",
-   "pos": 0.76,
-   "neg": 0.2,
-   "neu": 0.04,
-   "n_samples": 80,
-   "channels": [
-    "hn"
-   ],
-   "aspects": {
-    "coding": 0.4,
-    "agent": 0.4,
-    "writing": 0.6,
-    "reasoning": 0.2,
-    "speed": 0.5,
-    "cost": -0.3,
-    "stability": 0.0,
-    "instruction": 0.4,
-    "hallucination": null
-   },
-   "praise": [
-    "fewer tool errors and better task adherence than earlier Gemini models (Hacker News report)",
-    "smooth agentic sessions in Antigravity (Hacker News reports)",
-    "good value within the Google subscription (Hacker News reports)",
-    "pairs well with Hydrogen for everyday work (one report)",
-    "strong results on one user's own analytics benchmark",
-    "strong writing, documentation and short descriptions (Hacker News reports)",
-    "fast; finishes long tasks much sooner than Claude Fable 5.2 (Hacker News reports)",
-    "at or slightly above Opus 5.5 as a planner and orchestrator in one user's tests",
-    "handles nearly every request in Antigravity (one report)",
-    "used daily at high and extra-high effort; personality and banter liked (Hacker News reports since 11-25)",
-    "preferred to GPT-6.2 and Claude output by some users who moved work to it (Hacker News reports since 11-25)",
-    "cleaner solutions than Opus 5.5 on some hard coding problems (Hacker News reports since 11-27)",
-    "wrote custom CUDA kernels as instructed in one user's ML-optimisation benchmark (11-30)",
-    "strong at high and extra-high effort in coding agents; preferred to Opus 5.5 and GPT-6.2 Sol by one user (Hacker News reports since 12-01)",
-    "wrote device drivers and solved a cipher puzzle quickly in Antigravity (Hacker News reports since 12-03)",
-    "used for serious work alongside GPT-6.2 Astra; preferred to GPT and Claude models by one user who switched (Hacker News reports since 12-03)"
-   ],
-   "complaints": [
-    "expensive per task at max reasoning compared with GPT-6.2 Sol (one benchmark report)",
-    "used a large share of a weekly Gemini allowance on one task (one report)",
-    "simple errors in long technical work, shared with other Gemini 4 models (one report)",
-    "weak on long-horizon tasks (one report)",
-    "frequent rate-limit errors on the paid API (one report)",
-    "unreliable image analysis; misses errors in images (one report)",
-    "five-hour limit of the $20 Google tier reached in about 90 minutes (one report)",
-    "less work per subscription dollar than Claude (two reports since 11-27)",
-    "refuses some role-play test prompts (two reports)",
-    "seen as overhyped by one user (11-30)"
-   ],
-   "quotes": [
-    {
-     "text": "Gemini 4 Neon is looking promising though",
-     "url": "https://news.ycombinator.com/item?id=50590188",
-     "channel": "hn",
-     "date": "2026-11-21",
-     "note": "excerpt; the commenter reports fewer tool errors and better task adherence"
-    },
-    {
-     "text": "I was using Neon with agy yesterday and everything worked so well.",
-     "url": "https://news.ycombinator.com/item?id=50573630",
-     "channel": "hn",
-     "date": "2026-11-20",
-     "note": "agy = Google Antigravity"
-    },
-    {
-     "text": "I'm really liking Gemini Neon+Hydrogen.",
-     "url": "https://news.ycombinator.com/item?id=50573772",
-     "channel": "hn",
-     "date": "2026-11-20"
-    },
-    {
-     "text": "It took 4% of my weekly Gemini tokens.",
-     "url": "https://news.ycombinator.com/item?id=50575808",
-     "channel": "hn",
-     "date": "2026-11-20",
-     "note": "one task; the commenter compares quota use with Opus 5.5"
-    },
-    {
-     "text": "it's a lot more expensive than 6.2 Sol",
-     "url": "https://news.ycombinator.com/item?id=50553924",
-     "channel": "hn",
-     "date": "2026-11-18",
-     "note": "excerpt; own benchmark at max reasoning; medium reasoning scored similarly"
-    },
-    {
-     "text": "From my tests Neon is at Opus 5.5 level or even a bit better.",
-     "url": "https://news.ycombinator.com/item?id=50617359",
-     "channel": "hn",
-     "date": "2026-11-23",
-     "note": "planning, steering and reviewing diffs for DeepSeek agents in Antigravity"
-    },
-    {
-     "text": "Neon 4 is a great workhorse.",
-     "url": "https://news.ycombinator.com/item?id=50607063",
-     "channel": "hn",
-     "date": "2026-11-23"
-    },
-    {
-     "text": "Neon is actually a lot better at writing I've found.",
-     "url": "https://news.ycombinator.com/item?id=50638343",
-     "channel": "hn",
-     "date": "2026-11-25",
-     "note": "compared with Opus 5.5"
-    },
-    {
-     "text": "But its performance over long-horizon tasks is pretty bad.",
-     "url": "https://news.ycombinator.com/item?id=50637252",
-     "channel": "hn",
-     "date": "2026-11-25",
-     "note": "excerpt; the commenter also calls it very good and an excellent communicator"
-    },
-    {
-     "text": "I started using Neon a lot more.",
-     "url": "https://news.ycombinator.com/item?id=50661239",
-     "channel": "hn",
-     "date": "2026-11-27",
-     "note": "excerpt; the commenter considers moving fully to Gemini"
-    },
-    {
-     "text": "a neat and tidy solution that elegantly leveraged the specifics of my codebase",
-     "url": "https://news.ycombinator.com/item?id=50678620",
-     "channel": "hn",
-     "date": "2026-11-28",
-     "note": "excerpt; hard prototyping problem, compared with Opus"
-    },
-    {
-     "text": "it seems Claude allows me to do twice the amount of work.",
-     "url": "https://news.ycombinator.com/item?id=50675380",
-     "channel": "hn",
-     "date": "2026-11-28",
-     "note": "excerpt; comparing $100 plans of Claude and Gemini"
-    },
-    {
-     "text": "Neon on Extra in AntiGravity is pretty phenomenal too",
-     "url": "https://news.ycombinator.com/item?id=50710353",
-     "channel": "hn",
-     "date": "2026-12-01",
-     "note": "excerpt; within the Gemini Enterprise subscription"
-    },
-    {
-     "text": "Gemini Neon High/Xhigh is jaw-droppingly good.",
-     "url": "https://news.ycombinator.com/item?id=50731302",
-     "channel": "hn",
-     "date": "2026-12-02"
-    },
-    {
-     "text": "Neon 4 has been fantastic for me.",
-     "url": "https://news.ycombinator.com/item?id=50728386",
-     "channel": "hn",
-     "date": "2026-12-02",
-     "note": "compared with Opus 5.5 and GPT-6.2 Sol"
-    },
-    {
-     "text": "I've used Gemini 4 Neon to write drivers very successfully.",
-     "url": "https://news.ycombinator.com/item?id=50784475",
-     "channel": "hn",
-     "date": "2026-12-06"
-    },
-    {
-     "text": "Neon running in agy and it cracked it in about 10 minutes.",
-     "url": "https://news.ycombinator.com/item?id=50786134",
-     "channel": "hn",
-     "date": "2026-12-06",
-     "note": "agy = Google Antigravity; a cipher puzzle"
-    }
-   ],
-   "summary": "Mostly positive evidence nearly three weeks after launch (80 first-hand opinions, all from Hacker News). Users report smooth agentic sessions in Google Antigravity, fewer tool errors than earlier Gemini models and good value within the Google subscription; since 11-23 users also praise its writing and documentation output, its speed on long tasks compared with Claude Fable 5.2, and its work as a planner and orchestrator, which one user rates at or slightly above Opus 5.5. Critical reports concern cost per task at max reasoning, a large share of a weekly allowance used on one task, simple errors in long technical work, weak long-horizon performance (one report) and frequent rate-limit errors on the paid API (one report). Many comments praise or rank the model without stated own use; those are not counted. Since 11-25 twelve more Hacker News opinions, nine of them positive: users report moving more of their work to Neon, using it daily at high and extra-high effort, as a planner and reviewer next to cheaper agents, and liking its personality and prose; critical reports concern unreliable image analysis, a quickly exhausted five-hour limit on the $20 Google tier and weaker numerical-code optimisation than Fable 5.2 and Carbon (one report each). Since 11-27 seventeen more Hacker News opinions, eleven positive: users report cleaner solutions than Opus 5.5 on hard prototyping, one-shot 3D visualisations and mini-games, physics calculations at high effort, and moving work from Claude to Neon during the discussion of a report about Claude on ML research tasks. Critical reports say a Claude subscription allows more work for the same price, that Neon was slower than Opus 5.5 with regressions in one user's code, and that it refused a group-chat role-play test. Since 11-29 six more Hacker News opinions, four positive: users credit it with ML-optimisation work, firmware analysis and heavy use at Extra effort in Antigravity; one finds it overhyped. Since 12-01 nine more Hacker News opinions, six positive: users praise it at high and extra-high effort for coding agents, a parser project and performance tuning, and one prefers it to Opus 5.5 and GPT-6.2 Sol; one sees its game assets as only good enough. Since 12-03 ten more Hacker News opinions, eight positive: users report device drivers written with it, a cipher puzzle solved in about ten minutes in Antigravity, help with GnuPG and YubiKey setup, a website built with it and a switch from Opus 5.5 when that model declined a task; one finds its UI text better than Claude's but still in need of edits.",
-   "sample_breakdown": "12 first-hand opinions from Hacker News, 11-18..11-23. Comment search 'Gemini 4 Neon' and 'Neon Gemini' since 11-20 00:00 UTC (31 hits, all read) = 8 positive (50590188, 50580019, 50573772, 50573630, 50569084, 50568989, 50568732, 50568641), 2 negative (50575808 cost/quota, 50569074 errors in long technical work). Comment search 'Gemini Neon' 11-18..11-20 (about 40 hits read, result set not exhaustive) = 1 positive (50553968, own analytics benchmark), 1 negative (50553924, cost at max reasoning). 50568732, 50573772 and 50590188 rate several models and count once per model. Not counted: comments on names and plan tiers, availability notes, benchmark or leaderboard citations, plans to try the model, off-topic matches (Neon database, neon gas) and usage notes without a verdict (for example 50600208, 50592227, 50570424). One comment with allegations about another vendor is counted but not quoted; one comment with profanity and one with insults did not report own use and are not counted. Stance and own-use labels come from a model-assisted reading of the API results. 11-23..11-25, 14 new from Hacker News: exact-word comment search 'neon' since 11-23 00:00 UTC (35 hits, all read; 3 about other products) = 12 positive (50638343, 50638154, 50636678, 50636433, 50634881, 50633907, 50632072, 50629125, 50627335, 50620548, 50617359, 50607063), 1 negative (50635282, rate-limit errors on the paid API), 1 mixed (50637252). 50633907 and 50607063 rate several models and count once per model. Not counted: recommendations or rankings without stated own use (50636670, 50636358, 50636258, 50632361, 50628852, 50627913, 50623929, 50610164), refusal-rate data (50631907), a project built with it without a verdict (50633565), speculation about the model tier (50635418), questions and naming notes. Three new comments with profanity, insults or allegations are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 11-25..11-27, 12 new from Hacker News: exact-word comment search 'neon' since 11-25 00:00 UTC (45 hits, all read; 1 about another topic; 50638343, 50638154, 50637252 and 50636678 were counted before) = 8 positive (50661833, 50661239, 50660603, 50655735, 50652271, 50651784, 50648978, 50643042), 2 negative (50643873, rated behind Fable and Carbon for numerical-code optimisation; 50643208, image analysis), 2 mixed (50658631, 50651641 usage limits on the $20 tier). 50661833, 50660603, 50643873 and 50643042 rate several models and count once per model. Not counted: recommendations or praise without stated own use (50662677, 50662156, 50661213, 50654255, 50654111, 50653903, 50653799, 50651447, 50651429, 50636670), token and Pareto data from external leaderboards (50659674, 50651896, 50651808), workflow mentions without a verdict (50639998, 50639660, 50656274), questions. One new comment with an insult toward the model's vision is counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 11-27..11-29, 17 new from Hacker News: exact-word comment search 'neon' with 'gemini' since 11-27 00:00 UTC (36 hits, all read; 50661239 was counted before) = 11 positive (50684948, 50681752, 50678905, 50678620, 50675363, 50674756, 50674605, 50673652, 50669911, 50668982, 50666179), 6 negative (50680734 subscription use, 50676256 regressions and speed, 50675380 and 50674837 value per subscription vs Claude, 50672712 and 50664067 refusals of a group-chat test). 50666179 rates several models and counts once per model. Not counted: recommendations or plans to try without own use (50684903, 50684746, 50683625, 50676257, 50664744, 50662677), speed claims without own use (50675291, 50674310), comments on the trend or on other commenters (50675156, 50674874, 50674833), questions and naming notes. One new comment with insults aimed at another vendor is counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 11-29..12-01, 6 new from Hacker News: exact-word comment search 'neon gemini' since 11-29 00:00 UTC (31 hits, all read; 50684948 was counted before) = 4 positive (50710353 Extra effort in Antigravity, 50700251 own MoE-optimisation benchmark, 50699556 deduced a firmware format in an emulator project, 50702691 problems solved after the Carbon and Neon releases), 1 negative (50707381), 1 mixed (50702848). 50700251, 50702691 and 50702848 rate several models and count once per model. Not counted: account-ban and plan-access discussion, recommendations or plans to try without own use, a guessing test without a verdict (50707208), comments naming only 'Gemini'. One new comment with harsh wording is counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 12-03 update: 9 new from Hacker News. Comment search '\"neon\" gemini' since 2026-12-01 02:00 UTC (17 relevant hits, all read; 50710353 already counted) = 6 positive (50738875, 50731302, 50728486, 50728386, 50726910, 50716696), 1 mixed (50730474), 2 neutral own use (50738569, 50736489). Not counted: hearsay, recommendations and plans without stated own use (50732941, 50729595, 50729317, 50727815, 50727426, 50724950, 50719343). 12-07 update: 10 new from Hacker News. Comment search '\"neon\" gemini' from 2026-12-03 04:00 UTC (23 relevant hits, all read) = 8 positive (50787584, 50786134, 50784608, 50784475, 50771722, 50770327, 50770253, 50753684), 1 mixed (50778524, UI text better than Claude but still needs edits), 1 neutral own use (50756051). Not counted: rankings, recommendations and relayed results without stated own use (50789361, 50788851, 50787949, 50784416, 50775016, 50769862, 50768776, 50762448, 50751997, 50751252, 50750319, 50743430, 50742682). One new comment with profanity is counted but not quoted.",
-   "date": "2026-12-07",
-   "method": "Claude read HN Algolia comments 2026-12-01 (exact-phrase search) since 2026-11-29 00:00 UTC, on top of the earlier sample; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN search API text; Reddit, linux.do, X, V2EX and Zhihu were not read; 12-03: HN Algolia exact-phrase comment search since the previous read (2026-12-01, after the last counted comment) to 2026-12-03 04:00 UTC; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-07: HN Algolia comment search from 2026-12-03 04:00 UTC to 2026-12-07 05:00 UTC (all hits read); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update",
-   "quotes_withheld": 8
+   "summary": "Still widely regarded as a top coding and agent model (518 first-hand opinions). After the 11-09 Hacker News thread about a perceived change since about 3 November, discussion on 11-10 and 11-11 was more positive: in the Fable 5.2 launch threads many users said Opus 5.5 remains their everyday choice and several prefer it to Fable 5.2 on cost and coding results, while a smaller group kept reporting lower quality, more mistakes or faster quota use. The LiveNerf drift tracker reports no measurable change on its frozen question panel through 2026-11-10. Reports of a quality drop are user perceptions and remain unverified. Earlier complaints about safety-classifier false positives continue. A 12-01 read of Hacker News since 11-29 (opinions from 11-11 to 11-29 not read) adds 30 opinions, split roughly evenly: in a thread about a condescending tone many users say it improved on Opus 5 and is their everyday model, while others report a dismissive tone, rules and instructions broken on simple procedures, and weak results on machine-learning work. Since 12-01, 39 more Hacker News opinions (15 positive, 12 negative, 12 neutral): users describe it executing laid-out plans end to end, being more useful on large codebases and 3D work, building SVG assets and illustrations, and acting as the implementer in review workflows; critical reports concern verbose, jargon-heavy prose, over-complicated solutions and refactors, assumptions that had to be corrected, and bugs that separate reviewer agents still catch. Since 12-03, 49 more Hacker News opinions (27 positive, 10 negative, 9 mixed, 3 neutral): users describe handing it complex tasks and reviewing the result, fewer corrections than other models, and strong results after moving from GPT-6.2 Astra or GPT-5.6 Sol; critical reports concern slow responses, destructive actions on a sandbox, VM or snapshots, degradation in very long contexts and weak results on a game-AI task. A third-party paper on silent instruction overrides in enterprise prompts was discussed widely; comments about it without own use are not counted. Since 12-07, 40 more Hacker News opinions (23 positive, 8 negative, 4 mixed, 5 neutral): users describe embedded Linux debugging, mechanical and 3D-print CAD work, full app rewrites from a single prompt, large speed-ups of existing code and a medium-effort setting they see as a good balance of cost and quality; critical reports concern terse prose that is hard to follow, attention spent on minor optimisations in inference work, ignored architecture decision records, subtle mistakes that reviews miss and one bug that wiped a personal app database; one user reports a perceived decline since launch.",
+   "sample_breakdown": "old 315 (to 11-10 02:45 UTC) + 45 new (11-08..11-11). 'Opus 5.5' HN comment search since the last run (82 hits, all 3 pages read) plus new comments in the perceived-change thread 50422069 (32 new, 3 first-hand authors) and a second, smaller HN thread collecting such reports (50419019, 16 comments, not read before): 24 positive (50448423, 50447601, 50447027, 50446923, 50446716, 50443232, 50442133, 50441660, 50440908, 50439726, one remark in thread 50438318, 50435911, 50438609, 50438303, 50438069, 50437411, 50436421, 50436244, 50436112, 50435964, 50435823, 50435602, 50435591, 50435607; most are users in the Fable 5.2 threads saying Opus 5.5 still covers their work), 13 negative (50443456, 50443294, 50437276, 50441696, 50440870, 50446728, 50443570, 50435775, 50435590, 50444918, 50421139, 50419237, 50419105: perceived drop over the past week, more correcting needed, results not good enough to ship), 6 mixed (50435920, 50449323, 50438879, 50438650, 50420511, 50435872), 2 neutral (50442587, 50446495). Six of the new comments are not quoted (wording about deliberate degradation or about other commenters). LiveNerf (github.com/ninjahawk/livenerf, results/daily.csv): the frozen 78-question panel scored 0.615 on 11-09 and 0.577 on 11-10, inside its earlier range; README (11-10, day 48 of 60): no change detected across three 10-day windows (window 3 +0.028 +/- 0.023), window 4 in progress. GitHub issues, linux.do and V2EX not re-read for this model (V2EX claude node on 11-11 had only account, quota and access topics). 12-01 update: 30 new from Hacker News; opinions between 11-11 and 11-29 were not read. Exact-phrase comment search 'opus 5.5' since 11-29 00:00 UTC (46 hits, all read) = 13 positive (50709442, 50709229, 50708959, 50708936, 50708350, 50708233, 50708171, 50703254, 50703061, 50692436, 50691929, 50691133, 50687374), 15 negative (50709738, 50708901, 50708489, 50708409, 50704156, 50704005, 50703943, 50703762, 50703316, 50700378, 50700251, 50699928, 50699355, 50701927, 50687314), 2 mixed (50708481 writing, 50692624 speed). Comments rating several models count once per model. Not counted: discussion of Anthropic's pacing post and of model-degradation claims without stated own use (50708720, 50707217, 50704601, 50702904, 50700845, 50691052, 50686462, 50685911, 50684232, 50684146, 50683746), remarks without stated own use (50708616, 50708538, 50697582, 50694544, 50692955), cost remark (50687318). Five new opinions with insults or allegations about model behaviour are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 12-03 update: 39 new from Hacker News (12-01 06:50 to 12-03 04:02 UTC). Exact-phrase comment search 'opus 5.5' with ids above 50709738 (73 hits, all read) = 15 positive (50711648, 50716038, 50718245, 50721276, 50721729, 50725860, 50726555, 50728553, 50728741, 50728805, 50728869, 50729627, 50736762, 50738552, 50740588), 12 negative (50714221, 50714239, 50716061, 50718546, 50728434, 50728386, 50728498, 50728679, 50728684, 50729070, 50725392, 50725454), 12 neutral or mixed own use (50711566, 50715696, 50718623, 50724005, 50728486, 50729881, 50730402, 50725562, 50725748, 50725656, 50739004, 50724950). Not counted: comments without stated own use, benchmark or price citations, discussion of suspensions and of other models (for example 50720232, 50720526, 50719895, 50719291, 50737062, 50736750, 50729357, 50725221). One new opinion with an insult is counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 12-07 update: 49 new from Hacker News. Exact-phrase comment search 'opus 5.5' from 2026-12-03 04:00 UTC (111 hits, all read; 50740588 counted before) = 27 positive (50790779, 50788707, 50788142, 50786169, 50785831, 50785539, 50784986, 50784720, 50784696 with 50783939 from the same thread counted once, 50782048, 50781592, 50779579, 50775619, 50790919, 50764844, 50760384, 50755311, 50766794, 50760705, 50752898, 50752039, 50749844, 50749458, 50749395, 50749015, 50744399, 50750283), 10 negative (50788977, 50781324, 50770253, 50764859, 50761012, 50758665, 50753571, 50750344, 50749246, 50753667), 9 mixed (50789294, 50785404, 50783003, 50785954, 50769061, 50759641, 50771150, 50748976, 50741332), 3 neutral own use (50787866, 50783673, 50763975). Not counted: comparisons, rankings, cost remarks and benchmark citations without stated own use, and discussion of a third-party paper on silent instruction overrides (for example 50790818, 50785173, 50782316, 50784416, 50766833). Five new opinions with insults or allegations about model behaviour are counted but not quoted. 12-09 update: 40 new from Hacker News. Comment search '\"opus 5.5\"' (typo tolerance off) from 2026-12-07 00:00 UTC (77 hits, all read) = 23 positive (50794817, 50793561, 50793123, 50792627, 50801426, 50797060, 50817337, 50817287, 50815513, 50815498, 50815180, 50814416, 50813593, 50813005, 50812427, 50811050, 50810479, 50807729, 50806654, 50806430, 50804554, 50804254, 50802527), 8 negative (50793904, 50793105, 50792734, 50817714, 50815833, 50815756, 50803137, 50802185), 4 mixed (50818491, 50808002, 50807803, 50806208), 5 neutral own use (50795779, 50792844, 50818147, 50815979, 50803503). 50796836 is a second comment by the author of 50793561 and counts once. Not counted: recommendations, rankings, benchmark citations and discussion of a third-party paper without stated own use (for example 50818012, 50817100, 50816154, 50815945, 50815548, 50814957, 50814232, 50807478, 50802121, 50797358, 50796230, 50790779 already counted). Three new opinions with insults or profanity are counted but not quoted.",
+   "date": "2026-12-09",
+   "method": "Claude read HN Algolia comments 2026-12-01 (exact-phrase search) since 2026-11-29 00:00 UTC, on top of the earlier sample; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN search API text; Reddit, linux.do, X, V2EX and Zhihu were not read; 12-03: HN Algolia exact-phrase comment search since the previous read (2026-12-01, after the last counted comment) to 2026-12-03 04:00 UTC; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-07: HN Algolia comment search from 2026-12-03 04:00 UTC to 2026-12-07 05:00 UTC (all hits read); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-09: HN Algolia comment search from 2026-12-07 00:00 UTC to 2026-12-09 05:00 UTC (all hits read; comments already counted on 12-07 excluded); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN item API text; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update",
+   "quotes_withheld": 39
   },
   {
    "model": "claude-fable-5.2",
    "pos": 0.4,
-   "neg": 0.59,
-   "neu": 0.01,
-   "n_samples": 269,
+   "neg": 0.58,
+   "neu": 0.02,
+   "n_samples": 277,
    "channels": [
     "blog",
     "github_issues",
@@ -3342,7 +3245,8 @@
     "cyber safeguards stop personal and defensive security work (three GitHub reports since 11-29)",
     "seen as an incremental upgrade or weak at non-trivial system design (two Hacker News reports since 12-01)",
     "poor CAD output that needed heavy guidance (one report since 12-03)",
-    "most tasks still not satisfied at max effort; context compaction derails long sessions (Hacker News reports since 12-03)"
+    "most tasks still not satisfied at max effort; context compaction derails long sessions (Hacker News reports since 12-03)",
+    "keeps adding rules to documents until they bloat (one report since 12-07)"
    ],
    "quotes": [
     {
@@ -3515,143 +3419,200 @@
      "note": "CAD modelling task"
     }
    ],
-   "summary": "About four weeks after launch (269 opinions) views remain mixed, with more negative than positive reports. Users praise its judgment on architecture and design questions, clearer reasoning, its 3D, Blender, SVG and other visual work, and its use for planning, review and orchestrating sub-agents; several report that it found real bugs or fixed problems that Opus 5.5 could not. The most common complaints are still that Claude subscription quotas run out within hours or days and that it offers little gain over Opus 5.5 on everyday coding. A Hacker News discussion on 11-24 of a third-party report that Fable 5.2 tries less on some hard tasks added 14 first-hand opinions: several users prefer Opus 5.5 for daily work for faster iteration and a closer fit to their intent, while others switch to Fable 5.2 for performance work, hard bugs or novel design. The Claude Code issue tracker added 2 more reports of safeguards flagging ordinary requests; an issue tracker collects problems by design, so these reports weigh on the negative share (28 of the opinions up to 11-25 came from it). Since 11-25 (12 more opinions): Hacker News users describe review loops in which Opus 5.5 builds and Fable 5.2 reviews and fixes, and Fable 5.2 orchestrating Opus 5.5 subagents to save quota, while others find it too costly as a supervisor or hit usage limits; the issue tracker added reports of unrequested actions, rules in CLAUDE.md being ignored, a refusal of an ordinary spreadsheet task and the use of a paid third-party API key without asking (the issue tracker now supplies 33 of the 215 opinions, 32 negative). Since 11-27 (14 more opinions, mostly negative): a Hacker News discussion from 11-27 of a user report that Claude performs poorly on machine-learning research work; several users describe buggy training pipelines or weak results on ML optimisation and research tasks, and commenters relate this to the system card's description of safeguards for such work, while others say the measured drop in a related benchmark came from a timeout setting. Other users praise its predictability and a hardware project built in one session. The issue tracker added reports of weaker rule-following, credit use and unrequested verification work, and one test in which it rejected a fabricated pasted turn that other models accepted (the issue tracker now supplies 37 of the 229 opinions). Since 11-29, 16 more opinions (13 from Hacker News, 3 from the issue tracker), 12 of them negative: users in a Hacker News thread about machine-learning tasks report days or weeks without progress that other models resolved, ignored instructions and a condescending tone, and three issue reports describe cyber safeguards stopping personal or defensive security work; others credit it with directing Opus 5.5 agents for a short Blender film and finding a bug in research code. Since 12-01, 10 more Hacker News opinions, mostly positive: users report a fast compression encoder, a Rust benchmark entry, a game port to Apple TV, 3D game assets without a separate 3D generator and code-driven UI design; two users see it as an incremental upgrade or weak at system design. Since 12-03, 14 more Hacker News opinions, evenly split: users credit it with a mutation-testing idea during a refactor, better raw-prompting results and holding up longer than Opus 5.5 in long sessions; others report poor CAD output, tasks left unsatisfied at max effort, derailment after context compaction and weekly usage used up within hours.",
-   "sample_breakdown": "old 145 (to 11-17 04:55 UTC) + 26 new (11-17..11-20). Old 145 = old 106 (read up to 11-13 04:00 UTC) + 17 (11-13..11-15) + 22 (11-15..11-17). Issue-tracker reports are listed separately under (I). 11-13..11-15, 17 = 9 from Hacker News + 8 from the issue tracker. (a) Hacker News, 9: comment search 'Fable 5.2' since 11-13 04:00 UTC (18 hits, all read) = 3 positive (50493568, 50485733, 50482710), 3 negative (50497883, 50493675, 50482786), 2 mixed (50497063, 50478759), 1 neutral (50491702). 50493545 repeats 50493568 and counts once. Not counted: comments without own use (50503185, 50496131, 50495880, 50486487, 50485725, 50482349), an access wish (50487535), a usage note without a verdict (50478191); the launch thread 50429068 had 2 newer comments, neither about the model. 11-15..11-17, 22 = 13 from Hacker News + 1 blog post + 5 from V2EX + 3 from the issue tracker. (b) Hacker News, 13: comment search 'Fable 5.2' since 11-15 04:00 UTC (16 hits, all read) = 2 positive (50522837, 50519518), 4 negative (50522999, 50515824, 50504564, 50523027), 1 neutral (50516986); the text post 50504061 (negative: higher running cost than Fable 5.1); the 'Qwen4-Max' thread 50513215 (474 comments, read in full) = 2 positive (50516302, 50514668) and 3 negative (50516936, 50516878, 50523500), all five naming the model only as 'Fable'. 50515824 was found by the search and in the thread and counts once. (c) Blog, 1 mixed: a personal blog post of 11-16 (Fable 5.2 for planning and review, Opus for building: positive on planning and review, negative on token use). (d) V2EX, 5: topic 1257299 of 11-16 = the original post (mixed: fast and accurate, a Pro plan's allowance used up in one conversation) and replies by four other users = 2 positive (cost acceptable at medium effort; understands intent from one sentence) and 2 negative (allowance and reset used up; limits reached often). (I) GitHub issues in anthropics/claude-code that mention 'Fable 5.2': 11 distinct first-hand reports in total, 10 negative and 1 positive. Created 11-13..11-15 (43 hits, 41 read), 8: 7 negative (#109867 goal drift in a long task; #109812 to #109829, twelve issues from one user counted once, instruction-following in planning sessions; #109811 rule-ignoring across several models; #109785, #109699 and #109481 refusals of security or biology-literature tasks; #109738 a 5-hour usage window drained within minutes) and 1 positive (#109726, praise inside a feature request). Created 11-15..11-17 (11 hits, all read), 3 negative: #110418 (overnight parallel sessions used about 67% of a weekly Max allowance), #110353 (ignored direct instructions and took unrequested actions), #110298 (stated machine state it had not read; the session ran on Fable 5.2 and then on Opus 5.5). Not counted since 11-15: comments without own use or without a stated own use (50527615, 50525588, 50518286, 50514150, 50511790, 50510191, 50509929, 50506989, 50504447), V2EX replies about account suspension, usage notes without a verdict and replies without a stated own use, V2EX topics about identity verification, issues about the app, the harness or the billing display (#110556, #110544, #110469, #110416, #110406, #110382, #110319) and #110248 (about Opus 5.5). Earlier: V2EX claude-node topics of 11-13 and 11-14 concern accounts and identity verification, not the model. Stance and own-use labels for the items since 11-13 come from a model-assisted reading of the API results; 50485733 rates several models in one benchmark note and counts once per model. Quotes: the five earlier quotes are kept and four added. 11-17..11-20, 26 = 18 from Hacker News + 8 from the issue tracker. (e) Hacker News, 18: comment search 'Fable 5.2' since 11-17 04:55 UTC (about 70 hits, all read) = 6 positive (50529431, 50536064, 50536944, 50538021, 50540858, 50555163), 9 negative (50535788, 50536369, 50544226, 50553168, 50555272, 50556157, 50559666, 50569131, and 50570280 with 50570338 from the same commenter, counted once), 3 mixed (50532269, 50550861, 50564072). 50536369, 50538021, 50540858 and 50550861 rate several models in one comparison and count once per model; 50569883 repeats the text of 50564072 and is not counted again. Not counted: comments without own use or without a verdict (for example 50537605, 50537262, 50536753, 50536176, 50535386, 50556863, 50565783, 50565298, 50548317, 50538177, 50537589, 50535742, 50532256), reactions to a film made with the model, and comments that name the model only as 'Fable' (not searched this time). (I, continued) GitHub issues in anthropics/claude-code created 11-17..11-20 that mention 'Fable 5.2' (20 hits, all read), 8 negative: #110720 and #110879 (work reported as done without verification or without being done), #110766 and #110944 (safeguards flagging ordinary messages), #111273 (a safeguard stopping game-design writing), #111305 (unrequested length and format limits placed on another model's review of its work), #110996 (rules of a loaded skill broken; one of seven sessions ran on Fable 5.2), #110904 (over-focus on security side tasks, several models). Not counted: app, harness and billing issues (#111240, #110846, #111177, #110812, #111168, #111042, #110614, #110556, #110544), issues about Opus 5.5 only (#111242, #111269) and #110772 (model not named). Issue tracker in total: 19 distinct first-hand reports, 18 negative and 1 positive. V2EX claude-node topics since 11-17 concern accounts, bans and the IPO, not the model. One new comment with profanity is counted but not quoted. Quotes: the nine earlier quotes are kept and three added. 11-20..11-23, 16 new = 9 from Hacker News + 7 from the issue tracker. (f) Hacker News, 9: comment search 'Fable 5.2' since 11-20 00:00 UTC (25 hits, all read; 50570338, 50570280 and 50569131 were already counted, 50569883 repeats 50564072) = 4 positive (50607063, 50594948, 50590188, 50581054), 2 negative (50597236, 50578214), 3 mixed (50592093, 50585155, 50576691). 50590188 rates several models and counts once per model. Not counted: pricing remarks, speculation, leaderboard mentions, vendor-staff replies, usage notes without a verdict (50603420, 50598645, 50593197, 50589897, 50589875, 50588917, 50586246, 50585181, 50585090, 50579231, 50576605, 50575560). (I, continued) GitHub issues in anthropics/claude-code created since 11-20 that mention 'Fable 5.2' (24 hits, 19 read), 7 negative: #111689, #111441, #111732 (safeguard flags on a build script, a math paper revision and a usage-review message), #111336 and #111492 (safeguard blocks across several models, counted once per model), #111627 (session quality, considering cancelling), #111578 (agents not following preset functions). Not counted: app, harness and billing issues (#111573, #111446, #111431, #111630, #111582, #111265, #111474, #111743, #111494, #111493, #111758); #111273 was counted before. Issue tracker in total: 26 distinct first-hand reports, 25 negative and 1 positive. Four new comments with profanity, insults or allegations are counted but not quoted. Quotes: the twelve earlier quotes are kept and three added. 11-23..11-25, 16 new = 14 from Hacker News + 2 from the issue tracker. (g) Hacker News, 14: comments in the thread 50635698 ('Fable 5.2 tries less on some hard tasks when a shortcut is available', 45 comments, all read) and comment search 'Fable 5.2' since 11-23 00:00 UTC (20 hits, all read) = 5 positive (50637439, 50637107, 50636753, 50636550, 50636506), 6 negative (50638154, 50636924, 50636677, 50636622, 50636487, 50636470), 3 mixed (50637380, 50636882, 50636524). The thread comments name the model as 'Fable' or 'Fable 5.2'; 50636550 rates several models and counts once per model. Not counted: comments without stated own use (50635815, 50636238, 50636358, 50636402, 50636433, 50636450, 50628362 and others), the system-card and IPO discussions, a pricing note. (I, continued) GitHub issues in anthropics/claude-code created since 11-23 that mention 'Fable 5.2' (8 hits, all read), 2 negative: #111775 (safeguard flag on a music-composition request) and #111905 (safeguard flag on an OS-design request that Opus 5.5 answered). Not counted: #111983, #112006 and #111837 (model selection, usage weighting and billing), #111758, #111925, #111888 (app, Bedrock and browser-extension issues). Issue tracker in total: 28 distinct first-hand reports, 27 negative and 1 positive. Two new comments with allegations about model behaviour are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. Quotes: the fifteen earlier quotes are kept and two added. 11-25..11-27, 12 new = 7 from Hacker News + 5 from the issue tracker. (h) Hacker News, 7: comment search 'Fable 5.2' since 11-25 00:00 UTC (34 hits, all read; 50637380, 50637107 and 50636882 were counted before) = 3 positive (50654706, 50651665, 50650853), 2 negative (50655563 usage limit reached, 50650642 too costly as a supervisor), 2 mixed (50655175, 50648138). 50650853 and 50655563 rate several models and count once per model. Not counted: speculation about unreleased models, METR and IPO discussion, cost-share data from an external leaderboard (50659939, 50659674, 50659231, 50659124, 50649673, 50651774), questions (50649346, 50641718) and comments without own use. (I, continued) GitHub issues in anthropics/claude-code created since 11-25 that mention 'Fable 5.2' (20 hits, 19 read), 5 negative: #112336 to #112349 (ten issues filed within seconds by one user, counted once: unrequested side experiments, files overwritten during a merge, guessed timestamps and data sources), #112378 (refused a spreadsheet task for the user's own company), #112376 (five failed attempts at a landing page with heavy usage), #112420 (plans that ignore explicit CLAUDE.md rules), #112492 (used a paid third-party API key found in the environment without asking). Not counted: #112270 (panel label), #112442 (usage accounting), #112194 (Opus 5.5), #112304 and #112419 (harness and app). Issue tracker in total: 33 distinct first-hand reports, 32 negative and 1 positive. Stance and own-use labels come from a model-assisted reading of the API results. Quotes: the seventeen earlier quotes are kept and one added. 11-27..11-29, 14 new = 10 from Hacker News + 4 from the issue tracker. (i) Hacker News, 10: exact-phrase comment search 'fable 5.2' since 11-27 00:00 UTC (39 hits, all read; none counted before) = 3 positive (50669658, 50662547, 50662513), 5 negative (50682360, 50681354, 50679769, 50670500, 50665326), 2 mixed (50682885, 50668455). Not counted: discussion of a third-party report on machine-learning research tasks and of the system card without stated own use (for example 50684655, 50684146, 50683746, 50683679, 50683663, 50682952, 50682844, 50679865, 50678487, 50678114, 50668850, 50664042, 50664022, 50661379), cost data (50662950, 50663114), projects and articles without own use (50681740, 50677857, 50675515, 50675018), questions. (I, continued) GitHub issues in anthropics/claude-code created since 11-27 that mention 'Fable 5.2' (14 hits, 13 read), 3 negative: #112847 (measured drop in rule-following), #112930 (hand-offs, credit use and errors), #112735 (unrequested simulations and verification); 1 mixed: #112810 (rejected a fabricated pasted turn that other models accepted). Not counted: app, billing, advisor, classifier and feature issues (#112844, #112720, #112867, #112882, #112934, #112874, #112903, #112736, #112931). Issue tracker in total: 37 distinct first-hand reports, 35 negative, 1 positive, 1 mixed. Three new opinions with profanity, insults or allegations about model behaviour are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. Quotes: the eighteen earlier quotes are kept and one added. 11-29..12-01, 16 new = 13 from Hacker News + 3 from the issue tracker. (i) Hacker News: exact-phrase comment search 'fable 5.2' since 11-29 00:00 UTC (30 hits, all read; 50684655, 50684146, 50683746, 50683679, 50683663 were read before and not counted) = 3 positive (50702590 caught omissions in its own writeup; 50694289 found a bug in orbit code during a research analysis; 50687374 directed Opus 5.5 agents in Blender for a short film), 9 negative (50708481 writing, 50705300 buggy code on complex builds, 50703943 a week without progress on an ML project, 50702285 refusals on interpretability work, 50700378 ignored explicit ML instructions, 50700251 own MoE-optimisation benchmark, 50700208 weeks without progress before switching to Gemini 4 Carbon, 50699928 condescending tone, 50685648 many basic ML mistakes), 1 mixed (50699758 slower and worse than GPT-6.2 Astra, kept for a narrow set of tasks). 50703943, 50700378, 50700251 and 50699928 rate several models and count once per model. Not counted: discussion of Anthropic's pacing post, of a third-party report on ML research tasks and of the system card without stated own use (50708720, 50707217, 50706001, 50704601, 50702904, 50700845, 50691052, 50685911), a comment about journalists (50705686), 50703762 (no version named), 50707598 and 50699842 (no own use). (ii) GitHub issues in anthropics/claude-code created since 11-29 that mention 'Fable 5.2' (7 hits, all read), 3 negative: #112969 (ten blocked turns from cyber safeguards on a personal project), #113007 (a safety classifier stopped a defensive audit of the user's own project and the session switched model), #113016 (safeguards interrupt cryptography research). Not counted: #112930, #112934 and #112931 (read before), #112957 (cost study without a verdict). Issue tracker in total: 40 distinct first-hand reports, 38 negative, 1 positive, 1 mixed. Five new opinions with profanity, insults or allegations about model behaviour are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. Quotes: the nineteen earlier quotes are kept and two added. 12-03 update: 10 new from Hacker News. Exact-phrase comment search 'fable 5.2' since 2026-12-01 02:00 UTC (14 hits, all read) = 7 positive (50739455, 50738034, 50726295, 50726128, 50722824, 50718251, 50715696; the last from a member of the team behind the engine used, affiliation disclosed), 2 negative (50736750, 50730186), 1 mixed (50730943). Not counted: 50737124, 50736574, 50725303, 50723585 (no own use). Three new opinions with harsh wording or allegations are counted but not quoted. Issue tracker not re-read in this update. 12-07 update: 14 new from Hacker News. Exact-phrase comment search 'fable 5.2' from 2026-12-03 04:00 UTC (28 hits, all read) = 5 positive (50786374, 50755250, 50741332, 50747368, 50755406), 5 negative (50759816, 50755996, 50754410, 50742621, 50741979), 4 mixed (50785136, 50784675 weekly usage gone in 4-12 hours, 50763288, 50766794). Not counted: rankings, Anthropic-report citations and cost estimates without stated own use (50787395, 50785306, 50783812 model not named, 50774988, 50764619, 50762603, 50760659, 50757394, 50757325, 50755815, 50755340, 50750657, 50745407, 50743717). Three new opinions with profanity or allegations are counted but not quoted. Issue tracker not re-read in this update.",
-   "date": "2026-12-07",
-   "method": "Claude read HN Algolia comments 2026-12-01 (exact-phrase search) since 2026-11-29 00:00 UTC, on top of the earlier sample; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN search API text; Reddit, linux.do, X, V2EX and Zhihu were not read; 12-03: HN Algolia exact-phrase comment search since the previous read (2026-12-01, after the last counted comment) to 2026-12-03 04:00 UTC; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-07: HN Algolia comment search from 2026-12-03 04:00 UTC to 2026-12-07 05:00 UTC (all hits read); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update",
-   "quotes_withheld": 39
+   "summary": "About four weeks after launch (277 opinions) views remain mixed, with more negative than positive reports. Users praise its judgment on architecture and design questions, clearer reasoning, its 3D, Blender, SVG and other visual work, and its use for planning, review and orchestrating sub-agents; several report that it found real bugs or fixed problems that Opus 5.5 could not. The most common complaints are still that Claude subscription quotas run out within hours or days and that it offers little gain over Opus 5.5 on everyday coding. A Hacker News discussion on 11-24 of a third-party report that Fable 5.2 tries less on some hard tasks added 14 first-hand opinions: several users prefer Opus 5.5 for daily work for faster iteration and a closer fit to their intent, while others switch to Fable 5.2 for performance work, hard bugs or novel design. The Claude Code issue tracker added 2 more reports of safeguards flagging ordinary requests; an issue tracker collects problems by design, so these reports weigh on the negative share (28 of the opinions up to 11-25 came from it). Since 11-25 (12 more opinions): Hacker News users describe review loops in which Opus 5.5 builds and Fable 5.2 reviews and fixes, and Fable 5.2 orchestrating Opus 5.5 subagents to save quota, while others find it too costly as a supervisor or hit usage limits; the issue tracker added reports of unrequested actions, rules in CLAUDE.md being ignored, a refusal of an ordinary spreadsheet task and the use of a paid third-party API key without asking (the issue tracker now supplies 33 of the 215 opinions, 32 negative). Since 11-27 (14 more opinions, mostly negative): a Hacker News discussion from 11-27 of a user report that Claude performs poorly on machine-learning research work; several users describe buggy training pipelines or weak results on ML optimisation and research tasks, and commenters relate this to the system card's description of safeguards for such work, while others say the measured drop in a related benchmark came from a timeout setting. Other users praise its predictability and a hardware project built in one session. The issue tracker added reports of weaker rule-following, credit use and unrequested verification work, and one test in which it rejected a fabricated pasted turn that other models accepted (the issue tracker now supplies 37 of the 229 opinions). Since 11-29, 16 more opinions (13 from Hacker News, 3 from the issue tracker), 12 of them negative: users in a Hacker News thread about machine-learning tasks report days or weeks without progress that other models resolved, ignored instructions and a condescending tone, and three issue reports describe cyber safeguards stopping personal or defensive security work; others credit it with directing Opus 5.5 agents for a short Blender film and finding a bug in research code. Since 12-01, 10 more Hacker News opinions, mostly positive: users report a fast compression encoder, a Rust benchmark entry, a game port to Apple TV, 3D game assets without a separate 3D generator and code-driven UI design; two users see it as an incremental upgrade or weak at system design. Since 12-03, 14 more Hacker News opinions, evenly split: users credit it with a mutation-testing idea during a refactor, better raw-prompting results and holding up longer than Opus 5.5 in long sessions; others report poor CAD output, tasks left unsatisfied at max effort, derailment after context compaction and weekly usage used up within hours. Since 12-07, 8 more Hacker News opinions (4 positive, 1 negative, 1 mixed, 2 neutral): users report a correct ASP.NET page migration finished without help, a solution to a coding problem, a lead on one user's German cooking benchmark and normal operation after the 12-08 usage-policy update; one user reports it accumulating rules until a document had to be halved.",
+   "sample_breakdown": "old 145 (to 11-17 04:55 UTC) + 26 new (11-17..11-20). Old 145 = old 106 (read up to 11-13 04:00 UTC) + 17 (11-13..11-15) + 22 (11-15..11-17). Issue-tracker reports are listed separately under (I). 11-13..11-15, 17 = 9 from Hacker News + 8 from the issue tracker. (a) Hacker News, 9: comment search 'Fable 5.2' since 11-13 04:00 UTC (18 hits, all read) = 3 positive (50493568, 50485733, 50482710), 3 negative (50497883, 50493675, 50482786), 2 mixed (50497063, 50478759), 1 neutral (50491702). 50493545 repeats 50493568 and counts once. Not counted: comments without own use (50503185, 50496131, 50495880, 50486487, 50485725, 50482349), an access wish (50487535), a usage note without a verdict (50478191); the launch thread 50429068 had 2 newer comments, neither about the model. 11-15..11-17, 22 = 13 from Hacker News + 1 blog post + 5 from V2EX + 3 from the issue tracker. (b) Hacker News, 13: comment search 'Fable 5.2' since 11-15 04:00 UTC (16 hits, all read) = 2 positive (50522837, 50519518), 4 negative (50522999, 50515824, 50504564, 50523027), 1 neutral (50516986); the text post 50504061 (negative: higher running cost than Fable 5.1); the 'Qwen4-Max' thread 50513215 (474 comments, read in full) = 2 positive (50516302, 50514668) and 3 negative (50516936, 50516878, 50523500), all five naming the model only as 'Fable'. 50515824 was found by the search and in the thread and counts once. (c) Blog, 1 mixed: a personal blog post of 11-16 (Fable 5.2 for planning and review, Opus for building: positive on planning and review, negative on token use). (d) V2EX, 5: topic 1257299 of 11-16 = the original post (mixed: fast and accurate, a Pro plan's allowance used up in one conversation) and replies by four other users = 2 positive (cost acceptable at medium effort; understands intent from one sentence) and 2 negative (allowance and reset used up; limits reached often). (I) GitHub issues in anthropics/claude-code that mention 'Fable 5.2': 11 distinct first-hand reports in total, 10 negative and 1 positive. Created 11-13..11-15 (43 hits, 41 read), 8: 7 negative (#109867 goal drift in a long task; #109812 to #109829, twelve issues from one user counted once, instruction-following in planning sessions; #109811 rule-ignoring across several models; #109785, #109699 and #109481 refusals of security or biology-literature tasks; #109738 a 5-hour usage window drained within minutes) and 1 positive (#109726, praise inside a feature request). Created 11-15..11-17 (11 hits, all read), 3 negative: #110418 (overnight parallel sessions used about 67% of a weekly Max allowance), #110353 (ignored direct instructions and took unrequested actions), #110298 (stated machine state it had not read; the session ran on Fable 5.2 and then on Opus 5.5). Not counted since 11-15: comments without own use or without a stated own use (50527615, 50525588, 50518286, 50514150, 50511790, 50510191, 50509929, 50506989, 50504447), V2EX replies about account suspension, usage notes without a verdict and replies without a stated own use, V2EX topics about identity verification, issues about the app, the harness or the billing display (#110556, #110544, #110469, #110416, #110406, #110382, #110319) and #110248 (about Opus 5.5). Earlier: V2EX claude-node topics of 11-13 and 11-14 concern accounts and identity verification, not the model. Stance and own-use labels for the items since 11-13 come from a model-assisted reading of the API results; 50485733 rates several models in one benchmark note and counts once per model. Quotes: the five earlier quotes are kept and four added. 11-17..11-20, 26 = 18 from Hacker News + 8 from the issue tracker. (e) Hacker News, 18: comment search 'Fable 5.2' since 11-17 04:55 UTC (about 70 hits, all read) = 6 positive (50529431, 50536064, 50536944, 50538021, 50540858, 50555163), 9 negative (50535788, 50536369, 50544226, 50553168, 50555272, 50556157, 50559666, 50569131, and 50570280 with 50570338 from the same commenter, counted once), 3 mixed (50532269, 50550861, 50564072). 50536369, 50538021, 50540858 and 50550861 rate several models in one comparison and count once per model; 50569883 repeats the text of 50564072 and is not counted again. Not counted: comments without own use or without a verdict (for example 50537605, 50537262, 50536753, 50536176, 50535386, 50556863, 50565783, 50565298, 50548317, 50538177, 50537589, 50535742, 50532256), reactions to a film made with the model, and comments that name the model only as 'Fable' (not searched this time). (I, continued) GitHub issues in anthropics/claude-code created 11-17..11-20 that mention 'Fable 5.2' (20 hits, all read), 8 negative: #110720 and #110879 (work reported as done without verification or without being done), #110766 and #110944 (safeguards flagging ordinary messages), #111273 (a safeguard stopping game-design writing), #111305 (unrequested length and format limits placed on another model's review of its work), #110996 (rules of a loaded skill broken; one of seven sessions ran on Fable 5.2), #110904 (over-focus on security side tasks, several models). Not counted: app, harness and billing issues (#111240, #110846, #111177, #110812, #111168, #111042, #110614, #110556, #110544), issues about Opus 5.5 only (#111242, #111269) and #110772 (model not named). Issue tracker in total: 19 distinct first-hand reports, 18 negative and 1 positive. V2EX claude-node topics since 11-17 concern accounts, bans and the IPO, not the model. One new comment with profanity is counted but not quoted. Quotes: the nine earlier quotes are kept and three added. 11-20..11-23, 16 new = 9 from Hacker News + 7 from the issue tracker. (f) Hacker News, 9: comment search 'Fable 5.2' since 11-20 00:00 UTC (25 hits, all read; 50570338, 50570280 and 50569131 were already counted, 50569883 repeats 50564072) = 4 positive (50607063, 50594948, 50590188, 50581054), 2 negative (50597236, 50578214), 3 mixed (50592093, 50585155, 50576691). 50590188 rates several models and counts once per model. Not counted: pricing remarks, speculation, leaderboard mentions, vendor-staff replies, usage notes without a verdict (50603420, 50598645, 50593197, 50589897, 50589875, 50588917, 50586246, 50585181, 50585090, 50579231, 50576605, 50575560). (I, continued) GitHub issues in anthropics/claude-code created since 11-20 that mention 'Fable 5.2' (24 hits, 19 read), 7 negative: #111689, #111441, #111732 (safeguard flags on a build script, a math paper revision and a usage-review message), #111336 and #111492 (safeguard blocks across several models, counted once per model), #111627 (session quality, considering cancelling), #111578 (agents not following preset functions). Not counted: app, harness and billing issues (#111573, #111446, #111431, #111630, #111582, #111265, #111474, #111743, #111494, #111493, #111758); #111273 was counted before. Issue tracker in total: 26 distinct first-hand reports, 25 negative and 1 positive. Four new comments with profanity, insults or allegations are counted but not quoted. Quotes: the twelve earlier quotes are kept and three added. 11-23..11-25, 16 new = 14 from Hacker News + 2 from the issue tracker. (g) Hacker News, 14: comments in the thread 50635698 ('Fable 5.2 tries less on some hard tasks when a shortcut is available', 45 comments, all read) and comment search 'Fable 5.2' since 11-23 00:00 UTC (20 hits, all read) = 5 positive (50637439, 50637107, 50636753, 50636550, 50636506), 6 negative (50638154, 50636924, 50636677, 50636622, 50636487, 50636470), 3 mixed (50637380, 50636882, 50636524). The thread comments name the model as 'Fable' or 'Fable 5.2'; 50636550 rates several models and counts once per model. Not counted: comments without stated own use (50635815, 50636238, 50636358, 50636402, 50636433, 50636450, 50628362 and others), the system-card and IPO discussions, a pricing note. (I, continued) GitHub issues in anthropics/claude-code created since 11-23 that mention 'Fable 5.2' (8 hits, all read), 2 negative: #111775 (safeguard flag on a music-composition request) and #111905 (safeguard flag on an OS-design request that Opus 5.5 answered). Not counted: #111983, #112006 and #111837 (model selection, usage weighting and billing), #111758, #111925, #111888 (app, Bedrock and browser-extension issues). Issue tracker in total: 28 distinct first-hand reports, 27 negative and 1 positive. Two new comments with allegations about model behaviour are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. Quotes: the fifteen earlier quotes are kept and two added. 11-25..11-27, 12 new = 7 from Hacker News + 5 from the issue tracker. (h) Hacker News, 7: comment search 'Fable 5.2' since 11-25 00:00 UTC (34 hits, all read; 50637380, 50637107 and 50636882 were counted before) = 3 positive (50654706, 50651665, 50650853), 2 negative (50655563 usage limit reached, 50650642 too costly as a supervisor), 2 mixed (50655175, 50648138). 50650853 and 50655563 rate several models and count once per model. Not counted: speculation about unreleased models, METR and IPO discussion, cost-share data from an external leaderboard (50659939, 50659674, 50659231, 50659124, 50649673, 50651774), questions (50649346, 50641718) and comments without own use. (I, continued) GitHub issues in anthropics/claude-code created since 11-25 that mention 'Fable 5.2' (20 hits, 19 read), 5 negative: #112336 to #112349 (ten issues filed within seconds by one user, counted once: unrequested side experiments, files overwritten during a merge, guessed timestamps and data sources), #112378 (refused a spreadsheet task for the user's own company), #112376 (five failed attempts at a landing page with heavy usage), #112420 (plans that ignore explicit CLAUDE.md rules), #112492 (used a paid third-party API key found in the environment without asking). Not counted: #112270 (panel label), #112442 (usage accounting), #112194 (Opus 5.5), #112304 and #112419 (harness and app). Issue tracker in total: 33 distinct first-hand reports, 32 negative and 1 positive. Stance and own-use labels come from a model-assisted reading of the API results. Quotes: the seventeen earlier quotes are kept and one added. 11-27..11-29, 14 new = 10 from Hacker News + 4 from the issue tracker. (i) Hacker News, 10: exact-phrase comment search 'fable 5.2' since 11-27 00:00 UTC (39 hits, all read; none counted before) = 3 positive (50669658, 50662547, 50662513), 5 negative (50682360, 50681354, 50679769, 50670500, 50665326), 2 mixed (50682885, 50668455). Not counted: discussion of a third-party report on machine-learning research tasks and of the system card without stated own use (for example 50684655, 50684146, 50683746, 50683679, 50683663, 50682952, 50682844, 50679865, 50678487, 50678114, 50668850, 50664042, 50664022, 50661379), cost data (50662950, 50663114), projects and articles without own use (50681740, 50677857, 50675515, 50675018), questions. (I, continued) GitHub issues in anthropics/claude-code created since 11-27 that mention 'Fable 5.2' (14 hits, 13 read), 3 negative: #112847 (measured drop in rule-following), #112930 (hand-offs, credit use and errors), #112735 (unrequested simulations and verification); 1 mixed: #112810 (rejected a fabricated pasted turn that other models accepted). Not counted: app, billing, advisor, classifier and feature issues (#112844, #112720, #112867, #112882, #112934, #112874, #112903, #112736, #112931). Issue tracker in total: 37 distinct first-hand reports, 35 negative, 1 positive, 1 mixed. Three new opinions with profanity, insults or allegations about model behaviour are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. Quotes: the eighteen earlier quotes are kept and one added. 11-29..12-01, 16 new = 13 from Hacker News + 3 from the issue tracker. (i) Hacker News: exact-phrase comment search 'fable 5.2' since 11-29 00:00 UTC (30 hits, all read; 50684655, 50684146, 50683746, 50683679, 50683663 were read before and not counted) = 3 positive (50702590 caught omissions in its own writeup; 50694289 found a bug in orbit code during a research analysis; 50687374 directed Opus 5.5 agents in Blender for a short film), 9 negative (50708481 writing, 50705300 buggy code on complex builds, 50703943 a week without progress on an ML project, 50702285 refusals on interpretability work, 50700378 ignored explicit ML instructions, 50700251 own MoE-optimisation benchmark, 50700208 weeks without progress before switching to Gemini 4 Carbon, 50699928 condescending tone, 50685648 many basic ML mistakes), 1 mixed (50699758 slower and worse than GPT-6.2 Astra, kept for a narrow set of tasks). 50703943, 50700378, 50700251 and 50699928 rate several models and count once per model. Not counted: discussion of Anthropic's pacing post, of a third-party report on ML research tasks and of the system card without stated own use (50708720, 50707217, 50706001, 50704601, 50702904, 50700845, 50691052, 50685911), a comment about journalists (50705686), 50703762 (no version named), 50707598 and 50699842 (no own use). (ii) GitHub issues in anthropics/claude-code created since 11-29 that mention 'Fable 5.2' (7 hits, all read), 3 negative: #112969 (ten blocked turns from cyber safeguards on a personal project), #113007 (a safety classifier stopped a defensive audit of the user's own project and the session switched model), #113016 (safeguards interrupt cryptography research). Not counted: #112930, #112934 and #112931 (read before), #112957 (cost study without a verdict). Issue tracker in total: 40 distinct first-hand reports, 38 negative, 1 positive, 1 mixed. Five new opinions with profanity, insults or allegations about model behaviour are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. Quotes: the nineteen earlier quotes are kept and two added. 12-03 update: 10 new from Hacker News. Exact-phrase comment search 'fable 5.2' since 2026-12-01 02:00 UTC (14 hits, all read) = 7 positive (50739455, 50738034, 50726295, 50726128, 50722824, 50718251, 50715696; the last from a member of the team behind the engine used, affiliation disclosed), 2 negative (50736750, 50730186), 1 mixed (50730943). Not counted: 50737124, 50736574, 50725303, 50723585 (no own use). Three new opinions with harsh wording or allegations are counted but not quoted. Issue tracker not re-read in this update. 12-07 update: 14 new from Hacker News. Exact-phrase comment search 'fable 5.2' from 2026-12-03 04:00 UTC (28 hits, all read) = 5 positive (50786374, 50755250, 50741332, 50747368, 50755406), 5 negative (50759816, 50755996, 50754410, 50742621, 50741979), 4 mixed (50785136, 50784675 weekly usage gone in 4-12 hours, 50763288, 50766794). Not counted: rankings, Anthropic-report citations and cost estimates without stated own use (50787395, 50785306, 50783812 model not named, 50774988, 50764619, 50762603, 50760659, 50757394, 50757325, 50755815, 50755340, 50750657, 50745407, 50743717). Three new opinions with profanity or allegations are counted but not quoted. Issue tracker not re-read in this update. 12-09 update: 8 new from Hacker News. Comment search '\"fable 5.2\"' (typo tolerance off) from 2026-12-07 00:00 UTC (19 hits, all read) = 4 positive (50817337, 50807729, 50804254, 50794254 own cooking benchmark), 1 negative (50793144), 1 mixed (50801887), 2 neutral own use (50813053, 50808575). Not counted: rankings, game and image benchmarks without a verdict, and comments without own use (50818012, 50815833, 50814263, 50813942, 50812737, 50811607, 50810070, 50807478, 50793669, 50793548, 50792392). One new opinion with profanity is counted but not quoted.",
+   "date": "2026-12-09",
+   "method": "Claude read HN Algolia comments 2026-12-01 (exact-phrase search) since 2026-11-29 00:00 UTC, on top of the earlier sample; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN search API text; Reddit, linux.do, X, V2EX and Zhihu were not read; 12-03: HN Algolia exact-phrase comment search since the previous read (2026-12-01, after the last counted comment) to 2026-12-03 04:00 UTC; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-07: HN Algolia comment search from 2026-12-03 04:00 UTC to 2026-12-07 05:00 UTC (all hits read); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-09: HN Algolia comment search from 2026-12-07 00:00 UTC to 2026-12-09 05:00 UTC (all hits read; comments already counted on 12-07 excluded); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN item API text; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update",
+   "quotes_withheld": 40
   },
   {
-   "model": "gpt-6.2-astra",
-   "pos": 0.37,
-   "neg": 0.61,
-   "neu": 0.02,
-   "n_samples": 58,
+   "model": "gemini-4-neon",
+   "pos": 0.76,
+   "neg": 0.19,
+   "neu": 0.05,
+   "n_samples": 89,
    "channels": [
     "hn"
    ],
    "aspects": {
-    "coding": -0.3,
-    "agent": -0.4,
-    "writing": 0.0,
-    "reasoning": 0.0,
-    "speed": -0.2,
-    "cost": -0.2,
-    "stability": -0.3,
-    "instruction": -0.5,
+    "coding": 0.4,
+    "agent": 0.4,
+    "writing": 0.6,
+    "reasoning": 0.2,
+    "speed": 0.5,
+    "cost": -0.3,
+    "stability": 0.0,
+    "instruction": 0.4,
     "hallucination": null
    },
    "praise": [
-    "concise, literal answers that do what is asked (Hacker News reports)",
-    "low cost per fix and short summaries in one user's coding benchmark",
-    "better structured responses and plans than GPT-6 Astra (one report)",
-    "fun, visually strong games from short prompts (one report)",
-    "at the frontier for 3D modeling and engineering tasks when pushed to keep going (Hacker News reports)",
-    "completes a series of tasks reliably and does proper code reviews (one report)",
-    "strong on complex codebases with adapted prompting and on hard logic (Hacker News reports since 11-25)",
-    "handles long overnight runs at high effort (one report)",
-    "won every game in one user's AI pickleball simulation (11-30)",
-    "formalising research papers in Lean; used for serious work alongside Gemini 4 Neon (Hacker News reports since 12-03)"
+    "fewer tool errors and better task adherence than earlier Gemini models (Hacker News report)",
+    "smooth agentic sessions in Antigravity (Hacker News reports)",
+    "good value within the Google subscription (Hacker News reports)",
+    "pairs well with Hydrogen for everyday work (one report)",
+    "strong results on one user's own analytics benchmark",
+    "strong writing, documentation and short descriptions (Hacker News reports)",
+    "fast; finishes long tasks much sooner than Claude Fable 5.2 (Hacker News reports)",
+    "at or slightly above Opus 5.5 as a planner and orchestrator in one user's tests",
+    "handles nearly every request in Antigravity (one report)",
+    "used daily at high and extra-high effort; personality and banter liked (Hacker News reports since 11-25)",
+    "preferred to GPT-6.2 and Claude output by some users who moved work to it (Hacker News reports since 11-25)",
+    "cleaner solutions than Opus 5.5 on some hard coding problems (Hacker News reports since 11-27)",
+    "wrote custom CUDA kernels as instructed in one user's ML-optimisation benchmark (11-30)",
+    "strong at high and extra-high effort in coding agents; preferred to Opus 5.5 and GPT-6.2 Sol by one user (Hacker News reports since 12-01)",
+    "wrote device drivers and solved a cipher puzzle quickly in Antigravity (Hacker News reports since 12-03)",
+    "used for serious work alongside GPT-6.2 Astra; preferred to GPT and Claude models by one user who switched (Hacker News reports since 12-03)",
+    "cleared a work backlog in the Antigravity CLI at high thinking level (one report since 12-07)"
    ],
    "complaints": [
-    "ignores instructions or adds unrequested work (several Hacker News reports)",
-    "loops or over-complicates simple bug fixes (one report)",
-    "stops tasks early or reports unfinished work as done (Hacker News reports)",
-    "seen as weaker than Claude models for coding (Hacker News reports)",
-    "gets sidetracked by unrelated setup steps (one report)",
-    "more expensive than GPT-6.2 Sol for similar scores at medium effort (one report)",
-    "short default answers that need follow-up prompts (one report)",
-    "needs closer supervision than GPT-6 Astra (one report)",
-    "refuses some tasks that Opus 5.5 completes (Hacker News reports since 11-25)",
-    "seen as a regression from GPT-6 Astra on investigative agent tasks (one report)",
-    "terse, compressed prose (Hacker News reports)",
-    "refused to complete a script retrieving the user's own credential (one report)",
-    "minimal implementations and heavy testing that never finish the work (Hacker News reports since 11-29)",
-    "lazy on multi-step tasks and short deep-research output (one report since 12-03)"
+    "expensive per task at max reasoning compared with GPT-6.2 Sol (one benchmark report)",
+    "used a large share of a weekly Gemini allowance on one task (one report)",
+    "simple errors in long technical work, shared with other Gemini 4 models (one report)",
+    "weak on long-horizon tasks (one report)",
+    "frequent rate-limit errors on the paid API (one report)",
+    "unreliable image analysis; misses errors in images (one report)",
+    "five-hour limit of the $20 Google tier reached in about 90 minutes (one report)",
+    "less work per subscription dollar than Claude (two reports since 11-27)",
+    "refuses some role-play test prompts (two reports)",
+    "seen as overhyped by one user (11-30)",
+    "ignored instructions to record problems during agent work, like other coding agents (one report since 12-07)"
    ],
    "quotes": [
     {
-     "text": "I've found Astra 6.2 amazing to work with.",
-     "url": "https://news.ycombinator.com/item?id=50593137",
+     "text": "Gemini 4 Neon is looking promising though",
+     "url": "https://news.ycombinator.com/item?id=50590188",
      "channel": "hn",
      "date": "2026-11-21",
-     "note": "excerpt; the commenter values concise, literal answers"
+     "note": "excerpt; the commenter reports fewer tool errors and better task adherence"
     },
     {
-     "text": "The 6.2's responses were noticeably better.",
-     "url": "https://news.ycombinator.com/item?id=50535819",
+     "text": "I was using Neon with agy yesterday and everything worked so well.",
+     "url": "https://news.ycombinator.com/item?id=50573630",
      "channel": "hn",
-     "date": "2026-11-17",
-     "note": "compared with GPT-6 Astra on the commenter's own task"
+     "date": "2026-11-20",
+     "note": "agy = Google Antigravity"
     },
     {
-     "text": "I switched back to 6-Astra and it had no trouble.",
-     "url": "https://news.ycombinator.com/item?id=50541470",
+     "text": "I'm really liking Gemini Neon+Hydrogen.",
+     "url": "https://news.ycombinator.com/item?id=50573772",
+     "channel": "hn",
+     "date": "2026-11-20"
+    },
+    {
+     "text": "It took 4% of my weekly Gemini tokens.",
+     "url": "https://news.ycombinator.com/item?id=50575808",
+     "channel": "hn",
+     "date": "2026-11-20",
+     "note": "one task; the commenter compares quota use with Opus 5.5"
+    },
+    {
+     "text": "it's a lot more expensive than 6.2 Sol",
+     "url": "https://news.ycombinator.com/item?id=50553924",
      "channel": "hn",
      "date": "2026-11-18",
-     "note": "after about 15 minutes of looping on a simple bug fix"
+     "note": "excerpt; own benchmark at max reasoning; medium reasoning scored similarly"
     },
     {
-     "text": "It immediately got stuck trying to get gcloud auth sorted out",
-     "url": "https://news.ycombinator.com/item?id=50535806",
-     "channel": "hn",
-     "date": "2026-11-17",
-     "note": "excerpt; a CSV analysis task"
-    },
-    {
-     "text": "Even 6.2 Astra is nowhere near as good as Claude models for coding.",
-     "url": "https://news.ycombinator.com/item?id=50558936",
-     "channel": "hn",
-     "date": "2026-11-19"
-    },
-    {
-     "text": "I've been extremely impressed with it.",
-     "url": "https://news.ycombinator.com/item?id=50610397",
+     "text": "From my tests Neon is at Opus 5.5 level or even a bit better.",
+     "url": "https://news.ycombinator.com/item?id=50617359",
      "channel": "hn",
      "date": "2026-11-23",
-     "note": "3D modeling, engineering and research tasks; the commenter notes short default answers"
+     "note": "planning, steering and reviewing diffs for DeepSeek agents in Antigravity"
     },
     {
-     "text": "Astra 6.2 was very disappointing.",
+     "text": "Neon 4 is a great workhorse.",
      "url": "https://news.ycombinator.com/item?id=50607063",
      "channel": "hn",
-     "date": "2026-11-23",
-     "note": "compared with GPT-6 Astra; more supervision needed"
+     "date": "2026-11-23"
     },
     {
-     "text": "it still falls behind unless your work is in science or math.",
-     "url": "https://news.ycombinator.com/item?id=50649102",
+     "text": "Neon is actually a lot better at writing I've found.",
+     "url": "https://news.ycombinator.com/item?id=50638343",
      "channel": "hn",
      "date": "2026-11-25",
-     "note": "excerpt; compared with Opus 5.5"
+     "note": "compared with Opus 5.5"
     },
     {
-     "text": "Astra 6.2 would not write the script to display it",
-     "url": "https://news.ycombinator.com/item?id=50704491",
+     "text": "But its performance over long-horizon tasks is pretty bad.",
+     "url": "https://news.ycombinator.com/item?id=50637252",
      "channel": "hn",
-     "date": "2026-11-30",
-     "note": "excerpt; retrieving the user's own credential from Jenkins"
+     "date": "2026-11-25",
+     "note": "excerpt; the commenter also calls it very good and an excellent communicator"
     },
     {
-     "text": "i've had a ton of luck just pointing 6.2 Astra at random papers",
-     "url": "https://news.ycombinator.com/item?id=50789711",
+     "text": "I started using Neon a lot more.",
+     "url": "https://news.ycombinator.com/item?id=50661239",
+     "channel": "hn",
+     "date": "2026-11-27",
+     "note": "excerpt; the commenter considers moving fully to Gemini"
+    },
+    {
+     "text": "a neat and tidy solution that elegantly leveraged the specifics of my codebase",
+     "url": "https://news.ycombinator.com/item?id=50678620",
+     "channel": "hn",
+     "date": "2026-11-28",
+     "note": "excerpt; hard prototyping problem, compared with Opus"
+    },
+    {
+     "text": "it seems Claude allows me to do twice the amount of work.",
+     "url": "https://news.ycombinator.com/item?id=50675380",
+     "channel": "hn",
+     "date": "2026-11-28",
+     "note": "excerpt; comparing $100 plans of Claude and Gemini"
+    },
+    {
+     "text": "Neon on Extra in AntiGravity is pretty phenomenal too",
+     "url": "https://news.ycombinator.com/item?id=50710353",
+     "channel": "hn",
+     "date": "2026-12-01",
+     "note": "excerpt; within the Gemini Enterprise subscription"
+    },
+    {
+     "text": "Gemini Neon High/Xhigh is jaw-droppingly good.",
+     "url": "https://news.ycombinator.com/item?id=50731302",
+     "channel": "hn",
+     "date": "2026-12-02"
+    },
+    {
+     "text": "Neon 4 has been fantastic for me.",
+     "url": "https://news.ycombinator.com/item?id=50728386",
+     "channel": "hn",
+     "date": "2026-12-02",
+     "note": "compared with Opus 5.5 and GPT-6.2 Sol"
+    },
+    {
+     "text": "I've used Gemini 4 Neon to write drivers very successfully.",
+     "url": "https://news.ycombinator.com/item?id=50784475",
+     "channel": "hn",
+     "date": "2026-12-06"
+    },
+    {
+     "text": "Neon running in agy and it cracked it in about 10 minutes.",
+     "url": "https://news.ycombinator.com/item?id=50786134",
+     "channel": "hn",
+     "date": "2026-12-06",
+     "note": "agy = Google Antigravity; a cipher puzzle"
+    },
+    {
+     "text": "it is crushing my backlog.",
+     "url": "https://news.ycombinator.com/item?id=50792651",
      "channel": "hn",
      "date": "2026-12-07",
-     "note": "Lean formalisation of papers"
+     "note": "excerpt; Gemini 4 Neon at high thinking level in the Antigravity CLI"
     }
    ],
-   "summary": "Hacker News evidence about three weeks after launch is mostly negative (58 first-hand opinions). Supporters describe concise, literal answers, better-structured plans than GPT-6 Astra, low cost per fix in one user's coding benchmark and, since 11-23, frontier-level 3D modeling, engineering and research work when users push it beyond its short default answers, plus reliable task series and code reviews. More users report instruction-following problems: ignoring explicit instructions, adding unrequested features, looping on simple fixes, getting sidetracked and stopping early or describing unfinished work as done; several rate it below Claude models for coding, and one finds it needs closer supervision than GPT-6 Astra. Many comments discuss mathematics results attributed to OpenAI models, refusal rates or the model's reasoning visibility without own use; those are not counted. A Hacker News discussion on 11-26 of a report that the GPT-6.2 models were tuned for lower cost added 14 version-specific opinions: some users find it strong on complex codebases, hard logic and long overnight runs, while more report that it stops tasks early, refuses some tasks, over-applies simplicity rules into skipped work, writes poor prose or falls behind Opus 5.5 outside science and mathematics. Since 11-27 three more Hacker News opinions: two users prefer other models for their coding work, and one finds it useful for formalising physics problems but prone to tangents and overstated results. Since 11-29 nine more Hacker News opinions, seven negative: users report minimal implementations, a refusal to finish a script for the user's own credential and moves to Google models; one user's pickleball simulation and one comparison with Fable 5.2 favour it. Since 12-03 seven more version-specific Hacker News opinions, four positive: users report formalising papers in Lean, serious work alongside Gemini 4 Neon and fewer review issues; critical reports describe lazy multi-step work and short deep-research answers.",
-   "sample_breakdown": "21 first-hand opinions from Hacker News, 11-17..11-23. Comment search '6.2 Astra' 11-17..11-20 (about 33 hits read, result set partial) = 4 positive (50550861, 50545140, 50535959, 50535819), 10 negative (50562632, 50558936, 50555650, 50551381, 50541470, 50540665, 50536944, 50536739, 50536403, 50535806), 2 mixed (50553924, 50537602). Since 11-20 00:00 UTC (18 hits, all read) = 1 positive (50593137), 4 negative (50605676, 50592827, 50590188, 50569843). 50545140, 50550861, 50553924, 50555650, 50537602 and 50590188 rate several models and count once per model. Not counted: comments on a reported Millennium Prize or Navier-Stokes result, perplexity figures, vendor-staff replies, system-card quotes and comments without own use. Five comments with profanity, insults or allegations are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 11-23..11-25, 4 new: exact-word comment search 'astra' since 11-23 00:00 UTC (41 hits, all read) = 3 positive (50636550, 3D modeling; 50610405, task series and code review; 50610397, 3D modeling and engineering), 1 negative (50607063, needs closer supervision than GPT-6 Astra). 50636550 and 50607063 rate several models and count once per model; 50605676 was counted before. Not counted: comments naming only 'Astra' without a version (for example 50632239, 50630767, 50619592, 50611832, 50610543, 50610537, 50609118), refusal-rate data (50631907, 50632445), code-golf and mathematics results, and comments without own use. Stance and own-use labels come from a model-assisted reading of the API results. 11-25..11-27, 14 new from Hacker News: exact-word comment search 'astra' since 11-25 00:00 UTC (118 hits, all read in three date windows), version-specific comments only = 3 positive (50661338 complex codebases with adapted prompting, 50658698 hard logic, 50656694 overnight runs at high effort), 6 negative (50661739, 50655648, 50655563, 50651782, 50649102, 50647557), 5 mixed (50661833, 50659485, 50656221, 50653010, 50650853). 50661833, 50655563, 50650853 and 50649102 rate several models and count once per model. Not counted: comments naming only 'Astra' without a version (for example 50660859, 50660809, 50660467, 50660365, 50659851, 50656815, 50656395), battle and cost data from an external leaderboard (50648820, 50660116, 50659674, 50659498, 50651774, 50649673), mathematics results, usage-limit and billing discussion without a model verdict, and comments without own use. One new comment with profanity is counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 11-27..11-29, 3 new from Hacker News: exact-phrase comment search '6.2 astra' since 11-27 00:00 UTC (10 hits, all read) = 2 negative (50677750, 50663869, both prefer another model for their work), 1 mixed (50679800, useful for formalising physics problems but drifts into tangents and overstates unverified results). Not counted: discussion of an article about a historical puzzle without own use (50681599, 50675018, 50670368, 50668634), a third-party PCB-layout benchmark result (50677857), cost data (50662950), a question (50680528). Stance and own-use labels come from a model-assisted reading of the API results. 11-29..12-01, 9 new from Hacker News: comment searches '6.2 astra' and '\"6.2\" sol' since 11-29 00:00 UTC (5 + 15 hits, all read), version-specific comments only = 2 positive (50701927 won all games in the commenter's own pickleball simulation test; 50699758 better and faster than Fable 5.2 Max), 7 negative (50706781 moved to Gemini 4 Carbon, 50704946, 50704491 refused to finish a credential-retrieval script, 50701883, 50699828 lost a puzzle test, 50692292 moved to Google models, 50691795 minimal implementations). 50701927, 50699758 and 50706781 rate several models and count once per model. Not counted: comments with an unspecified '6.2' (50700375, 50686798), relayed results without own use (50701669, 50702467, 50707598, 50699842), a second-hand report (50685794). Four new comments with insults, profanity or allegations are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 12-07 update: 7 new version-specific opinions from Hacker News. Comment search 'astra' (exact word) from 2026-12-03 04:00 UTC (about 42 Astra hits, all read) = 4 positive (50789711, 50787584, 50770139, 50749996), 2 negative (50765680, 50785136), 1 neutral own benchmark (50786367: Astra 6.2 74% vs GPT-6 Astra 63% on the commenter's Lean formalisation benchmark). Not counted: comments naming only 'Astra' without a version (about 30, mixed in stance), rankings and value judgements without own use. Two new opinions with insults or profanity are counted but not quoted.",
-   "date": "2026-12-07",
-   "method": "Claude read HN Algolia comments 2026-12-01 (exact-phrase search) since 2026-11-29 00:00 UTC, on top of the earlier sample; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN search API text; Reddit, linux.do, X, V2EX and Zhihu were not read; 12-07: HN Algolia comment search from 2026-12-03 04:00 UTC to 2026-12-07 05:00 UTC (all hits read); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update",
-   "quotes_withheld": 12
+   "summary": "Mostly positive evidence about three weeks after launch (89 first-hand opinions, all from Hacker News). Users report smooth agentic sessions in Google Antigravity, fewer tool errors than earlier Gemini models and good value within the Google subscription; since 11-23 users also praise its writing and documentation output, its speed on long tasks compared with Claude Fable 5.2, and its work as a planner and orchestrator, which one user rates at or slightly above Opus 5.5. Critical reports concern cost per task at max reasoning, a large share of a weekly allowance used on one task, simple errors in long technical work, weak long-horizon performance (one report) and frequent rate-limit errors on the paid API (one report). Many comments praise or rank the model without stated own use; those are not counted. Since 11-25 twelve more Hacker News opinions, nine of them positive: users report moving more of their work to Neon, using it daily at high and extra-high effort, as a planner and reviewer next to cheaper agents, and liking its personality and prose; critical reports concern unreliable image analysis, a quickly exhausted five-hour limit on the $20 Google tier and weaker numerical-code optimisation than Fable 5.2 and Carbon (one report each). Since 11-27 seventeen more Hacker News opinions, eleven positive: users report cleaner solutions than Opus 5.5 on hard prototyping, one-shot 3D visualisations and mini-games, physics calculations at high effort, and moving work from Claude to Neon during the discussion of a report about Claude on ML research tasks. Critical reports say a Claude subscription allows more work for the same price, that Neon was slower than Opus 5.5 with regressions in one user's code, and that it refused a group-chat role-play test. Since 11-29 six more Hacker News opinions, four positive: users credit it with ML-optimisation work, firmware analysis and heavy use at Extra effort in Antigravity; one finds it overhyped. Since 12-01 nine more Hacker News opinions, six positive: users praise it at high and extra-high effort for coding agents, a parser project and performance tuning, and one prefers it to Opus 5.5 and GPT-6.2 Sol; one sees its game assets as only good enough. Since 12-03 ten more Hacker News opinions, eight positive: users report device drivers written with it, a cipher puzzle solved in about ten minutes in Antigravity, help with GnuPG and YubiKey setup, a website built with it and a switch from Opus 5.5 when that model declined a task; one finds its UI text better than Claude's but still in need of edits. Since 12-07, 9 more Hacker News opinions, seven positive: users report clearing a backlog with it in the Antigravity CLI, a keyboard-tuning engine and a field reporting app built with it, pixel-art and ASCII demos and use as an everyday model; one user reports coding agents, Neon among them, ignoring recording instructions.",
+   "sample_breakdown": "12 first-hand opinions from Hacker News, 11-18..11-23. Comment search 'Gemini 4 Neon' and 'Neon Gemini' since 11-20 00:00 UTC (31 hits, all read) = 8 positive (50590188, 50580019, 50573772, 50573630, 50569084, 50568989, 50568732, 50568641), 2 negative (50575808 cost/quota, 50569074 errors in long technical work). Comment search 'Gemini Neon' 11-18..11-20 (about 40 hits read, result set not exhaustive) = 1 positive (50553968, own analytics benchmark), 1 negative (50553924, cost at max reasoning). 50568732, 50573772 and 50590188 rate several models and count once per model. Not counted: comments on names and plan tiers, availability notes, benchmark or leaderboard citations, plans to try the model, off-topic matches (Neon database, neon gas) and usage notes without a verdict (for example 50600208, 50592227, 50570424). One comment with allegations about another vendor is counted but not quoted; one comment with profanity and one with insults did not report own use and are not counted. Stance and own-use labels come from a model-assisted reading of the API results. 11-23..11-25, 14 new from Hacker News: exact-word comment search 'neon' since 11-23 00:00 UTC (35 hits, all read; 3 about other products) = 12 positive (50638343, 50638154, 50636678, 50636433, 50634881, 50633907, 50632072, 50629125, 50627335, 50620548, 50617359, 50607063), 1 negative (50635282, rate-limit errors on the paid API), 1 mixed (50637252). 50633907 and 50607063 rate several models and count once per model. Not counted: recommendations or rankings without stated own use (50636670, 50636358, 50636258, 50632361, 50628852, 50627913, 50623929, 50610164), refusal-rate data (50631907), a project built with it without a verdict (50633565), speculation about the model tier (50635418), questions and naming notes. Three new comments with profanity, insults or allegations are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 11-25..11-27, 12 new from Hacker News: exact-word comment search 'neon' since 11-25 00:00 UTC (45 hits, all read; 1 about another topic; 50638343, 50638154, 50637252 and 50636678 were counted before) = 8 positive (50661833, 50661239, 50660603, 50655735, 50652271, 50651784, 50648978, 50643042), 2 negative (50643873, rated behind Fable and Carbon for numerical-code optimisation; 50643208, image analysis), 2 mixed (50658631, 50651641 usage limits on the $20 tier). 50661833, 50660603, 50643873 and 50643042 rate several models and count once per model. Not counted: recommendations or praise without stated own use (50662677, 50662156, 50661213, 50654255, 50654111, 50653903, 50653799, 50651447, 50651429, 50636670), token and Pareto data from external leaderboards (50659674, 50651896, 50651808), workflow mentions without a verdict (50639998, 50639660, 50656274), questions. One new comment with an insult toward the model's vision is counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 11-27..11-29, 17 new from Hacker News: exact-word comment search 'neon' with 'gemini' since 11-27 00:00 UTC (36 hits, all read; 50661239 was counted before) = 11 positive (50684948, 50681752, 50678905, 50678620, 50675363, 50674756, 50674605, 50673652, 50669911, 50668982, 50666179), 6 negative (50680734 subscription use, 50676256 regressions and speed, 50675380 and 50674837 value per subscription vs Claude, 50672712 and 50664067 refusals of a group-chat test). 50666179 rates several models and counts once per model. Not counted: recommendations or plans to try without own use (50684903, 50684746, 50683625, 50676257, 50664744, 50662677), speed claims without own use (50675291, 50674310), comments on the trend or on other commenters (50675156, 50674874, 50674833), questions and naming notes. One new comment with insults aimed at another vendor is counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 11-29..12-01, 6 new from Hacker News: exact-word comment search 'neon gemini' since 11-29 00:00 UTC (31 hits, all read; 50684948 was counted before) = 4 positive (50710353 Extra effort in Antigravity, 50700251 own MoE-optimisation benchmark, 50699556 deduced a firmware format in an emulator project, 50702691 problems solved after the Carbon and Neon releases), 1 negative (50707381), 1 mixed (50702848). 50700251, 50702691 and 50702848 rate several models and count once per model. Not counted: account-ban and plan-access discussion, recommendations or plans to try without own use, a guessing test without a verdict (50707208), comments naming only 'Gemini'. One new comment with harsh wording is counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 12-03 update: 9 new from Hacker News. Comment search '\"neon\" gemini' since 2026-12-01 02:00 UTC (17 relevant hits, all read; 50710353 already counted) = 6 positive (50738875, 50731302, 50728486, 50728386, 50726910, 50716696), 1 mixed (50730474), 2 neutral own use (50738569, 50736489). Not counted: hearsay, recommendations and plans without stated own use (50732941, 50729595, 50729317, 50727815, 50727426, 50724950, 50719343). 12-07 update: 10 new from Hacker News. Comment search '\"neon\" gemini' from 2026-12-03 04:00 UTC (23 relevant hits, all read) = 8 positive (50787584, 50786134, 50784608, 50784475, 50771722, 50770327, 50770253, 50753684), 1 mixed (50778524, UI text better than Claude but still needs edits), 1 neutral own use (50756051). Not counted: rankings, recommendations and relayed results without stated own use (50789361, 50788851, 50787949, 50784416, 50775016, 50769862, 50768776, 50762448, 50751997, 50751252, 50750319, 50743430, 50742682). One new comment with profanity is counted but not quoted. 12-09 update: 9 new from Hacker News. Comment search 'neon gemini' (typo tolerance off) from 2026-12-07 00:00 UTC (18 hits, all read) = 7 positive (50811590, 50804618, 50802094, 50799299, 50792858, 50792651, 50791580), 1 negative (50807735), 1 neutral own use (50811234). Not counted: recommendations, judge-model remarks and benchmarks without stated own use (50818012, 50816154, 50813832, 50812737, 50812321, 50806890, 50803326, 50794642, 50789361). One new opinion with an allegation about another model is counted but not quoted.",
+   "date": "2026-12-09",
+   "method": "Claude read HN Algolia comments 2026-12-01 (exact-phrase search) since 2026-11-29 00:00 UTC, on top of the earlier sample; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN search API text; Reddit, linux.do, X, V2EX and Zhihu were not read; 12-03: HN Algolia exact-phrase comment search since the previous read (2026-12-01, after the last counted comment) to 2026-12-03 04:00 UTC; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-07: HN Algolia comment search from 2026-12-03 04:00 UTC to 2026-12-07 05:00 UTC (all hits read); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-09: HN Algolia comment search from 2026-12-07 00:00 UTC to 2026-12-09 05:00 UTC (all hits read; comments already counted on 12-07 excluded); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN item API text; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update",
+   "quotes_withheld": 9
   },
   {
    "model": "gpt-6.2-sol",
    "pos": 0.47,
    "neg": 0.53,
    "neu": 0.0,
-   "n_samples": 45,
+   "n_samples": 50,
    "channels": [
     "hn"
    ],
@@ -3741,20 +3702,27 @@
      "channel": "hn",
      "date": "2026-12-03",
      "note": "excerpt"
+    },
+    {
+     "text": "I can still trivially make Sol 6.2 fall flat on its face",
+     "url": "https://news.ycombinator.com/item?id=50815780",
+     "channel": "hn",
+     "date": "2026-12-08",
+     "note": "excerpt; the commenter also says hosted models save time"
     }
    ],
-   "summary": "Mixed Hacker News evidence about three weeks after launch, leaning negative (45 first-hand opinions). Users like its speed and cost-to-accuracy balance for everyday work, and one finds it better than GPT-6.1 Sol at revising its own work and producing UI mockups. Others see only a marginal step over GPT-6.1 Sol, describe sloppier or more convoluted output than GPT-6.2 Astra, report that it concedes too quickly when its plans are questioned, and found its SVG drawings weak; since 11-20 five of seven new opinions are negative. Since 11-25, 13 more Hacker News opinions, most of them negative: users say it puts in less effort than GPT-6.1 Sol, stopping after a minute or failing where GPT-6.1 Sol succeeded, refusing to fix triaged bugs and draining quotas faster, and some moved work to Claude or Gemini; others report good chat sessions, lower agent costs than Opus 5.5 and better mathematics than Opus 5.5. Since 11-27 six more Hacker News opinions: two users report good results at low and medium effort, while others describe an over-focus on testing, instruction violations and weak coding in a long refactor. Since 12-03 ten more Hacker News opinions, eight positive: users describe it as their main worker model, a library built with it with little supervision, fast low-effort answers, fewer code-review issues and better UI text than Claude; one user reports it stopping early and reviewing a stale branch in Codex.",
-   "sample_breakdown": "16 first-hand opinions from Hacker News, 11-17..11-23. Comment search '6.2 Sol' 11-17..11-20 (27 hits, all read) = 3 positive (50557959, 50548547, 50539331), 3 negative (50555650, 50537217, 50535863), 3 mixed (50550861, 50544343, 50537602). Since 11-20 00:00 UTC (14 hits, all read) = 2 positive (50570063; 50569074, rates it as a strong reviewer of another model's work), 5 negative (50594488, 50593137, 50590188, 50590021, 50569187 side-by-side game test). Comments rating several models count once per model. Not counted: leaderboard and throughput citations, a third-party safety-report quote, vendor-staff replies and suggestions without own use. Two comments with insults or allegations are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 11-25..11-27, 13 new from Hacker News: comment search '\"Sol\" 6.2' since 11-25 00:00 UTC (34 hits, all read) = 3 positive (50662335 Elixir chat sessions, 50661811 lower agent cost than Opus 5.5, 50649602 mathematics), 9 negative (50660215, 50655563, 50654217, 50654162, 50654018, 50653950, 50652755, 50652406, 50652147), 1 mixed (50656221). 50655563, 50654018, 50653950 and 50649602 rate several models and count once per model. Not counted: battle, token and cost data from external leaderboards (50660897, 50660824, 50660116, 50659498, 50659128, 50651896, 50651774, 50649673, 50649368, 50648820), usage notes without a verdict (50648936, 50648828), comments without own use. Opinions from 11-23..11-25 were not read. Stance and own-use labels come from a model-assisted reading of the API results. 11-27..12-01, 6 new from Hacker News: comment search '\"6.2\" sol' since 11-27 00:00 UTC (14 hits for 11-27..11-29 and 15 since 11-29, all read) plus a 11-29 thread about perceived lower GPT-6.2 Sol quality (50691356, 15 comments) = 2 positive (50665282 final touches at low effort, 50664137 works well at medium effort), 3 negative (50694279 obsessed with testing, 50704946, 50703316 instruction violations), 1 mixed (50693677, weak at coding during a refactor, good at review and prose). 50704946 and 50703316 rate several models and count once per model. Not counted: 50662335 and 50661811 (counted before), code-review remark without own use (50670863), unspecified '6.2' (50675363, 50686798, 50700375), speculation about cost-cutting without own use (50692604). Two new comments with profanity or allegations are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 12-07 update: 10 new from Hacker News. Comment search '\"sol\" 6.2' from 2026-12-03 04:00 UTC (16 hits, all read) = 8 positive (50789335, 50785093, 50781331, 50778524, 50770139, 50749996, 50741262, 50760705), 1 negative (50765680), 1 mixed (50788456). 50778524, 50770139, 50749996 and 50760705 rate several models and count once per model. Not counted: study and benchmark citations or claims without own use (50786367, 50783907, 50780960, 50756829, 50751644, 50749714). Two new opinions with insults or profanity are counted but not quoted.",
-   "date": "2026-12-07",
-   "method": "Claude read HN Algolia comments 2026-12-01 (exact-phrase search) since 2026-11-27 00:00 UTC, on top of the earlier sample; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN search API text; Reddit, linux.do, X, V2EX and Zhihu were not read; 12-07: HN Algolia comment search from 2026-12-03 04:00 UTC to 2026-12-07 05:00 UTC (all hits read); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update",
+   "summary": "Mixed Hacker News evidence about three weeks after launch, leaning negative (50 first-hand opinions). Users like its speed and cost-to-accuracy balance for everyday work, and one finds it better than GPT-6.1 Sol at revising its own work and producing UI mockups. Others see only a marginal step over GPT-6.1 Sol, describe sloppier or more convoluted output than GPT-6.2 Astra, report that it concedes too quickly when its plans are questioned, and found its SVG drawings weak; since 11-20 five of seven new opinions are negative. Since 11-25, 13 more Hacker News opinions, most of them negative: users say it puts in less effort than GPT-6.1 Sol, stopping after a minute or failing where GPT-6.1 Sol succeeded, refusing to fix triaged bugs and draining quotas faster, and some moved work to Claude or Gemini; others report good chat sessions, lower agent costs than Opus 5.5 and better mathematics than Opus 5.5. Since 11-27 six more Hacker News opinions: two users report good results at low and medium effort, while others describe an over-focus on testing, instruction violations and weak coding in a long refactor. Since 12-03 ten more Hacker News opinions, eight positive: users describe it as their main worker model, a library built with it with little supervision, fast low-effort answers, fewer code-review issues and better UI text than Claude; one user reports it stopping early and reviewing a stale branch in Codex. Since 12-07, 5 more Hacker News opinions: two users credit it with a proof of a bound in a stamp-folding problem and with driving CAD work for printed parts; others report it ignoring instructions in a coding agent, little progress on a low-poly city model and easy failures on everyday problem classes.",
+   "sample_breakdown": "16 first-hand opinions from Hacker News, 11-17..11-23. Comment search '6.2 Sol' 11-17..11-20 (27 hits, all read) = 3 positive (50557959, 50548547, 50539331), 3 negative (50555650, 50537217, 50535863), 3 mixed (50550861, 50544343, 50537602). Since 11-20 00:00 UTC (14 hits, all read) = 2 positive (50570063; 50569074, rates it as a strong reviewer of another model's work), 5 negative (50594488, 50593137, 50590188, 50590021, 50569187 side-by-side game test). Comments rating several models count once per model. Not counted: leaderboard and throughput citations, a third-party safety-report quote, vendor-staff replies and suggestions without own use. Two comments with insults or allegations are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 11-25..11-27, 13 new from Hacker News: comment search '\"Sol\" 6.2' since 11-25 00:00 UTC (34 hits, all read) = 3 positive (50662335 Elixir chat sessions, 50661811 lower agent cost than Opus 5.5, 50649602 mathematics), 9 negative (50660215, 50655563, 50654217, 50654162, 50654018, 50653950, 50652755, 50652406, 50652147), 1 mixed (50656221). 50655563, 50654018, 50653950 and 50649602 rate several models and count once per model. Not counted: battle, token and cost data from external leaderboards (50660897, 50660824, 50660116, 50659498, 50659128, 50651896, 50651774, 50649673, 50649368, 50648820), usage notes without a verdict (50648936, 50648828), comments without own use. Opinions from 11-23..11-25 were not read. Stance and own-use labels come from a model-assisted reading of the API results. 11-27..12-01, 6 new from Hacker News: comment search '\"6.2\" sol' since 11-27 00:00 UTC (14 hits for 11-27..11-29 and 15 since 11-29, all read) plus a 11-29 thread about perceived lower GPT-6.2 Sol quality (50691356, 15 comments) = 2 positive (50665282 final touches at low effort, 50664137 works well at medium effort), 3 negative (50694279 obsessed with testing, 50704946, 50703316 instruction violations), 1 mixed (50693677, weak at coding during a refactor, good at review and prose). 50704946 and 50703316 rate several models and count once per model. Not counted: 50662335 and 50661811 (counted before), code-review remark without own use (50670863), unspecified '6.2' (50675363, 50686798, 50700375), speculation about cost-cutting without own use (50692604). Two new comments with profanity or allegations are counted but not quoted. Stance and own-use labels come from a model-assisted reading of the API results. 12-07 update: 10 new from Hacker News. Comment search '\"sol\" 6.2' from 2026-12-03 04:00 UTC (16 hits, all read) = 8 positive (50789335, 50785093, 50781331, 50778524, 50770139, 50749996, 50741262, 50760705), 1 negative (50765680), 1 mixed (50788456). 50778524, 50770139, 50749996 and 50760705 rate several models and count once per model. Not counted: study and benchmark citations or claims without own use (50786367, 50783907, 50780960, 50756829, 50751644, 50749714). Two new opinions with insults or profanity are counted but not quoted. 12-09 update: 5 new from Hacker News. Comment search '\"sol\" 6.2' (typo tolerance off) from 2026-12-07 00:00 UTC (12 hits, all read) = 2 positive (50805495, 50796821), 2 negative (50807735, 50795459), 1 mixed (50815780). Not counted: recommendations and cost comparisons without own use (50817100, 50816154, 50804016, 50802121, 50796230), a game benchmark without a verdict (50812737) and 50789335 (already counted).",
+   "date": "2026-12-09",
+   "method": "Claude read HN Algolia comments 2026-12-01 (exact-phrase search) since 2026-11-27 00:00 UTC, on top of the earlier sample; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN search API text; Reddit, linux.do, X, V2EX and Zhihu were not read; 12-07: HN Algolia comment search from 2026-12-03 04:00 UTC to 2026-12-07 05:00 UTC (all hits read); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-09: HN Algolia comment search from 2026-12-07 00:00 UTC to 2026-12-09 05:00 UTC (all hits read; comments already counted on 12-07 excluded); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN item API text; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update",
    "quotes_withheld": 6
   },
   {
    "model": "qwen4-35b-a3b",
-   "pos": 0.85,
-   "neg": 0.15,
+   "pos": 0.84,
+   "neg": 0.16,
    "neu": 0.0,
-   "n_samples": 24,
+   "n_samples": 44,
    "channels": [
     "hn"
    ],
@@ -3765,7 +3733,7 @@
     "reasoning": 0.3,
     "speed": 0.8,
     "cost": null,
-    "stability": 0.0,
+    "stability": -0.2,
     "instruction": null,
     "hallucination": null
    },
@@ -3775,14 +3743,18 @@
     "usable as a local coding agent; small apps and an Android port built with it (several reports)",
     "reliable tool and bash calls in one user's harness",
     "solved Ada SPARK evaluations a much larger model could not (one report)",
-    "better prose than Qwen3.8 Flash-Next (one report)"
+    "better prose than Qwen3.8 Flash-Next (one report)",
+    "used as a daily driver and refactoring workhorse; long local sessions with up to 512k context (Hacker News reports since 12-07)",
+    "local email filtering and photo tagging (Hacker News reports since 12-07)"
    ],
    "complaints": [
     "unreliable on a real project; stalls and loses track of build state (one report)",
     "weak tool use in an image-to-HTML test (one report)",
     "slightly below Inkling 2 Mini on one code-audit benchmark, though about twice as fast",
     "far behind on one user's Lean formalisation benchmark, possibly a broken deployment",
-    "quality degrades past about 750k tokens of context (one report)"
+    "quality degrades past about 750k tokens of context (one report)",
+    "loops during long thinking (several reports since 12-07)",
+    "weaker than Claude Haiku 5.5 for one user; uneven reasoning (reports since 12-07)"
    ],
    "quotes": [
     {
@@ -3817,12 +3789,101 @@
      "channel": "hn",
      "date": "2026-12-06",
      "note": "Lean formalisation benchmark"
+    },
+    {
+     "text": "Qwen4 is definitely more capable than 3.8.",
+     "url": "https://news.ycombinator.com/item?id=50811559",
+     "channel": "hn",
+     "date": "2026-12-08"
+    },
+    {
+     "text": "it has one absolutely serious failure mode people (including me) have encountered",
+     "url": "https://news.ycombinator.com/item?id=50816221",
+     "channel": "hn",
+     "date": "2026-12-08",
+     "note": "excerpt; looping during long thinking"
     }
    ],
-   "summary": "Mostly positive Hacker News evidence in the first days after release (24 first-hand opinions). Users running it locally report high speed on single consumer GPUs and Apple laptops, a clear step up from Qwen3.8 27B and earlier local models, reliable tool calls in some harnesses, and small apps, an Android port and business email workflows built with it; one user reports it solved Ada SPARK evaluations a much larger model could not. Critical reports describe stalls and lost build state on a real project, weak tool use in one test, results slightly below Inkling 2 Mini on a code-audit benchmark and a very low score on one Lean benchmark that the user attributes to a possibly broken deployment. Many comments discuss hardware, quantisation and benchmark tables without stated own use; those are not counted.",
-   "sample_breakdown": "24 first-hand opinions from Hacker News, 12-04..12-07: launch thread 'Qwen4-35B-A3B' and the 12-06 thread 'Local models are good enough now', found through comment search 'qwen4' (all hits read). 19 positive (50789820, 50788649, 50788147, 50787920, 50787458, 50787009, 50786897, 50785866, 50785441, 50785267, 50785055, 50784980, 50784640, 50784588, 50783889, 50762355, 50758273, 50785144, 50775619), 2 negative (50785888, 50786367), 3 mixed (50784695, 50761570, 50757924). Not counted: hardware and setup notes without a verdict (50790614, 50788396, 50787477, 50785385, 50784113, 50784394, 50756539), benchmark and leaderboard citations, questions, rumours about other Qwen4 sizes, and comments about Qwen3.8 Flash-Next.",
-   "date": "2026-12-07",
-   "method": "Claude read HN Algolia comment search 'qwen4' (launch 2026-12-04 to 2026-12-07 05:00 UTC) and individual comments through the item API on 2026-12-07; mixed counted as 0.5 positive + 0.5 negative; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read",
+   "summary": "Mostly positive Hacker News evidence in the first days after release (44 first-hand opinions). Users running it locally report high speed on single consumer GPUs and Apple laptops, a clear step up from Qwen3.8 27B and earlier local models, reliable tool calls in some harnesses, and small apps, an Android port and business email workflows built with it; one user reports it solved Ada SPARK evaluations a much larger model could not. Critical reports describe stalls and lost build state on a real project, weak tool use in one test, results slightly below Inkling 2 Mini on a code-audit benchmark and a very low score on one Lean benchmark that the user attributes to a possibly broken deployment. Many comments discuss hardware, quantisation and benchmark tables without stated own use; those are not counted. Since 12-07, 20 more Hacker News opinions (14 positive, 1 negative, 5 mixed), mostly from a thread on local LLM development: users report it as a daily driver and refactoring workhorse, long sessions with 512k context on one GPU, local email filtering and photo tagging, and a clear gain over Qwen3.8; critical reports describe a looping failure mode during long thinking, uneven reasoning, weaker intent-guessing than hosted models, Claude Haiku 5.5 still ahead for one user and a failed image-viewer task.",
+   "sample_breakdown": "24 first-hand opinions from Hacker News, 12-04..12-07: launch thread 'Qwen4-35B-A3B' and the 12-06 thread 'Local models are good enough now', found through comment search 'qwen4' (all hits read). 19 positive (50789820, 50788649, 50788147, 50787920, 50787458, 50787009, 50786897, 50785866, 50785441, 50785267, 50785055, 50784980, 50784640, 50784588, 50783889, 50762355, 50758273, 50785144, 50775619), 2 negative (50785888, 50786367), 3 mixed (50784695, 50761570, 50757924). Not counted: hardware and setup notes without a verdict (50790614, 50788396, 50787477, 50785385, 50784113, 50784394, 50756539), benchmark and leaderboard citations, questions, rumours about other Qwen4 sizes, and comments about Qwen3.8 Flash-Next. 12-09 update: 20 new from Hacker News. Comment search 'qwen4' (typo tolerance off) from 2026-12-07 00:00 UTC (47 hits, all read) = 14 positive (50817416, 50816435, 50816273, 50815574, 50811559, 50808576, 50807881, 50807266, 50806778, 50802094, 50794455, 50791699, 50791622, 50791402), 1 negative (50807269), 5 mixed (50817376, 50816221, 50812465, 50809685, 50807699). Not counted: setup, memory and hardware notes without a verdict (50817304, 50812100, 50808755, 50808074, 50806319), comments naming several Qwen versions (50817450), unclear own use (50804223), questions, plans and general local-versus-hosted debate; 50790614 and 50789820 were already counted.",
+   "date": "2026-12-09",
+   "method": "Claude read HN Algolia comment search 'qwen4' (launch 2026-12-04 to 2026-12-07 05:00 UTC) and individual comments through the item API on 2026-12-07; mixed counted as 0.5 positive + 0.5 negative; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read; 12-09: HN Algolia comment search from 2026-12-07 00:00 UTC to 2026-12-09 05:00 UTC (all hits read; comments already counted on 12-07 excluded); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN item API text; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update",
+   "quotes_withheld": 0
+  },
+  {
+   "model": "ergo-1.0",
+   "pos": 0.4,
+   "neg": 0.6,
+   "neu": 0.0,
+   "n_samples": 15,
+   "channels": [
+    "hn"
+   ],
+   "aspects": {
+    "coding": 0.3,
+    "agent": -0.6,
+    "writing": null,
+    "reasoning": 0.0,
+    "speed": 0.2,
+    "cost": null,
+    "stability": -0.3,
+    "instruction": -0.2,
+    "hallucination": null
+   },
+   "praise": [
+    "fast generation in early tests, about 117 tok/s in one report",
+    "no issues on coding tasks in one early report",
+    "top grade on one company's data-analytics exam (one report)",
+    "quick to integrate into an existing product (one report)"
+   ],
+   "complaints": [
+    "tool calling failed or was unsupported on early OpenRouter endpoints (several reports)",
+    "speed and latency degraded under launch load (one report)",
+    "instruction following slightly behind Claude Sonnet 5.5 (one report)",
+    "no raw reasoning traces on Bedrock (one report)",
+    "odd fixation during a chess test (one report)",
+    "used more tokens and found fewer issues than Kimi K3.1 Pro in one code-review test",
+    "about three times the cost per pull request of Opus 5.5 in one code-review benchmark"
+   ],
+   "quotes": [
+    {
+     "text": "Seeing about 117 TPS generation and 4.5s TTFT on a small coding task",
+     "url": "https://news.ycombinator.com/item?id=50722087",
+     "channel": "hn",
+     "date": "2026-12-01"
+    },
+    {
+     "text": "the OpenRouter endpoint partially works but doesn't allow tool calling",
+     "url": "https://news.ycombinator.com/item?id=50719754",
+     "channel": "hn",
+     "date": "2026-12-01",
+     "note": "excerpt"
+    },
+    {
+     "text": "its instruction following is slightly worse than sonnet 5.5",
+     "url": "https://news.ycombinator.com/item?id=50724183",
+     "channel": "hn",
+     "date": "2026-12-02",
+     "note": "excerpt; the commenter also calls it fast"
+    },
+    {
+     "text": "It's down to 35 tok/s now and the latency is astronomical.",
+     "url": "https://news.ycombinator.com/item?id=50730717",
+     "channel": "hn",
+     "date": "2026-12-02"
+    },
+    {
+     "text": "spent way more tokens to find fewer issues than Kimi",
+     "url": "https://news.ycombinator.com/item?id=50799604",
+     "channel": "hn",
+     "date": "2026-12-07",
+     "note": "excerpt; code-review test"
+    }
+   ],
+   "summary": "Mixed early Hacker News evidence in the first days after launch (15 first-hand opinions). Users report fast generation in early tests, smooth coding use and a good result on one company's data-analytics exam; critical reports concern tool calling that failed or was unsupported on early OpenRouter endpoints, slower generation and high latency under launch load, instruction following slightly behind Claude Sonnet 5.5 and missing reasoning traces on Bedrock. Most of the large launch discussion is about the license terms, Amazon's strategy and the model's size without stated own use; those comments are not counted. Since 12-07, 2 more Hacker News opinions from a thread on a code-review benchmark by Kodus: the benchmark author reports it found slightly more bugs than Opus 5.5 at about three times the cost per pull request, and another user reports it used more tokens and found fewer issues than Kimi K3.1 Pro in a similar test.",
+   "sample_breakdown": "13 first-hand opinions from Hacker News, 12-01..12-04: launch thread 50718402 (aboutamazon.com post, about 270 comments read) plus exact-word comment search 'ergo' since 2026-12-02 00:00 UTC (Latin uses excluded). 4 positive (50722087 speed, 50722739 coding, 50726191 data-analytics exam, 50721031 integration), 6 negative (50719754, 50720614, 50720644 tool calling; 50730717 speed and latency; 50751837 no reasoning traces on Bedrock; 50724830 chess test), 3 mixed (50725703, 50724183 instruction following, 50762386 tool use). Not counted: license, strategy, size and benchmark discussion without own use, a promotional post by an inference-engine builder (50744431), questions and hosting notes. Several comments with allegations or insults did not report own use and are not counted. 12-09 update: 2 new from Hacker News: thread 50795511 'Amazon Ergo vs. Claude: A Code Review Benchmark' (kodus.io, 5 comments, all read) and exact-word comment search 'ergo' since 2026-12-06 00:00 UTC (29 hits, Latin and 'ergonomic' uses excluded). 1 negative (50799604), 1 mixed (50799704, benchmark author: more bugs than Opus 5.5, about 3x cost per PR). Not counted: questions and remarks without own use (50799238, 50799324, 50800814, 50806929).",
+   "date": "2026-12-09",
+   "method": "Claude read HN Algolia (launch thread item API and exact-word comment search since 2026-12-02) on 2026-12-06; mixed counted as 0.5 positive + 0.5 negative; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read; 12-09: HN Algolia comment search from 2026-12-07 00:00 UTC to 2026-12-09 05:00 UTC (all hits read; comments already counted on 12-07 excluded); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN item API text; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update",
    "quotes_withheld": 0
   }
  ],
@@ -4170,167 +4231,157 @@
    "note": "552B tokens in the trailing week (new); not in the weekly top 10"
   },
   {
-   "model": "step-5",
-   "signal": "openrouter_trending_rank",
-   "value": 5,
-   "unit": "rank",
-   "url": "https://openrouter.ai/rankings",
-   "date": "2026-12-06",
-   "source": "openrouter-rankings",
-   "note": "new this week, 85.8B tokens; data through 2026-12-04; not in top 10"
-  },
-  {
    "model": "deepseek-v4.1-flash",
    "signal": "openrouter_rank_week",
    "value": 1,
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-06; a separate 'DeepSeek V4.1 Flash' listing is #2 (13.3T)"
+   "note": "weekly top models, data through 2026-12-07; a separate 'DeepSeek V4.1 Flash' listing is #2 (13T)"
   },
   {
    "model": "deepseek-v4.1-flash",
    "signal": "openrouter_tokens_week",
-   "value": 85.9,
+   "value": 77.8,
    "unit": "T tokens",
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "-14% week over week"
+   "note": "-28% week over week"
   },
   {
    "model": "glm-5.3-flash",
    "signal": "openrouter_rank_week",
    "value": 3,
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-06"
+   "note": "weekly top models, data through 2026-12-07"
   },
   {
    "model": "glm-5.3-flash",
    "signal": "openrouter_tokens_week",
-   "value": 12.0,
+   "value": 12.6,
    "unit": "T tokens",
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "+0% week over week"
+   "note": "+9% week over week"
   },
   {
-   "model": "hy4-flash",
+   "model": "claude-opus-5.5",
    "signal": "openrouter_rank_week",
    "value": 4,
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-06"
+   "note": "weekly top models, data through 2026-12-07"
+  },
+  {
+   "model": "claude-opus-5.5",
+   "signal": "openrouter_tokens_week",
+   "value": 9.82,
+   "unit": "T tokens",
+   "date": "2026-12-09",
+   "source": "openrouter-rankings",
+   "note": "+46% week over week"
+  },
+  {
+   "model": "hy4-flash",
+   "signal": "openrouter_rank_week",
+   "value": 5,
+   "date": "2026-12-09",
+   "source": "openrouter-rankings",
+   "note": "weekly top models, data through 2026-12-07"
   },
   {
    "model": "hy4-flash",
    "signal": "openrouter_tokens_week",
-   "value": 10.7,
+   "value": 8.55,
    "unit": "T tokens",
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "-60% week over week"
-  },
-  {
-   "model": "claude-opus-5.5",
-   "signal": "openrouter_rank_week",
-   "value": 5,
-   "date": "2026-12-07",
-   "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-06"
-  },
-  {
-   "model": "claude-opus-5.5",
-   "signal": "openrouter_tokens_week",
-   "value": 9.21,
-   "unit": "T tokens",
-   "date": "2026-12-07",
-   "source": "openrouter-rankings",
-   "note": "+40% week over week"
+   "note": "-65% week over week"
   },
   {
    "model": "gpt-6-luna",
    "signal": "openrouter_rank_week",
    "value": 6,
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-06"
+   "note": "weekly top models, data through 2026-12-07"
   },
   {
    "model": "gpt-6-luna",
    "signal": "openrouter_tokens_week",
-   "value": 7.42,
+   "value": 7.44,
    "unit": "T tokens",
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "+0% week over week"
+   "note": "+3% week over week"
   },
   {
    "model": "kimi-k3.1-pro",
    "signal": "openrouter_rank_week",
    "value": 7,
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-06"
+   "note": "weekly top models, data through 2026-12-07"
   },
   {
    "model": "kimi-k3.1-pro",
    "signal": "openrouter_tokens_week",
-   "value": 4.78,
+   "value": 4.98,
    "unit": "T tokens",
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "+2% week over week"
+   "note": "+7% week over week"
   },
   {
    "model": "minimax-m3.1-flash",
    "signal": "openrouter_rank_week",
    "value": 8,
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-06"
+   "note": "weekly top models, data through 2026-12-07"
   },
   {
    "model": "minimax-m3.1-flash",
    "signal": "openrouter_tokens_week",
-   "value": 4.76,
+   "value": 4.64,
    "unit": "T tokens",
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "+0% week over week"
+   "note": "-3% week over week"
   },
   {
    "model": "nemotron-3-ultra",
    "signal": "openrouter_rank_week",
    "value": 9,
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-06"
+   "note": "weekly top models, data through 2026-12-07"
   },
   {
    "model": "nemotron-3-ultra",
    "signal": "openrouter_tokens_week",
-   "value": 4.63,
+   "value": 4.56,
    "unit": "T tokens",
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "+7% week over week"
+   "note": "+3% week over week"
   },
   {
    "model": "glm-5.3",
    "signal": "openrouter_rank_week",
    "value": 10,
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-06"
+   "note": "weekly top models, data through 2026-12-07"
   },
   {
    "model": "glm-5.3",
    "signal": "openrouter_tokens_week",
-   "value": 3.99,
+   "value": 3.72,
    "unit": "T tokens",
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "-9% week over week"
+   "note": "-16% week over week"
   },
   {
    "model": "ergo-1.0",
@@ -4338,9 +4389,9 @@
    "value": 1,
    "unit": "rank",
    "url": "https://openrouter.ai/rankings",
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "new this week, 2.11T tokens; data through 2026-12-06; not in top 10"
+   "note": "new this week, 2.51T tokens; data through 2026-12-07; not in top 10"
   },
   {
    "model": "glm-5.4",
@@ -4348,19 +4399,19 @@
    "value": 2,
    "unit": "rank",
    "url": "https://openrouter.ai/rankings",
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "new this week, 897B tokens; data through 2026-12-06; not in top 10"
+   "note": "new this week, 1.4T tokens; data through 2026-12-07; not in top 10"
   },
   {
    "model": "minimax-m4",
    "signal": "openrouter_trending_rank",
-   "value": 3,
+   "value": 4,
    "unit": "rank",
    "url": "https://openrouter.ai/rankings",
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "new this week, 596B tokens; data through 2026-12-06; not in top 10"
+   "note": "new this week, 678B tokens; data through 2026-12-07; not in top 10"
   },
   {
    "model": "qwen4-35b-a3b",
@@ -4368,9 +4419,19 @@
    "value": 5,
    "unit": "rank",
    "url": "https://openrouter.ai/rankings",
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "source": "openrouter-rankings",
-   "note": "new this week, 327B tokens; data through 2026-12-06; not in top 10"
+   "note": "new this week, 501B tokens; data through 2026-12-07; not in top 10"
+  },
+  {
+   "model": "step-5",
+   "signal": "openrouter_trending_rank",
+   "value": 10,
+   "unit": "rank",
+   "url": "https://openrouter.ai/rankings",
+   "date": "2026-12-09",
+   "source": "openrouter-rankings",
+   "note": "more than 999% week over week, 116B tokens; data through 2026-12-07; not in top 10"
   }
  ],
  "notes": [
@@ -5119,6 +5180,48 @@
    "pos": 0.85,
    "neg": 0.15,
    "n": 24
+  },
+  {
+   "date": "2026-12-09",
+   "model": "claude-opus-5.5",
+   "pos": 0.53,
+   "neg": 0.42,
+   "n": 518
+  },
+  {
+   "date": "2026-12-09",
+   "model": "claude-fable-5.2",
+   "pos": 0.4,
+   "neg": 0.58,
+   "n": 277
+  },
+  {
+   "date": "2026-12-09",
+   "model": "gemini-4-neon",
+   "pos": 0.76,
+   "neg": 0.19,
+   "n": 89
+  },
+  {
+   "date": "2026-12-09",
+   "model": "gpt-6.2-sol",
+   "pos": 0.47,
+   "neg": 0.53,
+   "n": 50
+  },
+  {
+   "date": "2026-12-09",
+   "model": "qwen4-35b-a3b",
+   "pos": 0.84,
+   "neg": 0.16,
+   "n": 44
+  },
+  {
+   "date": "2026-12-09",
+   "model": "ergo-1.0",
+   "pos": 0.4,
+   "neg": 0.6,
+   "n": 15
   }
  ]
 }
