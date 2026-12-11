@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "models": [
   {
    "id": "qwen3.8-27b",
@@ -3152,7 +3152,7 @@
    "name": "Recursive Flint",
    "vendor": "Recursive",
    "family": "Flint",
-   "gen": 0,
+   "gen": 1,
    "line": "code",
    "released": "2026-10-21",
    "open_weights": true,
@@ -4480,6 +4480,42 @@
    "note": "Successor of Muse Ember 1.0, announced 2026-12-07; closed weights, parameter count not disclosed. Meta Model API id muse-ember-1.1. $0.07 / $0.35 per 1M tokens (cached input $0.002), no long-context premium; free on Meta Model API and partner platforms until 2026-12-15 (list price stored). 1M context. Effort list = generic Meta API values minus 'none' (Meta's charts use max).",
    "added_by": "import",
    "added": "2026-12-09",
+   "hidden": false
+  },
+  {
+   "id": "flint-1.1",
+   "name": "Recursive Flint 1.1",
+   "vendor": "Recursive",
+   "family": "Flint",
+   "gen": 0,
+   "line": "code",
+   "released": "2026-12-02",
+   "open_weights": true,
+   "efforts": [
+    "default"
+   ],
+   "default_effort": "default",
+   "price_in": null,
+   "price_out": null,
+   "context": 262144,
+   "aliases": [
+    "Flint 1.1",
+    "Flint 1.1 (free)",
+    "Recursive Flint 1.1",
+    "RecursiveSI/flint-v1.1",
+    "flint-1.1",
+    "flint-v1.1",
+    "recursive/flint-v1.1",
+    "recursive/flint-v1.1:free"
+   ],
+   "tier": "small",
+   "params_total_b": 39.8,
+   "params_active_b": 2.5,
+   "arch": "moe (49 layers: 2 dense + 47 MoE, 256 routed experts top-6 + 1 shared; 35 sliding-window + 14 full-attention)",
+   "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+   "note": "Updated release of Recursive's open-weight coding model (Apache 2.0): newly post-trained from the same pretrained base as Flint; 39.8B total / about 2.5B active, 262,144-token context, knowledge cutoff June 2026. Released 2026-12-02 per OpenRouter (recursive/flint-v1.1, free only, single provider Recursive); no paid price published. Model card reports Terminal-Bench 2.1 64.5%, SWE-bench Verified 76.6%.",
+   "added_by": "import",
+   "added": "2026-12-11",
    "hidden": false
   }
  ],

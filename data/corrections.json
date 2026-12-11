@@ -2,6 +2,12 @@
  "note": "Errors found in this leaderboard's data or method, and upstream benchmark changes that forced data to be replaced. Newest first. Add an entry whenever published data is changed for a reason other than a normal source update.",
  "entries": [
   {
+   "date": "2026-12-11",
+   "type": "upstream",
+   "what": "Vals AI re-scored its Legal Index on 2026-12-09 using Legal Research Bench v2; all values changed, and Muse Ember 1.1 (76.59), Qwen4-Max (70.71), Hy4 (70.55) and Hy4 flash (68.3) are no longer listed.",
+   "fix": "Rows updated with the current values; the four rows no longer on the board were removed."
+  },
+  {
    "date": "2026-12-03",
    "type": "upstream",
    "what": "Vals AI re-scored its Terminal-Bench-Science board on 2026-12-02, re-attempting tasks that had ended in infrastructure or provider errors (same 70 tasks); 22 of the 44 stored values rose, by up to 10.0 points (GPT-6.2 Astra 71.43 to 81.43), and the Hy4 Preview entry is no longer listed.",
@@ -218,5 +224,5 @@
    "fix": "Source priority added (independent > paper > vendor > aggregator); ProgramBench split into 'fully resolved' and 'almost resolved'."
   }
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-11"
 }

@@ -159,10 +159,11 @@ Category rankings are used in the heatmap, each category tab and the Size tab. E
 - Old values are not silently overwritten: earlier best scores remain in the dated snapshots and the changelog.
 - Changes made by a benchmark's own publisher, such as a new version or a revised dataset, are logged too, because they replace data.
 
-**Log** (as of 2026-12-03; the live list is in `data/corrections.json`):
+**Log** (as of 2026-12-11; the live list is in `data/corrections.json`):
 
 | Date | Type | What was wrong / changed | Fix |
 |---|---|---|---|
+| 2026-12-11 | Upstream | Vals AI re-scored its Legal Index on 2026-12-09 using Legal Research Bench v2; all values changed, and Muse Ember 1.1 (76.59), Qwen4-Max (70.71), Hy4 (70.55) and Hy4 flash (68.3) are no longer listed. | Rows updated with the current values; the four rows no longer on the board were removed. |
 | 2026-12-03 | Upstream | Vals AI re-scored its Terminal-Bench-Science board on 2026-12-02, re-attempting tasks that had ended in infrastructure or provider errors (same 70 tasks); 22 of the 44 stored values rose, by up to 10.0 points (GPT-6.2 Astra 71.43 to 81.43), and the Hy4 Preview entry is no longer listed. | Rows replaced with the current values; the Hy4 Preview row was removed. |
 | 2026-12-03 | Upstream | Epoch AI recomputed its Epoch Capabilities Index; all 62 stored values for tracked models moved, most by 0.1 to 0.3 points, GPT-6.2 Sol by 5.45 (162.63 to 168.08). | Rows replaced with the current values. |
 | 2026-11-29 | Upstream | Epoch AI re-fit its Epoch Capabilities Index when it added Gemini 4 Neon, GPT-6.2 Sol, Qwen4-Max, Muse Ember and Inkling 2 Mini; 56 of the 61 stored values for tracked models moved, by up to 1.18 points (GPT-6.2 Astra 172.82 to 171.64, Claude Fable 5.2 173.4 to 173.16). | Rows replaced with the current values. |

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "benchmarks": [
   {
    "id": "3jsbench",
@@ -697,9 +697,10 @@
    "metric": "% score",
    "higher_better": true,
    "status": "new",
-   "url": null,
+   "url": "https://www.vals.ai/benchmarks/legal_research_v1",
    "leaderboard": null,
-   "internal": false
+   "internal": false,
+   "superseded_by": "legal-research-bench-v2"
   },
   {
    "id": "mcp-atlas",
@@ -3993,7 +3994,8 @@
    "status": "active",
    "url": "https://www.vals.ai/benchmarks/vals_index",
    "leaderboard": "https://www.vals.ai/benchmarks/vals_index",
-   "internal": false
+   "internal": false,
+   "superseded_by": "vals-index-v2.3"
   },
   {
    "id": "vals-legal-index",
@@ -6747,6 +6749,51 @@
    "added": "2026-12-09",
    "internal": false,
    "leaderboard": "https://deepnote.com/research/benchmark"
+  },
+  {
+   "id": "vals-index-v2.3",
+   "name": "Vals Index v2.3",
+   "category": "overall",
+   "scope": "Finance/coding/legal/tax agentic tasks weighted by GDP; v2.3 uses Legal Research Bench v2 and Terminal-Bench 4.1",
+   "feature": "Released 12/9/2026; replaces v2.2 (Legal Research Bench v1, Terminal-Bench 4.0); scores not comparable with v2.2; 30 models",
+   "metric": "% weighted",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://www.vals.ai/benchmarks/vals_index",
+   "added_by": "auto",
+   "added": "2026-12-11",
+   "internal": false,
+   "leaderboard": "https://www.vals.ai/benchmarks/vals_index"
+  },
+  {
+   "id": "legal-research-bench-v2",
+   "name": "Legal Research Bench v2",
+   "category": "agentic",
+   "scope": "Legal search and research agent tasks; all-pass accuracy, LLM judge",
+   "feature": "v2 (12/9/2026): a subset of questions and rubrics revised after expert review; page-parsing tool now reads PDFs; v1 archived",
+   "metric": "% all-pass",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://www.vals.ai/benchmarks/legal_research",
+   "added_by": "auto",
+   "added": "2026-12-11",
+   "internal": false,
+   "leaderboard": "https://www.vals.ai/benchmarks/legal_research"
+  },
+  {
+   "id": "benchcad-2.1-core-kaggle",
+   "name": "BenchCAD 2.1 Core (Kaggle, standardized agent)",
+   "category": "3d",
+   "scope": "Same 100 held-out BenchCAD 2.1 Core cases, six tasks; run by Kaggle with stock coding-agent CLIs",
+   "feature": "Independent avg@3 runs, 500k output-token cap per case, 8-hour limit; not comparable with vendor-reported 2.1 rows",
+   "metric": "% overall score",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://www.kaggle.com/benchmarks/benchcad-org/benchcad-2-1-core",
+   "added_by": "auto",
+   "added": "2026-12-11",
+   "internal": false,
+   "leaderboard": "https://www.kaggle.com/benchmarks/benchcad-org/benchcad-2-1-core"
   }
  ]
 }

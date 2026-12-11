@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "entries": [
+  {
+   "date": "2026-12-11",
+   "kind": "highlight",
+   "text": "New model: Recursive Flint 1.1 (open weights, Apache-2.0, 39.8B total / about 2.5B active, released 2026-12-02). Its model card reports Terminal-Bench 2.1 64.5% and SWE-bench Verified 76.6% (vendor-reported). Flint 1.0 moves to the previous generation."
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "highlight",
+   "text": "Vals.ai released Vals Index v2.3, which swaps in Legal Research Bench v2 and Terminal-Bench 4.1. It is stored as a new benchmark and v2.2 is marked superseded. Claude Fable 5.2 leads at 70.35%, ahead of Gemini 4 Neon (69.76%) and Claude Sonnet 5.5 (69.67%)."
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "highlight",
+   "text": "Vals.ai revised Legal Research Bench (v2: revised questions and rubrics, PDF reading) and re-scored its Legal Index. Gemini 4 Carbon leads Legal Research Bench v2 at 63.94%; Gemini 4 Neon leads the Legal Index at 80.75%."
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "highlight",
+   "text": "New board: Vals.ai's own Terminal-Bench 4.1 runs with mini-swe-agent. Claude Fable 5.2 (66.16%) and GPT-6.2 Astra (65.66%) lead."
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "highlight",
+   "text": "New board: BenchCAD 2.1 Core run independently by Kaggle Benchmarks with stock agent tools. GPT-6.2 Astra leads at 86.2, ahead of Claude Fable 5.2 (74.1) and GPT-6.2 Sol (73.3)."
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "highlight",
+   "text": "Arena WebDev (snapshot 2026-12-10) adds MiniMax M4 at 1732.3; Claude Opus 5.5 (1817.4) and Claude Fable 5.2 (1815.5) stay on top. Muse Ember 1.1 appears on Design Arena Game Dev at 1375."
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "highlight",
+   "text": "Reputation: Qwen4 35B-A3B reaches 60 first-hand opinions on Hacker News, mostly positive; Gemini 4 Neon reaches 98."
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "summary",
+   "text": "This update: 118 new scores, 308 best-score changes"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "new_scores",
+   "text": "Recursive Flint 1.1 gets its first scores (4)"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "new_bench",
+   "text": "New benchmark: Legal Research Bench v2 (41 models)"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "new_bench",
+   "text": "New benchmark: Vals Index v2.3 (30 models)"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "new_bench",
+   "text": "New benchmark: BenchCAD 2.1 Core (Kaggle, standardized agent) (10 models)"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "chg",
+   "text": "Beam 1.0 · DAYJOB: Law (Surge AI): 0.3 → 0.6"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "chg",
+   "text": "Inkling 2 Small · DAYJOB: Law (Surge AI): 1.7 → 0.5"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "chg",
+   "text": "Inkling 2 Small · DAYJOB: Tax (Surge AI): 1.6 → 0.7"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "chg",
+   "text": "DeepSeek V4 Pro · Terminal-Bench 4.1: 6.7 → 10.1"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "chg",
+   "text": "Qwen3.8 Max · Terminal-Bench 4.1: 27 → 37.88"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "chg",
+   "text": "Muse Ember · Terminal-Bench 4.1: 30.6 → 41.41"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "chg",
+   "text": "Kimi K3.1 Pro · OpenRouter weekly tokens: 4.98 → 6.72"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "chg",
+   "text": "GLM-5.3 Flash · OpenRouter weekly tokens: 12.6 → 14.4"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "chg",
+   "text": "Hy4 flash · OpenRouter weekly tokens: 8.55 → 7.66"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "chg",
+   "text": "Claude Opus 5.5 · OpenRouter weekly tokens: 9.82 → 10.8"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "chg",
+   "text": "Qwen4-Max · Terminal-Bench 4.1: 45.2 → 49.49"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "chg",
+   "text": "DeepSeek V4.1 Flash · OpenRouter weekly tokens: 77.8 → 71.7"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "new_source",
+   "text": "New source: BenchCAD 2.1 Core (Kaggle Benchmarks)",
+   "url": "https://www.kaggle.com/benchmarks/benchcad-org/benchcad-2-1-core"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "new_source",
+   "text": "New source: Vals AI – Terminal-Bench 4.1",
+   "url": "https://www.vals.ai/benchmarks/terminal-bench-4-1"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "new_source",
+   "text": "New source: Recursive - Flint 1.1 model card (Hugging Face)",
+   "url": "https://huggingface.co/RecursiveSI/flint-v1.1"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "new_model",
+   "text": "New model: Recursive Flint 1.1 (Recursive)",
+   "url": "https://huggingface.co/RecursiveSI/flint-v1.1"
+  },
   {
    "date": "2026-12-09",
    "kind": "highlight",
@@ -1953,154 +2097,6 @@
    "date": "2026-11-11",
    "kind": "new_bench",
    "text": "New benchmark: BenchCAD 2.1 Core (standard harness) (5 models)"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_bench",
-   "text": "New benchmark: BenchCAD 2.1 Core (customized harness) (5 models)"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_bench",
-   "text": "+1 more new benchmarks: Gray Swan automated cyberattack queries (attack success rate)"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "chg",
-   "text": "GPT-6 Astra · MirrorCode: 47 → 60"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "chg",
-   "text": "Claude Fable 5.1 · MirrorCode: 73 → 93"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "chg",
-   "text": "Claude Opus 5.5 · MirrorCode: 79 → 96"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "chg",
-   "text": "Muse Wonder · Design Arena · Blender 3D (agents): 1174 → 1156"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "chg",
-   "text": "Muse Spark 1.3 · Design Arena · Blender 3D (agents): 1148 → 1132"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "chg",
-   "text": "GPT-6 Astra · Design Arena · Blender 3D (agents): 1427 → 1410"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "chg",
-   "text": "GPT-5.6 Sol · SimpleQA Verified: 69.2 → 70"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "chg",
-   "text": "Kimi K3 · Design Arena · Blender 3D (agents): 1168 → 1155"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "chg",
-   "text": "Nemotron 3.5 Super VL · Design Arena · 3D Design: 1126 → 1115"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "chg",
-   "text": "Grok 4.6 · Design Arena · Blender 3D (agents): 1162 → 1152"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "chg",
-   "text": "MiniMax M3 · Design Arena · Blender 3D (agents): 1098 → 1090"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "chg",
-   "text": "DeepSeek V4.1 Flash · Design Arena · 3D Design: 1354 → 1345"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_source",
-   "text": "New source: Vals RSI Index",
-   "url": "https://www.vals.ai/benchmarks/rsi_index"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_source",
-   "text": "New source: Vals – CyberOffense",
-   "url": "https://www.vals.ai/benchmarks/cyber_offense"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_source",
-   "text": "New source: Vals – Access to Justice Benchmark",
-   "url": "https://www.vals.ai/benchmarks/a2j"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_source",
-   "text": "New source: Anthropic - Claude Fable 5.2 & Claude Mythos 5.2 System Card",
-   "url": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_source",
-   "text": "New source: Google - Gemini 4 Carbon is now available",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_model",
-   "text": "New model: U2 Flash (Unisound)",
-   "url": "https://m.gelonghui.com/p/6645947"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_model",
-   "text": "New model: Spark X2.6 (iFLYTEK)",
-   "url": "https://www.globaltimes.cn/page/202610/1372798.shtml"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_model",
-   "text": "New model: Ling 3.2 Flash (InclusionAI (Ant Group))",
-   "url": "https://developer.ant-ling.com/en/docs/getting-started/changelog"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "highlight",
-   "text": "Anthropic releases Claude Fable 5.2 (11-09, $8 / $40 per 1M tokens): #1 on the AA Intelligence Index (65 at max) and the Vals Index (71.31), ties Opus 5.5 on Vals Terminal-Bench 4.0 (65.15). Claude Mythos 5.2 (restricted) was released alongside; Fable 5.1 and Mythos 5.1 move to the previous generation"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "highlight",
-   "text": "Thinking Machines releases Inkling 2 Small (11-05, 594B total / 17B active, weights promised; replaces Inkling Small): ARC-AGI-2 81.7 · Scale SWE-Bench Pro V2 HARD 86.27 · MCP Atlas 85.4 · Design Arena 3D 1460"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "highlight",
-   "text": "Meta releases Muse Ember (11-09, closed, $0.10 / $0.50 per 1M tokens): Vals Index 60.48 · AA Intelligence Index 36 (max) · Design Arena 3D 1380"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "highlight",
-   "text": "LongCat-2.5 weights are now on Hugging Face (MIT license, plus a W4A4 build). Tencent Hy4: official launch numbers added (34, self-reported); AA Intelligence Index 35; #3 on OpenRouter's weekly ranking (16T tokens)"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "highlight",
-   "text": "Scale SWE Atlas v1.1 (new judge, not comparable with v1.0): Claude Opus 5.5 77.4 · Claude Fable 5.1 74.1 · Gemini 4 Argon 70.1; the v1.0 boards are marked superseded"
-  },
-  {
-   "date": "2026-11-10",
-   "kind": "highlight",
-   "text": "Kaggle Game Arena: Gemini 4 Carbon debuts at #1 (unified 627, chess 1643). Epoch recomputed its Capabilities Index (GPT-6.1 Sol 167.8 → 168.9, Mistral Large 4 150.6 → 154.7)"
   }
  ]
 }
