@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "benchmarks": [
   {
    "id": "3jsbench",
@@ -6794,6 +6794,51 @@
    "added": "2026-12-11",
    "internal": false,
    "leaderboard": "https://www.kaggle.com/benchmarks/benchcad-org/benchcad-2-1-core"
+  },
+  {
+   "id": "harvey-lab-aa",
+   "name": "Harvey Legal Agent Benchmark-AA v1.1",
+   "category": "agentic",
+   "scope": "Multi-step legal agent tasks (Harvey LAB, Artificial Analysis variant)",
+   "feature": "AA-run variant of Harvey LAB; values differ from the Vals Harvey LAB board",
+   "metric": "%",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "added_by": "auto",
+   "added": "2026-12-13",
+   "internal": false,
+   "leaderboard": null
+  },
+  {
+   "id": "julius-deepfinance",
+   "name": "Julius DeepFinance",
+   "category": "agentic",
+   "scope": "Deal analysis tasks for finance professionals",
+   "feature": "Benchmark by Julius AI",
+   "metric": "%",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "added_by": "auto",
+   "added": "2026-12-13",
+   "internal": false,
+   "leaderboard": null
+  },
+  {
+   "id": "openai-data-science-internal",
+   "name": "OpenAI Data Science (internal)",
+   "category": "agentic",
+   "scope": "Business data analysis tasks",
+   "feature": "OpenAI internal evaluation, labelled internal in the launch post",
+   "metric": "%",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "internal": true,
+   "added_by": "auto",
+   "added": "2026-12-13",
+   "leaderboard": null
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "sources": [
   {
    "id": "3jsbench",
@@ -16,7 +16,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -85,11 +85,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 11
+   "rows": 58
   },
   {
    "id": "aa-comparisons-r2",
@@ -111,7 +111,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -140,11 +140,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 2
+   "rows": 1
   },
   {
    "id": "aa-jt-4.1-flash",
@@ -182,12 +182,12 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "data_url_env": "ARTIFICIAL_ANALYSIS_API_KEY",
    "last_via": "import",
-   "rows": 5
+   "rows": 6
   },
   {
    "id": "aa-methodology",
@@ -558,7 +558,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -638,7 +638,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -985,7 +985,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -1126,7 +1126,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -1167,11 +1167,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 273
+   "rows": 276
   },
   {
    "id": "devdigest-step-5-preview",
@@ -1353,7 +1353,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import"
@@ -1395,11 +1395,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 66
+   "rows": 71
   },
   {
    "id": "epoch-models",
@@ -1418,11 +1418,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 2
+   "rows": 14
   },
   {
    "id": "epoch-models-r2",
@@ -1440,8 +1440,8 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
    "rows": 8
@@ -1461,7 +1461,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -1482,7 +1482,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -1503,7 +1503,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -2201,7 +2201,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -2222,7 +2222,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -2244,7 +2244,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -2265,7 +2265,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -2406,7 +2406,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": "1d97ad6af56c3cc92f0cd5edb7e5cce8682c5757",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -2427,7 +2427,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": "35ee1c3d735c6836bd905b1ebb22ce7614b2695e",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -2448,11 +2448,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": "3bf04a525fb55c2228c323539a7bb4a1fccf4de1",
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 2
+   "rows": 4
   },
   {
    "id": "lechmazur-writing",
@@ -2469,11 +2469,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": "4e6e4d28fc872bd8f802e3ad078bae4ac3e4cb5c",
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 42
+   "rows": 43
   },
   {
    "id": "ling-3.0-flash-hf",
@@ -2725,8 +2725,8 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "ok",
+   "last_fetch": "2026-12-13",
+   "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
    "rows": 87
@@ -3766,7 +3766,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
@@ -3827,7 +3827,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import"
@@ -3848,7 +3848,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -4253,7 +4253,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -4274,7 +4274,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -4295,7 +4295,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -4317,7 +4317,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -4339,7 +4339,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -4361,7 +4361,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -4402,7 +4402,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -4544,7 +4544,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import"
@@ -4565,7 +4565,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -4627,7 +4627,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -4690,7 +4690,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import"
@@ -4729,7 +4729,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -4770,7 +4770,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -4792,8 +4792,8 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
    "rows": 1
@@ -4856,7 +4856,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -4935,7 +4935,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -4956,11 +4956,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 36
+   "rows": 1
   },
   {
    "id": "vals-code-migration",
@@ -4977,8 +4977,8 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
    "rows": 1
@@ -4998,7 +4998,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -5019,11 +5019,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 50
+   "rows": 1
   },
   {
    "id": "vals-gpqa",
@@ -5040,7 +5040,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -5061,11 +5061,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 48
+   "rows": 1
   },
   {
    "id": "vals-index",
@@ -5084,11 +5084,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 30
+   "rows": 1
   },
   {
    "id": "vals-ioi",
@@ -5105,11 +5105,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 44
+   "rows": 1
   },
   {
    "id": "vals-lcb",
@@ -5126,7 +5126,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -5147,11 +5147,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 41
+   "rows": 1
   },
   {
    "id": "vals-legal-research-v1",
@@ -5189,11 +5189,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 40
+   "rows": 1
   },
   {
    "id": "vals-mmlu-pro",
@@ -5210,7 +5210,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -5234,11 +5234,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 39
+   "rows": 8
   },
   {
    "id": "vals-multimodal-index",
@@ -5255,7 +5255,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -5276,11 +5276,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 48
+   "rows": 1
   },
   {
    "id": "vals-proofbench",
@@ -5297,7 +5297,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -5319,11 +5319,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 27
+   "rows": 1
   },
   {
    "id": "vals-skillsbench",
@@ -5340,7 +5340,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -5361,11 +5361,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 37
+   "rows": 1
   },
   {
    "id": "vals-swebench",
@@ -5382,7 +5382,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -5404,8 +5404,8 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
    "rows": 1
@@ -5426,7 +5426,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -5448,7 +5448,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -5469,11 +5469,11 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
-   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_status": "ok",
    "refresh": "live",
    "last_via": "import",
-   "rows": 2
+   "rows": 1
   },
   {
    "id": "vals-vibe-code",
@@ -5492,7 +5492,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": null,
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -5513,7 +5513,7 @@
    "added": "2026-10-27",
    "added_by": "seed",
    "last_hash": "76f015346e69300df0c43d7695c11372eee793ef",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_status": "unchanged",
    "refresh": "live",
    "last_via": "import",
@@ -5816,7 +5816,7 @@
    "added_by": "import",
    "last_hash": null,
    "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
    "rows": 1
   },
@@ -5901,10 +5901,10 @@
    "added": "2026-11-02",
    "added_by": "import",
    "last_hash": null,
-   "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_status": "ok",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
-   "rows": 3
+   "rows": 6
   },
   {
    "id": "nanbeige4.3-33b-hf",
@@ -5945,7 +5945,7 @@
    "added_by": "import",
    "last_hash": null,
    "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
    "rows": 21
   },
@@ -6011,10 +6011,10 @@
    "added": "2026-11-05",
    "added_by": "import",
    "last_hash": null,
-   "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_status": "ok",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
-   "rows": 122
+   "rows": 2
   },
   {
    "id": "r40-kimi-k31-audit",
@@ -6276,10 +6276,10 @@
    "added": "2026-11-11",
    "added_by": "import",
    "last_hash": null,
-   "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_status": "ok",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
-   "rows": 24
+   "rows": 1
   },
   {
    "id": "vals-cyber-offense",
@@ -6299,7 +6299,7 @@
    "added_by": "import",
    "last_hash": null,
    "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
    "rows": 1
   },
@@ -6319,8 +6319,8 @@
    "added": "2026-11-11",
    "added_by": "import",
    "last_hash": null,
-   "last_status": "ok",
-   "last_fetch": "2026-12-11",
+   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
    "rows": 1
   },
@@ -6340,7 +6340,7 @@
    "added_by": "import",
    "last_hash": null,
    "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
    "rows": 3
   },
@@ -6405,7 +6405,7 @@
    "added_by": "import",
    "last_hash": null,
    "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
    "rows": 16
   },
@@ -6448,10 +6448,10 @@
    "added": "2026-11-13",
    "added_by": "import",
    "last_hash": null,
-   "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_status": "ok",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
-   "rows": 26
+   "rows": 1
   },
   {
    "id": "vals-cua-bench",
@@ -6471,7 +6471,7 @@
    "added_by": "import",
    "last_hash": null,
    "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
    "rows": 9
   },
@@ -6493,7 +6493,7 @@
    "added_by": "import",
    "last_hash": null,
    "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
    "rows": 29
   },
@@ -6514,7 +6514,7 @@
    "added_by": "import",
    "last_hash": null,
    "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
    "rows": 10
   },
@@ -6534,10 +6534,10 @@
    "added": "2026-11-15",
    "added_by": "import",
    "last_hash": null,
-   "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_status": "ok",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
-   "rows": 14
+   "rows": 19
   },
   {
    "id": "tml-inkling-2-small-hf",
@@ -6578,7 +6578,7 @@
    "added_by": "import",
    "last_hash": null,
    "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
    "rows": 27
   },
@@ -6600,10 +6600,10 @@
    "added": "2026-11-15",
    "added_by": "import",
    "last_hash": null,
-   "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_status": "ok",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
-   "rows": 12
+   "rows": 1
   },
   {
    "id": "krafton-raon-1-mini-preview-hf",
@@ -6642,10 +6642,10 @@
    "added": "2026-11-20",
    "added_by": "import",
    "last_hash": null,
-   "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_status": "ok",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
-   "rows": 27
+   "rows": 1
   },
   {
    "id": "surge-dayjob-tax",
@@ -6662,9 +6662,9 @@
    "added_by": "import",
    "last_hash": null,
    "last_status": "ok",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
-   "rows": 30
+   "rows": 1
   },
   {
    "id": "gdm-gemini-4-neon-card",
@@ -6704,10 +6704,10 @@
    "added": "2026-11-20",
    "added_by": "import",
    "last_hash": null,
-   "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_status": "ok",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
-   "rows": 10
+   "rows": 1
   },
   {
    "id": "surge-dayjob-law",
@@ -6724,9 +6724,9 @@
    "added_by": "import",
    "last_hash": null,
    "last_status": "ok",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
-   "rows": 30
+   "rows": 1
   },
   {
    "id": "tml-inkling-2-mini",
@@ -6815,10 +6815,10 @@
    "added": "2026-11-25",
    "added_by": "import",
    "last_hash": null,
-   "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_status": "ok",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
-   "rows": 53
+   "rows": 1
   },
   {
    "id": "krafton-raon-1-mini-hf",
@@ -6920,7 +6920,7 @@
    "added_by": "import",
    "last_hash": null,
    "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
    "rows": 7
   },
@@ -6936,7 +6936,7 @@
    "added_by": "import",
    "last_hash": null,
    "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
    "rows": 21
   },
@@ -6952,7 +6952,7 @@
    "added_by": "import",
    "last_hash": null,
    "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
    "rows": 13
   },
@@ -6971,7 +6971,7 @@
    "added_by": "import",
    "last_hash": null,
    "last_status": "unchanged",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
    "rows": 18
   },
@@ -7005,9 +7005,9 @@
    "added_by": "import",
    "last_hash": null,
    "last_status": "ok",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
-   "rows": 40
+   "rows": 1
   },
   {
    "id": "kaggle-benchcad-2-1-core",
@@ -7021,8 +7021,25 @@
    "added": "2026-12-11",
    "added_by": "import",
    "last_hash": null,
+   "last_status": "unchanged",
+   "last_fetch": "2026-12-13",
+   "last_via": "import",
+   "rows": 10
+  },
+  {
+   "id": "openai-gpt-6-3-astra",
+   "name": "OpenAI - Introducing GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "type": "official",
+   "refresh": "static",
+   "category": "overall",
+   "note": "Launch post (2026-12-11); nine-row table vs Opus 5.5, Fable 5.2 and Gemini 4 Neon with cost per task; GPT-6.3 Astra at medium effort; one internal benchmark",
+   "enabled": true,
+   "added": "2026-12-13",
+   "added_by": "import",
+   "last_hash": null,
    "last_status": "ok",
-   "last_fetch": "2026-12-11",
+   "last_fetch": "2026-12-13",
    "last_via": "import",
    "rows": 10
   }

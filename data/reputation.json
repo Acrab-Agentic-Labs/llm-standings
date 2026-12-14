@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "sentiment": [
   {
    "model": "claude-sonnet-5.5",
@@ -3076,109 +3076,6 @@
    "quotes_withheld": 6
   },
   {
-   "model": "qwen4-35b-a3b",
-   "pos": 0.87,
-   "neg": 0.13,
-   "neu": 0.0,
-   "n_samples": 60,
-   "channels": [
-    "hn"
-   ],
-   "aspects": {
-    "coding": 0.5,
-    "agent": 0.3,
-    "writing": 0.4,
-    "reasoning": 0.3,
-    "speed": 0.8,
-    "cost": null,
-    "stability": -0.2,
-    "instruction": null,
-    "hallucination": null
-   },
-   "praise": [
-    "fast on consumer hardware: reports of 65 to 330 tok/s on single GPUs and Apple laptops",
-    "clearly better than Qwen3.8 27B and earlier local models (several reports)",
-    "usable as a local coding agent; small apps and an Android port built with it (several reports)",
-    "reliable tool and bash calls in one user's harness",
-    "solved Ada SPARK evaluations a much larger model could not (one report)",
-    "better prose than Qwen3.8 Flash-Next (one report)",
-    "used as a daily driver and refactoring workhorse; long local sessions with up to 512k context (Hacker News reports since 12-07)",
-    "local email filtering and photo tagging (Hacker News reports since 12-07)",
-    "better than Qwen3.8 27B at exploring alternatives when stuck (one report since 12-09)",
-    "self-hosted SVG generation and multi-session local serving (Hacker News reports since 12-09)"
-   ],
-   "complaints": [
-    "unreliable on a real project; stalls and loses track of build state (one report)",
-    "weak tool use in an image-to-HTML test (one report)",
-    "slightly below Inkling 2 Mini on one code-audit benchmark, though about twice as fast",
-    "far behind on one user's Lean formalisation benchmark, possibly a broken deployment",
-    "quality degrades past about 750k tokens of context (one report)",
-    "loops during long thinking (several reports since 12-07)",
-    "weaker than Claude Haiku 5.5 for one user; uneven reasoning (reports since 12-07)",
-    "6-bit quant adequate but slow in one user's benchmark (since 12-09)"
-   ],
-   "quotes": [
-    {
-     "text": "Doesn't over-think, tool calls work fine, and generally no mistakes on bash calls.",
-     "url": "https://news.ycombinator.com/item?id=50785267",
-     "channel": "hn",
-     "date": "2026-12-06"
-    },
-    {
-     "text": "Decisively better than 3.8, and fast, really fast.",
-     "url": "https://news.ycombinator.com/item?id=50787458",
-     "channel": "hn",
-     "date": "2026-12-06"
-    },
-    {
-     "text": "Overall I'm very impressed with how well a local model does with this.",
-     "url": "https://news.ycombinator.com/item?id=50757924",
-     "channel": "hn",
-     "date": "2026-12-04",
-     "note": "image-to-HTML test; the commenter adds that tool use was weak"
-    },
-    {
-     "text": "Inkling 2 Mini still beats it.",
-     "url": "https://news.ycombinator.com/item?id=50761570",
-     "channel": "hn",
-     "date": "2026-12-04",
-     "note": "code-audit benchmark; the commenter adds Qwen4 was much faster"
-    },
-    {
-     "text": "Qwen4-35B-A3B is so far behind I think my deployment is broken",
-     "url": "https://news.ycombinator.com/item?id=50786367",
-     "channel": "hn",
-     "date": "2026-12-06",
-     "note": "Lean formalisation benchmark"
-    },
-    {
-     "text": "Qwen4 is definitely more capable than 3.8.",
-     "url": "https://news.ycombinator.com/item?id=50811559",
-     "channel": "hn",
-     "date": "2026-12-08"
-    },
-    {
-     "text": "it has one absolutely serious failure mode people (including me) have encountered",
-     "url": "https://news.ycombinator.com/item?id=50816221",
-     "channel": "hn",
-     "date": "2026-12-08",
-     "note": "excerpt; looping during long thinking"
-    },
-    {
-     "text": "the qwen4 moves on exploring more possibilities easier when things get hard.",
-     "url": "https://news.ycombinator.com/item?id=50822167",
-     "channel": "hn",
-     "date": "2026-12-09",
-     "note": "compared with Qwen3.8 27B on the commenter's own q8 tests"
-    }
-   ],
-   "summary": "Mostly positive Hacker News evidence in the first days after release (60 first-hand opinions). Users running it locally report high speed on single consumer GPUs and Apple laptops, a clear step up from Qwen3.8 27B and earlier local models, reliable tool calls in some harnesses, and small apps, an Android port and business email workflows built with it; one user reports it solved Ada SPARK evaluations a much larger model could not. Critical reports describe stalls and lost build state on a real project, weak tool use in one test, results slightly below Inkling 2 Mini on a code-audit benchmark and a very low score on one Lean benchmark that the user attributes to a possibly broken deployment. Many comments discuss hardware, quantisation and benchmark tables without stated own use; those are not counted. Since 12-07, 20 more Hacker News opinions (14 positive, 1 negative, 5 mixed), mostly from a thread on local LLM development: users report it as a daily driver and refactoring workhorse, long sessions with 512k context on one GPU, local email filtering and photo tagging, and a clear gain over Qwen3.8; critical reports describe a looping failure mode during long thinking, uneven reasoning, weaker intent-guessing than hosted models, Claude Haiku 5.5 still ahead for one user and a failed image-viewer task. Since 12-09, 16 more Hacker News opinions (14 positive, 2 mixed): users report fast local generation on mid-range GPUs and laptops, better exploration than Qwen3.8 27B when a task gets hard, self-hosted SVG generation, multi-session serving on consumer and AMD hardware, and good results on their own local-model benchmarks; mixed reports call a 6-bit quant fine for everyday tasks but slow, and question whether it matches hosted models.",
-   "sample_breakdown": "24 first-hand opinions from Hacker News, 12-04..12-07: launch thread 'Qwen4-35B-A3B' and the 12-06 thread 'Local models are good enough now', found through comment search 'qwen4' (all hits read). 19 positive (50789820, 50788649, 50788147, 50787920, 50787458, 50787009, 50786897, 50785866, 50785441, 50785267, 50785055, 50784980, 50784640, 50784588, 50783889, 50762355, 50758273, 50785144, 50775619), 2 negative (50785888, 50786367), 3 mixed (50784695, 50761570, 50757924). Not counted: hardware and setup notes without a verdict (50790614, 50788396, 50787477, 50785385, 50784113, 50784394, 50756539), benchmark and leaderboard citations, questions, rumours about other Qwen4 sizes, and comments about Qwen3.8 Flash-Next. 12-09 update: 20 new from Hacker News. Comment search 'qwen4' (typo tolerance off) from 2026-12-07 00:00 UTC (47 hits, all read) = 14 positive (50817416, 50816435, 50816273, 50815574, 50811559, 50808576, 50807881, 50807266, 50806778, 50802094, 50794455, 50791699, 50791622, 50791402), 1 negative (50807269), 5 mixed (50817376, 50816221, 50812465, 50809685, 50807699). Not counted: setup, memory and hardware notes without a verdict (50817304, 50812100, 50808755, 50808074, 50806319), comments naming several Qwen versions (50817450), unclear own use (50804223), questions, plans and general local-versus-hosted debate; 50790614 and 50789820 were already counted. 12-11 update: 16 new from Hacker News. Comment search 'qwen4' from 2026-12-09 01:59 UTC (after the last counted comment 50817416; about 58 hits, all read) = 14 positive (50847211, 50847201, 50845817, 50844842, 50844046, 50841250, 50839403, 50832593, 50826626, 50823287, 50822167, 50821024, 50819598, 50818020), 2 mixed (50822876, 50817727). Not counted: setup, energy, packaging and context-limit notes without a verdict (50829623, 50823889, 50821674, 50820029, 50819282, 50843431), a modified looped variant (50818474), fine-tune and tooling announcements, recommendations and policy debate without stated own use (for example 50848563, 50848142, 50848034, 50847082, 50844371, 50843445, 50841531, 50836865, 50835444, 50832222, 50830015, 50826335, 50823522, 50822276, 50820359, 50818748, 50818248). Two new opinions with insults or profanity are counted but not quoted.",
-   "date": "2026-12-11",
-   "method": "Claude read HN Algolia comment search 'qwen4' (launch 2026-12-04 to 2026-12-07 05:00 UTC) and individual comments through the item API on 2026-12-07; mixed counted as 0.5 positive + 0.5 negative; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read; 12-09: HN Algolia comment search from 2026-12-07 00:00 UTC to 2026-12-09 05:00 UTC (all hits read; comments already counted on 12-07 excluded); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN item API text; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-11: HN Algolia comment search (search_by_date, typo tolerance off) from 2026-12-09 05:00 UTC to 2026-12-11 05:00 UTC (all hits read; comments already counted on 12-09 excluded); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN item API text; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update",
-   "quotes_withheld": 2
-  },
-  {
    "model": "claude-opus-5.5",
    "pos": 0.53,
    "neg": 0.42,
@@ -3931,6 +3828,209 @@
    "date": "2026-12-11",
    "method": "Claude read HN Algolia (launch thread item API and exact-word comment search since 2026-12-02) on 2026-12-06; mixed counted as 0.5 positive + 0.5 negative; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read; 12-09: HN Algolia comment search from 2026-12-07 00:00 UTC to 2026-12-09 05:00 UTC (all hits read; comments already counted on 12-07 excluded); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN item API text; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-11: HN Algolia comment search (search_by_date, typo tolerance off) from 2026-12-09 05:00 UTC to 2026-12-11 05:00 UTC (all hits read; comments already counted on 12-09 excluded); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN item API text; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update",
    "quotes_withheld": 0
+  },
+  {
+   "model": "gpt-6.3-astra",
+   "pos": 0.78,
+   "neg": 0.22,
+   "neu": 0.0,
+   "n_samples": 20,
+   "channels": [
+    "hn"
+   ],
+   "aspects": {
+    "coding": 0.6,
+    "agent": 0.3,
+    "writing": 0.3,
+    "reasoning": 0.3,
+    "speed": null,
+    "cost": -0.4,
+    "stability": null,
+    "instruction": null,
+    "hallucination": null
+   },
+   "praise": [
+    "clear step up over GPT-6.2 Astra for several users, including on a complex Go codebase (Hacker News reports)",
+    "strong overnight bug hunts and a large game port in Codex with low token use (Hacker News reports)",
+    "better rendering and spatial reasoning in 3D, game and explainer-video projects (several reports)",
+    "audio analysis and recording-to-MIDI conversion that impressed users (Hacker News reports)",
+    "refreshing writing tone (one report)"
+   ],
+   "complaints": [
+    "about 40 minutes of work before hitting the usage limit on the $20 ChatGPT plan (one report)",
+    "still stops early on ambitious open-ended tasks (one report)",
+    "worse than GPT-6.2 Astra for one user",
+    "Opus 5.5 understood vague prompts better for one user",
+    "not yet usable for one user's 3D work; weak jazz-ensemble MIDI conversion (one report each)"
+   ],
+   "quotes": [
+    {
+     "text": "This is very obviously a step up.",
+     "url": "https://news.ycombinator.com/item?id=50867209",
+     "channel": "hn",
+     "date": "2026-12-12",
+     "note": "complex Go codebase; the commenter mainly uses Opus 5.5 and Gemini 4 Neon"
+    },
+    {
+     "text": "I like it much better than 6.2",
+     "url": "https://news.ycombinator.com/item?id=50867891",
+     "channel": "hn",
+     "date": "2026-12-12",
+     "note": "excerpt"
+    },
+    {
+     "text": "Now with Astra 6.3 I can feel a significant level up",
+     "url": "https://news.ycombinator.com/item?id=50863943",
+     "channel": "hn",
+     "date": "2026-12-12",
+     "note": "3D model of a house; rendering and spatial awareness"
+    },
+    {
+     "text": "On the $20 plan I got ~ 40 minutes of work on Astra 6.3 High.",
+     "url": "https://news.ycombinator.com/item?id=50863682",
+     "channel": "hn",
+     "date": "2026-12-12",
+     "note": "usage limit in Codex"
+    },
+    {
+     "text": "it's better than 6.2, but it still is rather lazy.",
+     "url": "https://news.ycombinator.com/item?id=50864237",
+     "channel": "hn",
+     "date": "2026-12-12",
+     "note": "excerpt; ambitious open-ended task at the highest setting"
+    },
+    {
+     "text": "So far it's best model i've used",
+     "url": "https://news.ycombinator.com/item?id=50864858",
+     "channel": "hn",
+     "date": "2026-12-12",
+     "note": "excerpt; the commenter adds that Opus 5.5 understood vague prompts better"
+    }
+   ],
+   "summary": "Mostly positive Hacker News evidence in the first two days after launch (20 first-hand opinions). Users report a clear step up over GPT-6.2 Astra in coding, including a complex Go codebase, overnight bug hunts and a large game port in Codex with low token use, better rendering and spatial reasoning in 3D, game and explainer-video projects, and impressive audio analysis. Critical and mixed reports describe hitting the $20 plan's usage limit after about 40 minutes, early stopping on an ambitious open-ended task, one user finding it worse than GPT-6.2 Astra, Opus 5.5 handling vague prompts better for another and results not yet usable for one user's 3D work. Many launch-thread comments discuss pricing, benchmarks and OpenAI's strategy without stated own use; those are not counted.",
+   "sample_breakdown": "20 first-hand opinions from Hacker News, 2026-12-11..12-12: launch thread 50857431 (openai.com post, 969 comments), found through comment searches 'tried', 'codex', 'worse' and 'my' within the thread. 13 positive (50867209, 50865667, 50862111, 50867891, 50867363, 50859757, 50865282, 50863943, 50864164, 50861327, 50868661, 50865324, 50862682), 2 negative (50863682 usage limit, 50861458), 5 mixed (50858998, 50864986, 50864858, 50864237, 50862577). Not counted: comments that do not name the model (50859001, 50858806, 50861052), a general remark about Astra models (50857868), second-hand reports, and pricing, benchmark and strategy discussion. One counted opinion containing an allegation is not quoted.",
+   "date": "2026-12-13",
+   "method": "HN Algolia comment search within the launch thread (queries 'tried', 'codex', 'worse', 'my'); individual comments checked through the item API; mixed counted as 0.5 positive + 0.5 negative; the Artificial Analysis article thread and Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read",
+   "quotes_withheld": 1
+  },
+  {
+   "model": "qwen4-35b-a3b",
+   "pos": 0.87,
+   "neg": 0.13,
+   "neu": 0.0,
+   "n_samples": 71,
+   "channels": [
+    "hn"
+   ],
+   "aspects": {
+    "coding": 0.5,
+    "agent": 0.3,
+    "writing": 0.4,
+    "reasoning": 0.3,
+    "speed": 0.8,
+    "cost": null,
+    "stability": -0.2,
+    "instruction": null,
+    "hallucination": null
+   },
+   "praise": [
+    "fast on consumer hardware: reports of 65 to 330 tok/s on single GPUs and Apple laptops",
+    "clearly better than Qwen3.8 27B and earlier local models (several reports)",
+    "usable as a local coding agent; small apps and an Android port built with it (several reports)",
+    "reliable tool and bash calls in one user's harness",
+    "solved Ada SPARK evaluations a much larger model could not (one report)",
+    "better prose than Qwen3.8 Flash-Next (one report)",
+    "used as a daily driver and refactoring workhorse; long local sessions with up to 512k context (Hacker News reports since 12-07)",
+    "local email filtering and photo tagging (Hacker News reports since 12-07)",
+    "better than Qwen3.8 27B at exploring alternatives when stuck (one report since 12-09)",
+    "self-hosted SVG generation and multi-session local serving (Hacker News reports since 12-09)",
+    "about 50 to 65 tok/s on single consumer GPUs and the full 262k context on a 64 GB machine (Hacker News reports since 12-11)"
+   ],
+   "complaints": [
+    "unreliable on a real project; stalls and loses track of build state (one report)",
+    "weak tool use in an image-to-HTML test (one report)",
+    "slightly below Inkling 2 Mini on one code-audit benchmark, though about twice as fast",
+    "far behind on one user's Lean formalisation benchmark, possibly a broken deployment",
+    "quality degrades past about 750k tokens of context (one report)",
+    "loops during long thinking (several reports since 12-07)",
+    "weaker than Claude Haiku 5.5 for one user; uneven reasoning (reports since 12-07)",
+    "6-bit quant adequate but slow in one user's benchmark (since 12-09)",
+    "looping tendency still unresolved for one user; one quantised build too slow in one runtime (reports since 12-11)"
+   ],
+   "quotes": [
+    {
+     "text": "Doesn't over-think, tool calls work fine, and generally no mistakes on bash calls.",
+     "url": "https://news.ycombinator.com/item?id=50785267",
+     "channel": "hn",
+     "date": "2026-12-06"
+    },
+    {
+     "text": "Decisively better than 3.8, and fast, really fast.",
+     "url": "https://news.ycombinator.com/item?id=50787458",
+     "channel": "hn",
+     "date": "2026-12-06"
+    },
+    {
+     "text": "Overall I'm very impressed with how well a local model does with this.",
+     "url": "https://news.ycombinator.com/item?id=50757924",
+     "channel": "hn",
+     "date": "2026-12-04",
+     "note": "image-to-HTML test; the commenter adds that tool use was weak"
+    },
+    {
+     "text": "Inkling 2 Mini still beats it.",
+     "url": "https://news.ycombinator.com/item?id=50761570",
+     "channel": "hn",
+     "date": "2026-12-04",
+     "note": "code-audit benchmark; the commenter adds Qwen4 was much faster"
+    },
+    {
+     "text": "Qwen4-35B-A3B is so far behind I think my deployment is broken",
+     "url": "https://news.ycombinator.com/item?id=50786367",
+     "channel": "hn",
+     "date": "2026-12-06",
+     "note": "Lean formalisation benchmark"
+    },
+    {
+     "text": "Qwen4 is definitely more capable than 3.8.",
+     "url": "https://news.ycombinator.com/item?id=50811559",
+     "channel": "hn",
+     "date": "2026-12-08"
+    },
+    {
+     "text": "it has one absolutely serious failure mode people (including me) have encountered",
+     "url": "https://news.ycombinator.com/item?id=50816221",
+     "channel": "hn",
+     "date": "2026-12-08",
+     "note": "excerpt; looping during long thinking"
+    },
+    {
+     "text": "the qwen4 moves on exploring more possibilities easier when things get hard.",
+     "url": "https://news.ycombinator.com/item?id=50822167",
+     "channel": "hn",
+     "date": "2026-12-09",
+     "note": "compared with Qwen3.8 27B on the commenter's own q8 tests"
+    },
+    {
+     "text": "Pi + Qwen 4 running locally has gotten a surprising amount of work done.",
+     "url": "https://news.ycombinator.com/item?id=50870177",
+     "channel": "hn",
+     "date": "2026-12-12",
+     "note": "local coding agent"
+    },
+    {
+     "text": "loop-bomb tendency that I have yet to solve",
+     "url": "https://news.ycombinator.com/item?id=50860215",
+     "channel": "hn",
+     "date": "2026-12-11",
+     "note": "excerpt"
+    }
+   ],
+   "summary": "Mostly positive Hacker News evidence in the first days after release (71 first-hand opinions). Users running it locally report high speed on single consumer GPUs and Apple laptops, a clear step up from Qwen3.8 27B and earlier local models, reliable tool calls in some harnesses, and small apps, an Android port and business email workflows built with it; one user reports it solved Ada SPARK evaluations a much larger model could not. Critical reports describe stalls and lost build state on a real project, weak tool use in one test, results slightly below Inkling 2 Mini on a code-audit benchmark and a very low score on one Lean benchmark that the user attributes to a possibly broken deployment. Many comments discuss hardware, quantisation and benchmark tables without stated own use; those are not counted. Since 12-07, 20 more Hacker News opinions (14 positive, 1 negative, 5 mixed), mostly from a thread on local LLM development: users report it as a daily driver and refactoring workhorse, long sessions with 512k context on one GPU, local email filtering and photo tagging, and a clear gain over Qwen3.8; critical reports describe a looping failure mode during long thinking, uneven reasoning, weaker intent-guessing than hosted models, Claude Haiku 5.5 still ahead for one user and a failed image-viewer task. Since 12-09, 16 more Hacker News opinions (14 positive, 2 mixed): users report fast local generation on mid-range GPUs and laptops, better exploration than Qwen3.8 27B when a task gets hard, self-hosted SVG generation, multi-session serving on consumer and AMD hardware, and good results on their own local-model benchmarks; mixed reports call a 6-bit quant fine for everyday tasks but slow, and question whether it matches hosted models. Since 12-11, 11 more Hacker News opinions (8 positive, 3 mixed): users report about 50 to 65 tok/s on single consumer GPUs, the full 262k context within 51 GiB on a 64 GB machine at Q4, substantial work done in a local coding agent and a result close to Qwen4-Max on one user's RTS benchmark; mixed reports describe an unresolved looping tendency, a slow quantised build in one runtime and weaker results than Qwen3.8 Flash-Next on some tasks.",
+   "sample_breakdown": "24 first-hand opinions from Hacker News, 12-04..12-07: launch thread 'Qwen4-35B-A3B' and the 12-06 thread 'Local models are good enough now', found through comment search 'qwen4' (all hits read). 19 positive (50789820, 50788649, 50788147, 50787920, 50787458, 50787009, 50786897, 50785866, 50785441, 50785267, 50785055, 50784980, 50784640, 50784588, 50783889, 50762355, 50758273, 50785144, 50775619), 2 negative (50785888, 50786367), 3 mixed (50784695, 50761570, 50757924). Not counted: hardware and setup notes without a verdict (50790614, 50788396, 50787477, 50785385, 50784113, 50784394, 50756539), benchmark and leaderboard citations, questions, rumours about other Qwen4 sizes, and comments about Qwen3.8 Flash-Next. 12-09 update: 20 new from Hacker News. Comment search 'qwen4' (typo tolerance off) from 2026-12-07 00:00 UTC (47 hits, all read) = 14 positive (50817416, 50816435, 50816273, 50815574, 50811559, 50808576, 50807881, 50807266, 50806778, 50802094, 50794455, 50791699, 50791622, 50791402), 1 negative (50807269), 5 mixed (50817376, 50816221, 50812465, 50809685, 50807699). Not counted: setup, memory and hardware notes without a verdict (50817304, 50812100, 50808755, 50808074, 50806319), comments naming several Qwen versions (50817450), unclear own use (50804223), questions, plans and general local-versus-hosted debate; 50790614 and 50789820 were already counted. 12-11 update: 16 new from Hacker News. Comment search 'qwen4' from 2026-12-09 01:59 UTC (after the last counted comment 50817416; about 58 hits, all read) = 14 positive (50847211, 50847201, 50845817, 50844842, 50844046, 50841250, 50839403, 50832593, 50826626, 50823287, 50822167, 50821024, 50819598, 50818020), 2 mixed (50822876, 50817727). Not counted: setup, energy, packaging and context-limit notes without a verdict (50829623, 50823889, 50821674, 50820029, 50819282, 50843431), a modified looped variant (50818474), fine-tune and tooling announcements, recommendations and policy debate without stated own use (for example 50848563, 50848142, 50848034, 50847082, 50844371, 50843445, 50841531, 50836865, 50835444, 50832222, 50830015, 50826335, 50823522, 50822276, 50820359, 50818748, 50818248). Two new opinions with insults or profanity are counted but not quoted. 12-13 update: 11 new from Hacker News. Comment search 'qwen4' (search_by_date) from 2026-12-11 00:00 UTC (all hits read; earlier comments already counted) = 8 positive (50871855, 50860041, 50862766, 50859995, 50859690, 50870177, 50868970, 50861482), 3 mixed (50860215, 50859264, 50857122). Not counted: an abliterated variant (50857848), comments not naming the model or version (50857259, 50863778), hypotheticals, benchmark links and setup advice without stated own use.",
+   "date": "2026-12-13",
+   "method": "Claude read HN Algolia comment search 'qwen4' (launch 2026-12-04 to 2026-12-07 05:00 UTC) and individual comments through the item API on 2026-12-07; mixed counted as 0.5 positive + 0.5 negative; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read; 12-09: HN Algolia comment search from 2026-12-07 00:00 UTC to 2026-12-09 05:00 UTC (all hits read; comments already counted on 12-07 excluded); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN item API text; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-11: HN Algolia comment search (search_by_date, typo tolerance off) from 2026-12-09 05:00 UTC to 2026-12-11 05:00 UTC (all hits read; comments already counted on 12-09 excluded); mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN item API text; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-13: HN Algolia comment search (search_by_date) from 2026-12-11 00:00 UTC to 2026-12-13 03:00 UTC; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update",
+   "quotes_withheld": 2
   }
  ],
  "signals": [
@@ -4277,16 +4377,6 @@
    "note": "552B tokens in the trailing week (new); not in the weekly top 10"
   },
   {
-   "model": "ergo-1.0",
-   "signal": "openrouter_trending_rank",
-   "value": 1,
-   "unit": "rank",
-   "url": "https://openrouter.ai/rankings",
-   "date": "2026-12-09",
-   "source": "openrouter-rankings",
-   "note": "new this week, 2.51T tokens; data through 2026-12-07; not in top 10"
-  },
-  {
    "model": "glm-5.4",
    "signal": "openrouter_trending_rank",
    "value": 2,
@@ -4307,188 +4397,6 @@
    "note": "more than 999% week over week, 116B tokens; data through 2026-12-07; not in top 10"
   },
   {
-   "model": "deepseek-v4.1-flash",
-   "signal": "openrouter_rank_week",
-   "value": 1,
-   "unit": "rank",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-09; a separate 'DeepSeek V4.1 Flash' listing is #3 (12.6T)"
-  },
-  {
-   "model": "deepseek-v4.1-flash",
-   "signal": "openrouter_tokens_week",
-   "value": 71.7,
-   "unit": "T tokens",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "-35% week over week"
-  },
-  {
-   "model": "glm-5.3-flash",
-   "signal": "openrouter_rank_week",
-   "value": 2,
-   "unit": "rank",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-09"
-  },
-  {
-   "model": "glm-5.3-flash",
-   "signal": "openrouter_tokens_week",
-   "value": 14.4,
-   "unit": "T tokens",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "+30% week over week"
-  },
-  {
-   "model": "claude-opus-5.5",
-   "signal": "openrouter_rank_week",
-   "value": 4,
-   "unit": "rank",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-09"
-  },
-  {
-   "model": "claude-opus-5.5",
-   "signal": "openrouter_tokens_week",
-   "value": 10.8,
-   "unit": "T tokens",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "+48% week over week"
-  },
-  {
-   "model": "gpt-6-luna",
-   "signal": "openrouter_rank_week",
-   "value": 5,
-   "unit": "rank",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-09"
-  },
-  {
-   "model": "gpt-6-luna",
-   "signal": "openrouter_tokens_week",
-   "value": 7.87,
-   "unit": "T tokens",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "+9% week over week"
-  },
-  {
-   "model": "hy4-flash",
-   "signal": "openrouter_rank_week",
-   "value": 6,
-   "unit": "rank",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-09"
-  },
-  {
-   "model": "hy4-flash",
-   "signal": "openrouter_tokens_week",
-   "value": 7.66,
-   "unit": "T tokens",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "-59% week over week"
-  },
-  {
-   "model": "kimi-k3.1-pro",
-   "signal": "openrouter_rank_week",
-   "value": 7,
-   "unit": "rank",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-09"
-  },
-  {
-   "model": "kimi-k3.1-pro",
-   "signal": "openrouter_tokens_week",
-   "value": 6.72,
-   "unit": "T tokens",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "+50% week over week"
-  },
-  {
-   "model": "nemotron-3-ultra",
-   "signal": "openrouter_rank_week",
-   "value": 8,
-   "unit": "rank",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-09"
-  },
-  {
-   "model": "nemotron-3-ultra",
-   "signal": "openrouter_tokens_week",
-   "value": 4.47,
-   "unit": "T tokens",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "+3% week over week"
-  },
-  {
-   "model": "minimax-m3.1-flash",
-   "signal": "openrouter_rank_week",
-   "value": 9,
-   "unit": "rank",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-09"
-  },
-  {
-   "model": "minimax-m3.1-flash",
-   "signal": "openrouter_tokens_week",
-   "value": 4.35,
-   "unit": "T tokens",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "-11% week over week"
-  },
-  {
-   "model": "claude-haiku-5.5",
-   "signal": "openrouter_rank_week",
-   "value": 10,
-   "unit": "rank",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-09"
-  },
-  {
-   "model": "claude-haiku-5.5",
-   "signal": "openrouter_tokens_week",
-   "value": 3.52,
-   "unit": "T tokens",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "+13% week over week (new in the top 10)"
-  },
-  {
-   "model": "muse-ember-1.1",
-   "signal": "openrouter_trending_rank",
-   "value": 1,
-   "unit": "rank",
-   "url": "https://openrouter.ai/rankings",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "new and trending, 1.68T tokens; data through 2026-12-09; not in top 10; listed as 'Muse Ember 1.1 (free)'"
-  },
-  {
-   "model": "qwen4-35b-a3b",
-   "signal": "openrouter_trending_rank",
-   "value": 2,
-   "unit": "rank",
-   "url": "https://openrouter.ai/rankings",
-   "date": "2026-12-11",
-   "source": "openrouter-rankings",
-   "note": "new and trending, 1.04T tokens; data through 2026-12-09; not in top 10; a separate '(TEE)' listing is #5 (2.27B)"
-  },
-  {
    "model": "minimax-m4",
    "signal": "openrouter_trending_rank",
    "value": 4,
@@ -4507,6 +4415,238 @@
    "date": "2026-12-11",
    "source": "openrouter-rankings",
    "note": "new and trending, 266B tokens; data through 2026-12-09; not in top 10; listed as 'Flint 1.1 (free)', more than 999% week over week"
+  },
+  {
+   "model": "deepseek-v4.1-flash",
+   "signal": "openrouter_rank_week",
+   "value": 1,
+   "unit": "rank",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "weekly top models, data through 2026-12-11; a separate 'DeepSeek V4.1 Flash' listing is #3 (12.7T)"
+  },
+  {
+   "model": "deepseek-v4.1-flash",
+   "signal": "openrouter_tokens_week",
+   "value": 73.2,
+   "unit": "T tokens",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "-32% week over week"
+  },
+  {
+   "model": "glm-5.3-flash",
+   "signal": "openrouter_rank_week",
+   "value": 2,
+   "unit": "rank",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "weekly top models, data through 2026-12-11"
+  },
+  {
+   "model": "glm-5.3-flash",
+   "signal": "openrouter_tokens_week",
+   "value": 14.2,
+   "unit": "T tokens",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "+17% week over week"
+  },
+  {
+   "model": "claude-opus-5.5",
+   "signal": "openrouter_rank_week",
+   "value": 4,
+   "unit": "rank",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "weekly top models, data through 2026-12-11"
+  },
+  {
+   "model": "claude-opus-5.5",
+   "signal": "openrouter_tokens_week",
+   "value": 11.6,
+   "unit": "T tokens",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "+42% week over week"
+  },
+  {
+   "model": "gpt-6-luna",
+   "signal": "openrouter_rank_week",
+   "value": 5,
+   "unit": "rank",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "weekly top models, data through 2026-12-11"
+  },
+  {
+   "model": "gpt-6-luna",
+   "signal": "openrouter_tokens_week",
+   "value": 7.99,
+   "unit": "T tokens",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "+10% week over week"
+  },
+  {
+   "model": "kimi-k3.1-pro",
+   "signal": "openrouter_rank_week",
+   "value": 6,
+   "unit": "rank",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "weekly top models, data through 2026-12-11"
+  },
+  {
+   "model": "kimi-k3.1-pro",
+   "signal": "openrouter_tokens_week",
+   "value": 7.59,
+   "unit": "T tokens",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "+60% week over week"
+  },
+  {
+   "model": "muse-ember-1.1",
+   "signal": "openrouter_rank_week",
+   "value": 7,
+   "unit": "rank",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "weekly top models, data through 2026-12-11; listed as 'Muse Ember 1.1 (free)'"
+  },
+  {
+   "model": "muse-ember-1.1",
+   "signal": "openrouter_tokens_week",
+   "value": 7.5,
+   "unit": "T tokens",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "new this week (new in the top 10)"
+  },
+  {
+   "model": "hy4-flash",
+   "signal": "openrouter_rank_week",
+   "value": 8,
+   "unit": "rank",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "weekly top models, data through 2026-12-11"
+  },
+  {
+   "model": "hy4-flash",
+   "signal": "openrouter_tokens_week",
+   "value": 7.4,
+   "unit": "T tokens",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "-46% week over week"
+  },
+  {
+   "model": "minimax-m3.1-flash",
+   "signal": "openrouter_rank_week",
+   "value": 9,
+   "unit": "rank",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "weekly top models, data through 2026-12-11"
+  },
+  {
+   "model": "minimax-m3.1-flash",
+   "signal": "openrouter_tokens_week",
+   "value": 4.47,
+   "unit": "T tokens",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "-7% week over week"
+  },
+  {
+   "model": "nemotron-3-ultra",
+   "signal": "openrouter_rank_week",
+   "value": 10,
+   "unit": "rank",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "weekly top models, data through 2026-12-11"
+  },
+  {
+   "model": "nemotron-3-ultra",
+   "signal": "openrouter_tokens_week",
+   "value": 4.18,
+   "unit": "T tokens",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "-8% week over week"
+  },
+  {
+   "model": "muse-ember-1.1",
+   "signal": "openrouter_trending_rank",
+   "value": 1,
+   "unit": "rank",
+   "url": "https://openrouter.ai/rankings",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "new and trending; new this week, 7.5T tokens; listed as 'Muse Ember 1.1 (free)'; also #7 in the weekly top 10; data through 2026-12-11"
+  },
+  {
+   "model": "gpt-6.3-astra",
+   "signal": "openrouter_trending_rank",
+   "value": 3,
+   "unit": "rank",
+   "url": "https://openrouter.ai/rankings",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "new and trending; new this week, 16.3B tokens; not in top 10; data through 2026-12-11"
+  },
+  {
+   "model": "qwen4-35b-a3b",
+   "signal": "openrouter_trending_rank",
+   "value": 4,
+   "unit": "rank",
+   "url": "https://openrouter.ai/rankings",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "new and trending; new this week, 5.62B tokens; listed as 'Qwen4 35B A3B (TEE)'; not in top 10; data through 2026-12-11"
+  },
+  {
+   "model": "ergo-1.0",
+   "signal": "openrouter_trending_rank",
+   "value": 5,
+   "unit": "rank",
+   "url": "https://openrouter.ai/rankings",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "new and trending; new this week, 3.84B tokens; listed as 'Amazon Ergo'; not in top 10; data through 2026-12-11"
+  },
+  {
+   "model": "claude-mythos-5.2",
+   "signal": "openrouter_trending_rank",
+   "value": 6,
+   "unit": "rank",
+   "url": "https://openrouter.ai/rankings",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "new and trending; more than 999% week over week, 662M tokens; not in top 10; data through 2026-12-11"
+  },
+  {
+   "model": "qwen3.8-27b",
+   "signal": "openrouter_trending_rank",
+   "value": 7,
+   "unit": "rank",
+   "url": "https://openrouter.ai/rankings",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "new and trending; more than 999% week over week, 102M tokens; listed as 'Qwen3.8 27B (TEE)'; not in top 10; data through 2026-12-11"
+  },
+  {
+   "model": "ernie-5.5-flash-preview",
+   "signal": "openrouter_trending_rank",
+   "value": 8,
+   "unit": "rank",
+   "url": "https://openrouter.ai/rankings",
+   "date": "2026-12-13",
+   "source": "openrouter-rankings",
+   "note": "new and trending; more than 999% week over week, 20.4B tokens; not in top 10; data through 2026-12-11"
   }
  ],
  "notes": [
@@ -5332,6 +5472,20 @@
    "pos": 0.42,
    "neg": 0.58,
    "n": 18
+  },
+  {
+   "date": "2026-12-13",
+   "model": "gpt-6.3-astra",
+   "pos": 0.78,
+   "neg": 0.22,
+   "n": 20
+  },
+  {
+   "date": "2026-12-13",
+   "model": "qwen4-35b-a3b",
+   "pos": 0.87,
+   "neg": 0.13,
+   "n": 71
   }
  ]
 }

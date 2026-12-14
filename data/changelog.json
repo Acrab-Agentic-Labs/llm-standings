@@ -1,6 +1,128 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "entries": [
+  {
+   "date": "2026-12-13",
+   "kind": "highlight",
+   "text": "New model: GPT-6.3 Astra (OpenAI, released 2026-12-11; closed weights, $8 / $40 per 1M tokens, 1.05M-token context). It ranks first on Vals Index v2.3 (71.74), Design Arena Game Dev (1638) and Lech Mazur's Creative Story-Writing board (4.254), and scores 64 on the Artificial Analysis Intelligence Index at max effort."
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "highlight",
+   "text": "GPT-6.3 Astra also leads Vals Terminal-Bench 4.1 at 71.72 (mini-swe-agent) and reaches 72.3 on Collinear's CWE-bench v2; OpenAI's launch post is added as a vendor source."
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "highlight",
+   "text": "Epoch AI recomputed its Capabilities Index; first ECI values for Muse Ember 1.1 (160.3), Ergo 1.0 (157.76), GLM-5.4 (156.77) and Qwen4 35B-A3B (151.26)."
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "highlight",
+   "text": "Lech Mazur's NYT Connections board adds GLM-5.4 (76.3), MiniMax M4 (56.7) and Qwen4 35B-A3B (50.3), all at high reasoning."
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "highlight",
+   "text": "Muse Ember 1.1 enters the Terminal-Bench 4.1 board at 47.3 (xhigh, Muse Code harness) and Design Arena's Website board."
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "highlight",
+   "text": "Deepnote's Agent Initiative Benchmark v2 now includes cost per task for 15 models and scores for GPT-6 Luna, DeepSeek V4.1 Flash, Claude Haiku 5.5 and Mistral Large 4."
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "summary",
+   "text": "This update: 87 new scores, 335 best-score changes"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "new_scores",
+   "text": "GPT-6.3 Astra gets its first scores (48)"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "new_bench",
+   "text": "New benchmark: Harvey Legal Agent Benchmark-AA v1.1 (1 model)"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "new_bench",
+   "text": "New benchmark: Julius DeepFinance (1 model)"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "chg",
+   "text": "Grok 4.7 · Lech Mazur Creative Story-Writing: 0.029 → -0.043"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "chg",
+   "text": "DeepSeek V4 Pro · Lech Mazur Creative Story-Writing: 0.14 → 0.074"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "chg",
+   "text": "Qwen3.8 Max · Lech Mazur Creative Story-Writing: -0.174 → -0.242"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "chg",
+   "text": "Gemini 3.8 Flash · Lech Mazur Creative Story-Writing: -0.157 → -0.211"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "chg",
+   "text": "GLM-5.2 · Lech Mazur Creative Story-Writing: 0.182 → 0.122"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "chg",
+   "text": "Step 5 Preview · Lech Mazur Creative Story-Writing: -0.185 → -0.243"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "chg",
+   "text": "Muse Spark 1.3 · Lech Mazur Creative Story-Writing: 0.234 → 0.166"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "chg",
+   "text": "MiniMax M3 · Lech Mazur Creative Story-Writing: -0.389 → -0.448"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "chg",
+   "text": "Gemini 4 Argon · Lech Mazur Creative Story-Writing: 0.454 → 0.387"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "chg",
+   "text": "Kimi K3.1 Pro · OpenRouter weekly tokens: 6.72 → 7.59"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "chg",
+   "text": "Seed 2.1 Pro · Lech Mazur Creative Story-Writing: -0.667 → -0.725"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "chg",
+   "text": "DeepSeek V4.1 Flash · Lech Mazur Creative Story-Writing: -0.797 → -0.861"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "new_source",
+   "text": "New source: OpenAI - Introducing GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "new_model",
+   "text": "New model: GPT-6.3 Astra (OpenAI)",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+  },
   {
    "date": "2026-12-11",
    "kind": "highlight",
@@ -1963,140 +2085,6 @@
    "kind": "new_source",
    "text": "New source: Vals – Robo-bench",
    "url": "https://www.vals.ai/benchmarks/robo_bench"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_source",
-   "text": "New source: Vals – CUA-bench",
-   "url": "https://www.vals.ai/benchmarks/cua_bench"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_source",
-   "text": "New source: Vals – Immigration Bench",
-   "url": "https://www.vals.ai/benchmarks/immigration"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_source",
-   "text": "New source: Unisound - U2-Flash model page",
-   "url": "https://maas.unisound.com/models/u2-flash"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_source",
-   "text": "New source: TIS-100 Bench (Wincon Research)",
-   "url": "https://tis-100.wincon.dev/"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_source",
-   "text": "New source: Google - Introducing Gemini 4 Hydrogen",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_source",
-   "text": "New source: Google DeepMind - Gemini 4 Hydrogen model card",
-   "url": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_model",
-   "text": "New model: ERNIE 5.5 Flash Preview (Baidu)",
-   "url": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_model",
-   "text": "New model: Gemini 4 Hydrogen (Google)",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "highlight",
-   "text": "Claude Fable 5.2 reaches more boards: #1 on Epoch's Capabilities Index (174.2), Scale HLE-Diamond (72.4), Arena WebDev (1835.8), SemiAnalysis GDPx (16.4%), CWE-bench v2 (74.9) and Design Arena 3D (1542); ARC-AGI-2 93.8 at xhigh"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "highlight",
-   "text": "Gemini 4 Carbon is generally available since 11-10 (introductory $2 / $10 per 1M tokens) and is no longer marked restricted; ARC Prize verified it at ARC-AGI-2 94.2 (medium)"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "highlight",
-   "text": "Terminal-Bench 4.1 (same 66 tasks, stricter verifiers, 4.0 runs regraded): Claude Opus 5.5 65.8 · Claude Sonnet 5.5 63.9 · GPT-6.1 Sol 60.9 · GPT-6 Astra 60.3"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "highlight",
-   "text": "Three more Vals boards added: Access to Justice (Qwen3.8 Max 76.37), CyberOffense (Claude Opus 5.5 77.1) and the RSI Index (Claude Fable 5.2 37.88)"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "highlight",
-   "text": "Epoch revised MirrorCode (Claude Opus 5.5 79 → 96, Claude Fable 5.1 73 → 93, GPT-6 Astra 47 → 60) and re-fitted its Capabilities Index; Kimi K3.1 Pro enters it at 162.0 and debuts on Arena Text at 1483"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "highlight",
-   "text": "New models: Ling 3.2 Flash (Ant Group, 560B, API only), Spark X2.6 (iFLYTEK, 293B) and U2 Flash (Unisound, 266B; Arena WebDev 1610.6)"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "highlight",
-   "text": "Reputation: Claude Fable 5.2 sample 27 → 82 (41% positive, 55% negative; praise for design judgment and speed, complaints mostly about subscription quota). Claude Opus 5.5 315 → 360, with later discussion more positive; GPT-6.1 Sol 43 → 77; Gemini 4 Argon 92 → 109"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "highlight",
-   "text": "BenchCAD 2.1 added as vendor-reported results (so far only Claude models, run by Anthropic). OpenRouter weekly: Hy4 rises to #2 (18.8T tokens)"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "highlight",
-   "text": "RoboDojo Sim (robot control in simulation): the official leaderboard is now tracked. Its agent track lists GPT-6 Astra at 22.5% average success, run by the RoboDojo team; the 64.9% for Claude Fable 5.2 is Anthropic's own run and stays marked vendor-reported"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "summary",
-   "text": "This update: 182 new scores, 355 best-score changes"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_source",
-   "text": "New source: RoboDojo leaderboard (AI MMLab Club)",
-   "url": "https://robodojo-benchmark.com/leaderboard"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_scores",
-   "text": "U2 Flash gets its first scores (1)"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_bench",
-   "text": "New benchmark: Vals Access to Justice Benchmark (21 models)"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_bench",
-   "text": "New benchmark: Terminal-Bench 4.1 (19 models)"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_bench",
-   "text": "New benchmark: Vals RSI Index (19 models)"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_bench",
-   "text": "New benchmark: Vals CyberOffense (7 models)"
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "new_bench",
-   "text": "New benchmark: BenchCAD 2.1 Core (standard harness) (5 models)"
   }
  ]
 }

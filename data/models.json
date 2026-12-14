@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "models": [
   {
    "id": "qwen3.8-27b",
@@ -4516,6 +4516,44 @@
    "note": "Updated release of Recursive's open-weight coding model (Apache 2.0): newly post-trained from the same pretrained base as Flint; 39.8B total / about 2.5B active, 262,144-token context, knowledge cutoff June 2026. Released 2026-12-02 per OpenRouter (recursive/flint-v1.1, free only, single provider Recursive); no paid price published. Model card reports Terminal-Bench 2.1 64.5%, SWE-bench Verified 76.6%.",
    "added_by": "import",
    "added": "2026-12-11",
+   "hidden": false
+  },
+  {
+   "id": "gpt-6.3-astra",
+   "name": "GPT-6.3 Astra",
+   "vendor": "OpenAI",
+   "family": "GPT-6",
+   "gen": 0,
+   "line": "flagship",
+   "released": "2026-12-11",
+   "open_weights": false,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "price_in": 8.0,
+   "price_out": 40.0,
+   "context": 1050000,
+   "aliases": [
+    "GPT 6.3 Astra",
+    "GPT-6.3 Astra",
+    "GPT-6.3-Astra",
+    "OpenAI: GPT-6.3 Astra",
+    "gpt-6.3-astra",
+    "openai/gpt-6.3-astra",
+    "openai_gpt-6.3-astra"
+   ],
+   "tier": "flagship",
+   "params_total_b": null,
+   "params_active_b": null,
+   "arch": null,
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "note": "OpenAI flagship introduced 2026-12-11 ('Introducing GPT-6.3 Astra'); in ChatGPT, Codex and the API as gpt-6.3-astra. $8 / $40 per 1M tokens (cached input $0.40), 1,050,000-token context, reasoning effort low to max, plus a persistent reasoning mode.",
+   "added_by": "import",
+   "added": "2026-12-13",
    "hidden": false
   }
  ],
