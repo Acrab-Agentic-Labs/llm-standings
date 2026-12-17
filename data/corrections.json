@@ -2,6 +2,12 @@
  "note": "Errors found in this leaderboard's data or method, and upstream benchmark changes that forced data to be replaced. Newest first. Add an entry whenever published data is changed for a reason other than a normal source update.",
  "entries": [
   {
+   "date": "2026-12-17",
+   "type": "upstream",
+   "what": "Epoch AI recomputed its Epoch Capabilities Index after adding models; 67 of the 71 stored values for tracked models moved, the largest by 0.97 (Gemma 4 31B 145.5 to 146.47).",
+   "fix": "Rows replaced with the current values; GPT-6.3 Astra and Hy4 gained their first ECI values."
+  },
+  {
    "date": "2026-12-13",
    "type": "upstream",
    "what": "Epoch AI recomputed its Epoch Capabilities Index after adding models; 64 of the 66 stored values for tracked models moved, most by about 0.1 points, the largest by 1.41 (Gemma 4 31B 144.09 to 145.5).",
@@ -230,5 +236,5 @@
    "fix": "Source priority added (independent > paper > vendor > aggregator); ProgramBench split into 'fully resolved' and 'almost resolved'."
   }
  ],
- "updated": "2026-12-13"
+ "updated": "2026-12-17"
 }

@@ -1,6 +1,224 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-17",
  "entries": [
+  {
+   "date": "2026-12-17",
+   "kind": "highlight",
+   "text": "New model: MiniCPM5-15B-A2.5B from OpenBMB (open weights, Apache-2.0; 15B total / 2.5B active, 524K context). Its first scores are vendor-reported from the model card (for example 68.4 on SWE-bench Verified and 84.4 on GPQA Diamond); no independent results are stored yet."
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "highlight",
+   "text": "GPT-6.3 Astra enters Arena's Text leaderboard at #1 with 1549.2 (snapshot 2026-12-15, 2,096 votes), ahead of Gemini 4 Carbon (1528.0), and leads the recomputed Epoch Capabilities Index at 175.08 (Claude Fable 5.2 172.06)."
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "highlight",
+   "text": "GPT-6.3 Astra posts its first independent agentic coding results: 68.2 on the Terminal-Bench 4.1 board (Codex CLI, max), above Claude Opus 5.5 and Claude Fable 5.2 (65.8 each), plus #1 on Scale's Cooperation Bench (48.0) and PreTrainBench (37.3)."
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "highlight",
+   "text": "ARC Prize verified GPT-6.3 Astra at five effort levels: at max it scores 98.5 on ARC-AGI-1, 95.8 on ARC-AGI-2 (tied with GPT-6.2 Astra) and 83.0 on ARC-AGI-3 with the standard harness."
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "highlight",
+   "text": "Epoch AI recomputed its Capabilities Index (272 models, newest dated 2026-12-11): 67 of 71 stored values moved by up to 0.97 points; Hy4 gets its first value (160.57). Artificial Analysis refit its AA-3D ratings, and Lech Mazur's creative writing ratings were recomputed."
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "highlight",
+   "text": "Muse Ember 1.1 appears on the Vals Index v2.3 at 61.72 and moves up on Design Arena's 3D board to 1413. On OpenRouter's weekly ranking (data through 2026-12-15) it rises to #2 with 22.6T tokens; Ergo 1.0 leaves the top 10."
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "summary",
+   "text": "This update: 43 new scores, 415 best-score changes"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "new_scores",
+   "text": "MiniCPM5-15B-A2.5B gets its first scores (7)"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "chg",
+   "text": "Grok 4.7 · Lech Mazur Creative Story-Writing: -0.043 → 0.013"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "chg",
+   "text": "Muse Ember 1.1 · OpenRouter weekly tokens: 14.5 → 22.6"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "chg",
+   "text": "DeepSeek V4 Pro · Lech Mazur Creative Story-Writing: 0.074 → 0.093"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "chg",
+   "text": "Nemotron 3 Ultra 550B-A55B · AA-3D (Artificial Analysis): 583 → 498"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "chg",
+   "text": "Gemini 4 Argon · Lech Mazur Creative Story-Writing: 0.387 → 0.43"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "chg",
+   "text": "Kimi K3.1 Pro · OpenRouter weekly tokens: 8.42 → 7.53"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "chg",
+   "text": "Muse Spark 1.3 · Lech Mazur Creative Story-Writing: 0.166 → 0.181"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "chg",
+   "text": "Ergo 1.0 · SimpleQA Verified: 39 → 42.5"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "chg",
+   "text": "Step 5 Preview · Lech Mazur Creative Story-Writing: -0.243 → -0.222"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "chg",
+   "text": "Ergo 1.0 · AA-3D (Artificial Analysis): 1006 → 920"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "chg",
+   "text": "MiniMax M3 · AA-3D (Artificial Analysis): 746 → 683"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "chg",
+   "text": "GLM-5.3 Flash · OpenRouter weekly tokens: 14.7 → 13.5"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "new_source",
+   "text": "New source: OpenBMB - MiniCPM5-15B-A2.5B model card",
+   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "new_model",
+   "text": "New model: MiniCPM5-15B-A2.5B (OpenBMB)",
+   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "highlight",
+   "text": "GPT-6.3 Astra gets its first results on several independent boards: #1 on Arena WebDev (1951.3, snapshot 2026-12-13), 1589 on Design Arena Blender and 1412 on Design Arena Website, and 1617 in Kaggle Game Arena chess."
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "highlight",
+   "text": "Epoch AI adds a GPT-6.3 Astra model page: 94% on FrontierMath Tiers 1-3, 100% on Tier 4, 97% on GPQA Diamond and 31% on FrontierMath Erdős; no Capabilities Index value yet. Kaggle's SimpleQA Verified board lists it at 76.3%."
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "highlight",
+   "text": "DeepSeek released the 1214 checkpoint of DeepSeek V4.1 Flash on 2026-12-14 (open weights, same API id). DeepSeek's release note reports 61.1 on Terminal-Bench 4.1 and 83.3 on OSWorld V2.1; these are vendor-reported, and independent Terminal-Bench 4.1 results so far are for the 1017 checkpoint (30.3 to 38.5)."
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "highlight",
+   "text": "OpenRouter weekly usage (data through 2026-12-13): Muse Ember 1.1 rises from #7 to #3 (14.5T tokens) as its free introductory period ends; Ergo 1.0 enters the top 10 at #10 (3.85T); Nemotron 3 Ultra leaves the top 10."
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "highlight",
+   "text": "Muse Ember 1.1 enters Design Arena's 3D board at 1379. Meta's list price of $0.07 / $0.35 per 1M tokens now applies after the free period (2026-12-08 to 12-14)."
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "highlight",
+   "text": "Arena's WebDev leaderboard has a new snapshot (2026-12-13), and Kaggle Game Arena refit its ratings; most tracked values moved by a few points."
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "highlight",
+   "text": "Hacker News reception of GPT-6.3 Astra stays mostly positive: 54 first-hand opinions, 76% positive (was 78% from 20 opinions)."
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "summary",
+   "text": "This update: 19 new scores, 273 best-score changes"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "chg",
+   "text": "Muse Ember 1.1 · OpenRouter weekly tokens: 7.5 → 14.5"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "chg",
+   "text": "DeepSeek V4.1 Flash · OpenRouter weekly tokens: 73.2 → 83.8"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "chg",
+   "text": "Kimi K3.1 Pro · OpenRouter weekly tokens: 7.59 → 8.42"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "chg",
+   "text": "MiniMax M3.1 Flash · OpenRouter weekly tokens: 4.47 → 4.23"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "chg",
+   "text": "GPT-6 Luna · OpenRouter weekly tokens: 7.99 → 8.4"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "chg",
+   "text": "GLM-5.3 Flash · OpenRouter weekly tokens: 14.2 → 14.7"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "chg",
+   "text": "Hy4 flash · OpenRouter weekly tokens: 7.4 → 7.2"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "chg",
+   "text": "GPT-6.3 Astra · Design Arena · Game Dev: 1638 → 1623"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "chg",
+   "text": "GLM-5.4 · Design Arena · Blender 3D (agents): 1159 → 1149"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "chg",
+   "text": "GPT-5.6 Terra · Design Arena · Blender 3D (agents): 937 → 929"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "chg",
+   "text": "Hy4 flash · Design Arena · 3D Design: 1203 → 1194"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "chg",
+   "text": "Gemini 4 Neon · Kaggle Game Arena (unified): 682 → 677"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "new_source",
+   "text": "New source: DeepSeek - DeepSeek-V4.1-Flash-1214 release note",
+   "url": "https://api-docs.deepseek.com/news/news261214/"
+  },
   {
    "date": "2026-12-13",
    "kind": "highlight",
@@ -1863,228 +2081,6 @@
    "date": "2026-11-15",
    "kind": "chg",
    "text": "GLM-5.2 · Lech Mazur Creative Story-Writing: 0.412 → 0.291"
-  },
-  {
-   "date": "2026-11-15",
-   "kind": "chg",
-   "text": "DeepSeek V4.1 Flash · Lech Mazur Creative Story-Writing: -0.55 → -0.697"
-  },
-  {
-   "date": "2026-11-15",
-   "kind": "chg",
-   "text": "Gemini 4 Argon · Lech Mazur Creative Story-Writing: 0.719 → 0.551"
-  },
-  {
-   "date": "2026-11-15",
-   "kind": "chg",
-   "text": "Qwen3.8 27B · Lech Mazur Creative Story-Writing: -0.703 → -0.866"
-  },
-  {
-   "date": "2026-11-15",
-   "kind": "chg",
-   "text": "MiMo-V2.5-Pro · Lech Mazur Creative Story-Writing: -0.723 → -0.848"
-  },
-  {
-   "date": "2026-11-15",
-   "kind": "chg",
-   "text": "MiMo-V2.6-Pro · Lech Mazur Creative Story-Writing: 1.52 → 1.318"
-  },
-  {
-   "date": "2026-11-15",
-   "kind": "new_source",
-   "text": "New source: Vals – Vibe Code Bench 1-100 v1.1",
-   "url": "https://www.vals.ai/benchmarks/vcb-1-100-v1-1"
-  },
-  {
-   "date": "2026-11-15",
-   "kind": "new_source",
-   "text": "New source: Vals – Financial Coaching Bench",
-   "url": "https://www.vals.ai/benchmarks/financial-coaching-bench"
-  },
-  {
-   "date": "2026-11-15",
-   "kind": "new_source",
-   "text": "New source: Thinking Machines - Inkling 2 Small model card (Hugging Face)",
-   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small"
-  },
-  {
-   "date": "2026-11-15",
-   "kind": "new_source",
-   "text": "New source: Agent Initiative Benchmark (Deepnote Research)",
-   "url": "https://deepnote.com/research/benchmark"
-  },
-  {
-   "date": "2026-11-15",
-   "kind": "status",
-   "text": "Inkling 2 Small now open weights",
-   "url": "https://thinkingmachines.ai/news/inkling-2-small/"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "highlight",
-   "text": "New model: Gemini 4 Hydrogen (Google, released 11-12, $1.50 / $7.50 per 1M tokens, 1M context). First independent results: Artificial Analysis Intelligence Index 54 at xhigh (51 at high), Vals Index 68.49, Arena WebDev 1704.2 and Text 1490.4, Plotly DataAnalyticsBench 43 of 43"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "highlight",
-   "text": "New model: ERNIE 5.5 Flash Preview (Baidu, 280B total / 14B active, API only for now; Baidu says the weights will follow under Apache 2.0). First scores: Design Arena Website 1268 and Game Dev 1257"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "highlight",
-   "text": "Correction: ARC-AGI-3 results under ARC Prize's Provider Adapter harness are now stored for every model that has them, not only for the three newest entries. The best ARC-AGI-3 score changes for six models, for example GPT-6 Astra 62.7 → 99.9, GPT-6.1 Sol 52.7 → 96.4 and Claude Sonnet 5.5 24.3 → 72.4"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "highlight",
-   "text": "New boards: TIS-100 Bench (16 models; record proximity GPT-6 Astra 78.0, Claude Opus 5.5 77.2, Gemini 4 Argon 76.2) and four more Vals boards: Immigration Bench (Claude Fable 5.1 75.44), CUA-bench (GPT-6 Astra 19.17), Robo-bench (GPT-6.1 Sol 28.33) and Time Horizon Index: KSP (Claude Opus 5.5 91.33)"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "highlight",
-   "text": "Claude Fable 5.2 reaches more boards: #1 on Parallel's search leaderboard (80.1) and on Artificial Analysis' full-HLE page (74.3 at max), #2 on Kaggle Game Arena (546), GPQA Diamond 96 on Epoch; Design Arena Website 1303 → 1353"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "highlight",
-   "text": "Gemini 4 Carbon enters Epoch's Capabilities Index at 169.8, second to Claude Fable 5.2 (173.4 after a re-fit, was 174.2), and leads Kaggle's FACTS suite (78.4; the board now lists 23 models). Artificial Analysis shows a lower cost per task for it (high: $7.76 → $5.48)"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "highlight",
-   "text": "Scale's SWE Atlas v1.1 now covers 28 tracked models (was 16): Claude Fable 5.2 80.5, Claude Opus 5.5 77.4; Claude Fable 5.1 moved from 74.1 to 76.4 on the board. The Remote Labor Index adds DeepSeek V4.1 Flash at 9.58"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "highlight",
-   "text": "Reputation: Claude Fable 5.2 sample 82 → 106 (45% positive, 52% negative); first entry for Gemini 4 Carbon (10 opinions, 55% positive). OpenRouter weekly: DeepSeek V4.1 Flash #1 (55.8T tokens), Hy4 #2 (20.3T); GPT-6.1 Sol and GLM-5.3 enter the top 10"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "summary",
-   "text": "This update: 262 new scores, 406 best-score changes"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_scores",
-   "text": "ERNIE 5.5 Flash Preview gets its first scores (2)"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_scores",
-   "text": "Gemini 4 Hydrogen gets its first scores (31)"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_scores",
-   "text": "Spark X2.6 gets its first scores (1)"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_bench",
-   "text": "New benchmark: Vals Immigration Bench (24 models)"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_bench",
-   "text": "New benchmark: TIS-100 Bench (record proximity) (16 models)"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_bench",
-   "text": "New benchmark: Vals Time Horizon Index: KSP (10 models)"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_bench",
-   "text": "New benchmark: Vals CUA-bench (9 models)"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_bench",
-   "text": "New benchmark: Vals Robo-bench (7 models)"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_bench",
-   "text": "New benchmark: Agents' Last Exam v1.1 (rubric score) (1 model)"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_bench",
-   "text": "+3 more new benchmarks: Multimodal Knowledge Agent (MKA), SWE-sweep, Vending-Bench 2"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "chg",
-   "text": "Claude Haiku 5.5 · ARC-AGI-3: 0.5 → 2.8"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "chg",
-   "text": "Grok 4.7 · ARC-AGI-3: 1.8 → 10"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "chg",
-   "text": "Gemini 3.8 Flash · ARC-AGI-3: 10.4 → 35"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "chg",
-   "text": "Claude Sonnet 5.5 · ARC-AGI-3: 24.3 → 72.4"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "chg",
-   "text": "GPT-6.1 Sol · ARC-AGI-3: 52.7 → 96.4"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "chg",
-   "text": "GPT-6 Astra · ARC-AGI-3: 62.7 → 99.9"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "chg",
-   "text": "GLM-5.3 Flash · OpenRouter weekly tokens: 13.8 → 12"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "chg",
-   "text": "Claude Fable 5.1 · SWE Atlas v1.1 – Codebase QnA: 73.4 → 79"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "chg",
-   "text": "Claude Fable 5.2 · Design Arena · Website: 1303 → 1353"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "chg",
-   "text": "Claude Sonnet 5.5 · SWE Atlas v1.1 – Codebase QnA: 71.8 → 74.2"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "chg",
-   "text": "Claude Opus 5.5 · GPQA Diamond: 91 → 94"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "chg",
-   "text": "GPT-5.6 Terra · Kaggle Game Arena (unified): 192 → 198"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_source",
-   "text": "New source: Vals – Time Horizon Index: KSP",
-   "url": "https://www.vals.ai/benchmarks/time_horizon_index"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "new_source",
-   "text": "New source: Vals – Robo-bench",
-   "url": "https://www.vals.ai/benchmarks/robo_bench"
   }
  ]
 }

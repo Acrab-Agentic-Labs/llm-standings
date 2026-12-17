@@ -159,10 +159,11 @@ Category rankings are used in the heatmap, each category tab and the Size tab. E
 - Old values are not silently overwritten: earlier best scores remain in the dated snapshots and the changelog.
 - Changes made by a benchmark's own publisher, such as a new version or a revised dataset, are logged too, because they replace data.
 
-**Log** (as of 2026-12-13; the live list is in `data/corrections.json`):
+**Log** (as of 2026-12-17; the live list is in `data/corrections.json`):
 
 | Date | Type | What was wrong / changed | Fix |
 |---|---|---|---|
+| 2026-12-17 | Upstream | Epoch AI recomputed its Epoch Capabilities Index after adding models; 67 of the 71 stored values for tracked models moved, the largest by 0.97 (Gemma 4 31B 145.5 to 146.47). | Rows replaced with the current values; GPT-6.3 Astra and Hy4 gained their first ECI values. |
 | 2026-12-13 | Upstream | Epoch AI recomputed its Epoch Capabilities Index after adding models; 64 of the 66 stored values for tracked models moved, most by about 0.1 points, the largest by 1.41 (Gemma 4 31B 144.09 to 145.5). | Rows replaced with the current values; five tracked models gained their first ECI values. |
 | 2026-12-11 | Upstream | Vals AI re-scored its Legal Index on 2026-12-09 using Legal Research Bench v2; all values changed, and Muse Ember 1.1 (76.59), Qwen4-Max (70.71), Hy4 (70.55) and Hy4 flash (68.3) are no longer listed. | Rows updated with the current values; the four rows no longer on the board were removed. |
 | 2026-12-03 | Upstream | Vals AI re-scored its Terminal-Bench-Science board on 2026-12-02, re-attempting tasks that had ended in infrastructure or provider errors (same 70 tasks); 22 of the 44 stored values rose, by up to 10.0 points (GPT-6.2 Astra 71.43 to 81.43), and the Hy4 Preview entry is no longer listed. | Rows replaced with the current values; the Hy4 Preview row was removed. |

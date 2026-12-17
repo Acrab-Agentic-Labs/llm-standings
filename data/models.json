@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-17",
  "models": [
   {
    "id": "qwen3.8-27b",
@@ -802,14 +802,19 @@
    "context": 1000000,
    "aliases": [
     "DS-V4.1-Flash",
+    "DS-V4.1-Flash-1214",
     "DeepSeek V4.1 Flash",
     "DeepSeek V4.1 Flash (max)",
     "DeepSeek V4.1 Flash 1017",
     "DeepSeek V4.1 Flash 1017 (max)",
+    "DeepSeek V4.1 Flash 1214",
     "DeepSeek-V4.1-Flash",
     "DeepSeek-V4.1-Flash-1017",
+    "DeepSeek-V4.1-Flash-1214",
+    "DeepSeek: DeepSeek V4.1 Flash 1214",
     "deepseek-flash",
-    "deepseek-v4.1-flash-1017"
+    "deepseek-v4.1-flash-1017",
+    "deepseek/deepseek-v4.1-flash-1214"
    ],
    "tier": "flagship",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -822,7 +827,8 @@
    "params_active_b": 16,
    "arch": "moe",
    "params_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
-   "line": "flagship"
+   "line": "flagship",
+   "note": "Checkpoint DeepSeek-V4.1-Flash-1214 released 2026-12-14 (DeepSeek news 'DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort'): stronger long-horizon agent and computer-use abilities, parallel tool calls; live on web, app and API with API calls unchanged (deepseek-flash); open weights on Hugging Face and ModelScope under MIT. The Hugging Face size widget shows 763B for both the 1214 and 1017 repositories; DeepSeek has not restated a parameter count for 1214 (552B listed for V4.1 Flash)."
   },
   {
    "id": "deepseek-v4-flash",
@@ -4477,7 +4483,7 @@
    "params_active_b": null,
    "arch": null,
    "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
-   "note": "Successor of Muse Ember 1.0, announced 2026-12-07; closed weights, parameter count not disclosed. Meta Model API id muse-ember-1.1. $0.07 / $0.35 per 1M tokens (cached input $0.002), no long-context premium; free on Meta Model API and partner platforms until 2026-12-15 (list price stored). 1M context. Effort list = generic Meta API values minus 'none' (Meta's charts use max).",
+   "note": "Successor of Muse Ember 1.0, announced 2026-12-07; closed weights, parameter count not disclosed. Meta Model API id muse-ember-1.1. $0.07 / $0.35 per 1M tokens (cached input $0.002), no long-context premium, about 30% cheaper than Ember 1.0; introductory free period 2026-12-08 to 12-15 on Meta Model API and partner platforms has ended, list price applies (OpenRouter lists Meta and Google Vertex at $0.07 / $0.35). 1M context. Effort list = generic Meta API values minus 'none' (Meta's charts use max).",
    "added_by": "import",
    "added": "2026-12-09",
    "hidden": false
@@ -4554,6 +4560,40 @@
    "note": "OpenAI flagship introduced 2026-12-11 ('Introducing GPT-6.3 Astra'); in ChatGPT, Codex and the API as gpt-6.3-astra. $8 / $40 per 1M tokens (cached input $0.40), 1,050,000-token context, reasoning effort low to max, plus a persistent reasoning mode.",
    "added_by": "import",
    "added": "2026-12-13",
+   "hidden": false
+  },
+  {
+   "id": "minicpm5-15b-a2.5b",
+   "name": "MiniCPM5-15B-A2.5B",
+   "vendor": "OpenBMB",
+   "family": "MiniCPM5",
+   "gen": 0,
+   "line": "small",
+   "released": "2026-12-03",
+   "open_weights": true,
+   "efforts": [
+    "none",
+    "default"
+   ],
+   "default_effort": "default",
+   "price_in": null,
+   "price_out": null,
+   "context": 524288,
+   "aliases": [
+    "MiniCPM5 15B A2.5B",
+    "MiniCPM5 15B-A2.5B",
+    "MiniCPM5-15B-A2.5B",
+    "minicpm5-15b-a2.5b",
+    "openbmb/MiniCPM5-15B-A2.5B"
+   ],
+   "tier": "small",
+   "params_total_b": 15,
+   "params_active_b": 2.5,
+   "arch": "moe (28 layers: 1 dense + 27 MoE, 160 routed experts, 16 + 1 shared active)",
+   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+   "note": "Open-weight sparse MoE from OpenBMB (Apache-2.0), released about 2026-12-03 with Base, Midtrain and SFT checkpoints: 15B total / 2.5B active, 524,288-token context, hybrid thinking (on by default, can be disabled), text only. Hosted on the MiniCPM Open Platform (api.modelbest.cn); no list price published.",
+   "added_by": "import",
+   "added": "2026-12-17",
    "hidden": false
   }
  ],
