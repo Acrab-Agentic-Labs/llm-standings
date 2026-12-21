@@ -1,6 +1,140 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "entries": [
+  {
+   "date": "2026-12-21",
+   "kind": "highlight",
+   "text": "New model: Muse Glimmer 1.5 (Meta, released 2026-12-18, 30B dense, open weights under Apache 2.0). Artificial Analysis Intelligence Index v5.1: 31; Vals Index v2.3: 56.78. Vendor-reported model card results added as a separate source."
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "highlight",
+   "text": "New model: Seed 2.2 Turbo (ByteDance, listed in Volcengine Ark's December release notes, closed weights). It replaces Seed 2.1 Turbo as the current model of ByteDance's mid line. First independent result: Arena WebDev 1671.3 (snapshot 2026-12-18)."
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "highlight",
+   "text": "New board: Vending-Bench 3 by Andon Labs, the successor of Vending-Bench 2. GPT-6.3 Astra (max) leads with a business value of $73,596 after 366 simulated days, ahead of Claude Fable 5.2 at $12,961 and GPT-6.2 Sol at $12,368 (top 10 of 19 entries read). Vending-Bench 2 is now marked superseded."
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "highlight",
+   "text": "Design Arena: the 3D board shifted (GPT-6.3 Astra 1578, previously 1632) and adds Gemini Helium (1444) and Mistral 5 Nano (1268). The Blender board lists 38 models again, including several that were missing on 2026-12-19."
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "highlight",
+   "text": "ARC Prize: first verified results for Ergo 1.0, with 87.0% on ARC-AGI-1 and 55.4% on ARC-AGI-2."
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "highlight",
+   "text": "Gemini Helium appears on Surge sudo L7 at 38.3%. Epoch AI's benchmark pages add results for Hy4 (GPQA Diamond 91, FrontierMath 83)."
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "summary",
+   "text": "This update: 59 new scores, 215 best-score changes"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "new_scores",
+   "text": "Muse Glimmer 1.5 gets its first scores (29)"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "new_scores",
+   "text": "Seed 2.2 Turbo gets its first scores (1)"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "new_bench",
+   "text": "New benchmark: Vending-Bench 3 (10 models)"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "chg",
+   "text": "Muse Ember 1.1 · OpenRouter weekly tokens: 19.8 → 9.55"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "chg",
+   "text": "DeepSeek V4.1 Flash · OpenRouter weekly tokens: 75 → 50.7"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "chg",
+   "text": "GLM-5.3 Flash · OpenRouter weekly tokens: 11.7 → 9.17"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "chg",
+   "text": "Kimi K3.1 Pro · OpenRouter weekly tokens: 5.9 → 4.82"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "chg",
+   "text": "Claude Opus 5.5 · OpenRouter weekly tokens: 9.67 → 8.91"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "chg",
+   "text": "GPT-6.3 Astra · Design Arena · 3D Design: 1632 → 1578"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "chg",
+   "text": "GPT-5.6 Terra · Design Arena · Blender 3D (agents): 889 → 918"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "chg",
+   "text": "GPT-6.3 Astra · Design Arena · Website: 1416 → 1372"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "chg",
+   "text": "GPT-6 Luna · OpenRouter weekly tokens: 8.69 → 8.42"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "chg",
+   "text": "Muse Ember · Design Arena · 3D Design: 1300 → 1340"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "chg",
+   "text": "Solar Mini 4 · Design Arena · 3D Design: 1055 → 1023"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "chg",
+   "text": "Muse Wonder · Design Arena · 3D Design: 1366 → 1401"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "new_source",
+   "text": "New source: Andon Labs - Vending-Bench 3",
+   "url": "https://andonlabs.com/evals/vending-bench-3"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "new_source",
+   "text": "New source: Meta - Muse Glimmer 1.5 model card (Hugging Face)",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "new_model",
+   "text": "New model: Seed 2.2 Turbo (ByteDance)",
+   "url": "https://docs.volcengine.com/docs/ark/model-release-announcement?lang=zh"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "new_model",
+   "text": "New model: Muse Glimmer 1.5 (Meta)",
+   "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+  },
   {
    "date": "2026-12-19",
    "kind": "highlight",
@@ -1945,145 +2079,6 @@
    "date": "2026-11-20",
    "kind": "chg",
    "text": "MiniMax M3 · Lech Mazur Creative Story-Writing: -0.294 → -0.389"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "chg",
-   "text": "Muse Spark 1.3 · Lech Mazur Creative Story-Writing: 0.34 → 0.234"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "chg",
-   "text": "A.X-K2 · AutomationBench-AA: 2 → 2.5"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "chg",
-   "text": "Hy4 · OpenRouter weekly tokens: 16 → 13"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "chg",
-   "text": "Gemini 4 Argon · Lech Mazur Creative Story-Writing: 0.551 → 0.454"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "chg",
-   "text": "DeepSeek V4.1 Flash · Lech Mazur Creative Story-Writing: -0.697 → -0.797"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "new_source",
-   "text": "New source: Vals – Autoform-Hard",
-   "url": "https://www.vals.ai/benchmarks/autoform_hard"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "new_source",
-   "text": "New source: Google DeepMind - Gemini 4 Neon model card",
-   "url": "https://deepmind.google/models/model-cards/gemini-4-neon/"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "new_source",
-   "text": "New source: DAYJOB: Tax (Surge AI)",
-   "url": "https://surgehq.ai/benchmarks/dayjob-tax"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "new_source",
-   "text": "New source: sudo L7 (Surge AI)",
-   "url": "https://surgehq.ai/benchmarks/sudo-l7"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "status",
-   "text": "Hy4 flash now open weights",
-   "url": null
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "status",
-   "text": "Hy4 now open weights",
-   "url": null
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "new_model",
-   "text": "New model: Gemini 4 Neon (Google)",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "new_model",
-   "text": "New model: GPT-6.2 Sol (OpenAI)",
-   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "new_model",
-   "text": "New model: GPT-6.2 Astra (OpenAI)",
-   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "highlight",
-   "text": "New model: Qwen4-Max (Alibaba, released 11-16; closed weights, $1.50 / $4.50 per 1M tokens; the launch post states a 2.4T-parameter backbone with 71B active). First results: Artificial Analysis Intelligence Index 43, Vals Index 63.20, Vals Vibe Code Bench 86.66, Terminal-Bench 4.0 48.48 (Vals), NYT Connections 90.8 (Lech Mazur) and Arena WebDev 1749.8. It succeeds Qwen3.8 Max in Alibaba's flagship line, so Qwen3.7 Max leaves the tracked set"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "highlight",
-   "text": "New model: Hy4 flash (Tencent, released 11-16; 224B total / 12B active parameters; weights are not public, Tencent says it plans to open-source the model). First results: Plotly DataAnalyticsBench 39 of 43, Design Arena Website 1233 and Game Dev 1224"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "highlight",
-   "text": "New model: Raon-1 mini preview (KRAFTON; 28.8B total / 4.3B active parameters, Apache-2.0 open weights; released 10-21 according to press reports). So far only vendor-reported results from its model card: GPQA Diamond 84.3, AIME 2026 93.3, LiveCodeBench 81.6, SWE-bench Verified 70.8"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "highlight",
-   "text": "Terminal-Bench 4.1 board grows from 42 to 46 entries: Gemini 4 Carbon enters third at 64.5, behind Claude Opus 5.5 and Claude Fable 5.2 (both 65.8); also new are Gemini 4 Hydrogen 56.4, Gemini 4 Argon 55.5 (all three with Antigravity CLI) and Muse Wonder 47.0"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "highlight",
-   "text": "Arena WebDev moved to its 11-15 snapshot: Claude Fable 5.2 1837.8 → 1826.0. Design Arena's Blender board, which is marked preliminary, shows every tracked entry 35 to 46 points lower than on 11-15 (Claude Opus 5.5 1411 → 1368, GPT-6 Astra 1410 → 1367). Parallel's search leaderboard: GPT-6.1 Terra 69.7 → 69.2 after a re-evaluation on 11-14"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "highlight",
-   "text": "Scale Labs: SWE Atlas v1.1 adds Beam 1.0 (34.72) and now prints two decimals, so 99 stored best scores were refined by at most 0.05; Humanity's Last Exam (Diamond) adds Muse Ember (22.0). ARC Prize adds an entry listed as Mercury 3 Preview (ARC-AGI-1 88.5 and ARC-AGI-2 61.8 at high effort) and ARC-AGI-3 results for Inkling 2 Small (2.6 with the Provider Adapter harness, which ARC Prize notes as a partial run)"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "highlight",
-   "text": "Status: Inception's documentation now says the Mercury API is winding down and stays available through 2026-12-28; Parallel's search leaderboard no longer lists Mercury 3 (the stored 63.6 of 11-13 is kept with its date). Hy4's weights are still not public. Correction: the description of the archived Vals Vibe Code Bench 1-100 v1 was rewritten from Vals' page"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "highlight",
-   "text": "Reputation: Claude Fable 5.2 sample 123 → 145 (41% positive, 55% negative; 11 of the reports come from the Claude Code issue tracker); Gemini 4 Hydrogen 11 → 13 (62% positive). OpenRouter weekly (data through 11-16): DeepSeek V4.1 Flash #1 (61.2T tokens), Hy4 #2 (16T); GLM-5.3 re-enters the top 10 at #9 and Kimi K3.1 Pro leaves it"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "summary",
-   "text": "This update: 58 new scores, 293 best-score changes"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "new_scores",
-   "text": "Hy4 flash gets its first scores (3)"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "new_scores",
-   "text": "Qwen4-Max gets its first scores (22)"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "new_scores",
-   "text": "Raon-1 mini preview gets its first scores (13)"
   }
  ]
 }

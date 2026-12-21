@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "sentiment": [
   {
    "model": "claude-sonnet-5.5",
@@ -3958,123 +3958,6 @@
    "quotes_withheld": 2
   },
   {
-   "model": "gemini-helium",
-   "pos": 0.62,
-   "neg": 0.38,
-   "neu": 0.0,
-   "n_samples": 8,
-   "channels": [
-    "hn"
-   ],
-   "aspects": {
-    "coding": 0.0,
-    "agent": 0.3,
-    "writing": null,
-    "reasoning": -0.2,
-    "speed": 0.7,
-    "cost": 0.4,
-    "stability": null,
-    "instruction": null,
-    "hallucination": null
-   },
-   "praise": [
-    "best Google model on one team's multi-agent Minecraft benchmark (one report)",
-    "fast output, about 100 tok/s for one user",
-    "excellent results for detailed phonetic labelling with tools (one report)",
-    "good value next to Neon (one report)"
-   ],
-   "complaints": [
-    "felt weaker than Hydrogen in the Gemini app for one user",
-    "app switched users from Hydrogen without notice; higher usage for one user",
-    "many retries and errors in one user's image-to-HTML evaluation",
-    "below Opus 5.5 on one user's storytelling benchmark"
-   ],
-   "quotes": [
-    {
-     "text": "we found Helium to be the best performing Google model.",
-     "url": "https://news.ycombinator.com/item?id=50953733",
-     "channel": "hn",
-     "date": "2026-12-18",
-     "note": "team's multi-agent Minecraft benchmark"
-    },
-    {
-     "text": "I couldn't believe Helium's speed when I switched over to it",
-     "url": "https://news.ycombinator.com/item?id=50956091",
-     "channel": "hn",
-     "date": "2026-12-18"
-    },
-    {
-     "text": "It's very close Neon in terms of production quality and story telling",
-     "url": "https://news.ycombinator.com/item?id=50953739",
-     "channel": "hn",
-     "date": "2026-12-18",
-     "note": "DuoBench; commenter says it is not on par with Opus 5.5"
-    }
-   ],
-   "summary": "Mixed early Hacker News evidence in the first day after launch (8 first-hand opinions). Users report a strong result on one team's multi-agent benchmark, high output speed, good results for phonetic labelling and good value next to Gemini Neon. Critical and mixed reports say it felt weaker than Hydrogen after the Gemini app switched models without notice, that it needed many retries in one image-to-HTML evaluation, and that it trails Opus 5.5 on one storytelling benchmark. Most launch-thread comments discuss the element-based names, pricing and benchmarks without stated own use; those are not counted.",
-   "sample_breakdown": "8 first-hand opinions from Hacker News, 12-18..12-19: launch thread 50953587 (blog.google post, 531 comments) found through exact-word comment search 'helium' since 2026-12-18 (91 hits, all read). 4 positive (50953733, 50956091, 50958512, 50958547), 2 mixed (50953739, 50956069), 2 negative (50957325, 50956494). 50958547 states a preference with limited detail on own use. Not counted: naming jokes, pricing and benchmark remarks without own use, a model swap noted without a verdict (50960532, 50954799), a benchmark reply of unclear direction. One counted comment with profanity is not quoted. Reddit could not be read (blocked).",
-   "date": "2026-12-19",
-   "method": "Claude reading HN via Algolia API (search_by_date comment search and item API); mixed counted as 0.5 positive + 0.5 negative",
-   "quotes_withheld": 1
-  },
-  {
-   "model": "mistral-5-nano",
-   "pos": 0.94,
-   "neg": 0.06,
-   "neu": 0.0,
-   "n_samples": 8,
-   "channels": [
-    "hn"
-   ],
-   "aspects": {
-    "coding": 0.4,
-    "agent": 0.3,
-    "writing": null,
-    "reasoning": 0.3,
-    "speed": 0.6,
-    "cost": 0.5,
-    "stability": null,
-    "instruction": null,
-    "hallucination": null
-   },
-   "praise": [
-    "runs locally on consumer hardware: about 25 to 32 tok/s with RAM offload, near 100 tok/s on one RTX 3090 with a custom runtime (several reports)",
-    "on the speed-quality frontier in one user's evals, better than Qwen4 though slower",
-    "worked well in a harness building a small web page (one report)",
-    "used with Qwen4 for security testing on the user's own systems (one report)"
-   ],
-   "complaints": [
-    "prompt processing could be faster (one report)",
-    "still mid-evaluation against Qwen4 on one user's tabular benchmark"
-   ],
-   "quotes": [
-    {
-     "text": "From my evals, Mistral 5 Nano is on the Pareto frontier.",
-     "url": "https://news.ycombinator.com/item?id=50945511",
-     "channel": "hn",
-     "date": "2026-12-18"
-    },
-    {
-     "text": "I run mistral 5 nano with only 8GB of vram, at ~25t/s.",
-     "url": "https://news.ycombinator.com/item?id=50961056",
-     "channel": "hn",
-     "date": "2026-12-19"
-    },
-    {
-     "text": "Just got it running with native weights on my machine",
-     "url": "https://news.ycombinator.com/item?id=50945349",
-     "channel": "hn",
-     "date": "2026-12-18",
-     "note": "launch thread"
-    }
-   ],
-   "summary": "Positive early Hacker News evidence in the first two days after the open-weight preview (8 first-hand opinions). Users mainly report that the 95B model runs locally on consumer GPUs with memory offload at usable speed, near 100 tok/s on one RTX 3090 with a custom runtime, that it sits on the speed-quality frontier ahead of Qwen4 in one user's evals, and that it handled a small web-page build. Mixed notes say prompt processing could be faster and one comparison with Qwen4 is still in progress. Comments on Mistral 5 Flash (3 first-hand) are too few for an entry; license and strategy remarks are not counted.",
-   "sample_breakdown": "8 first-hand opinions from Hacker News, 12-17..12-19: launch thread 50940325 ('Mistral 5 Nano and Flash', 390 comments; item API plus in-thread searches 'my' (45 hits) and 'tried' (11 hits)), Show HN thread 50956530 (chonk.cpp, 82 comments) and comment search 'mistral' since 2026-12-18. 6 positive (50945511, 50961056, 50945349, 50946788, 50956533, 50945543), 2 mixed or neutral (50943869 mid-evaluation, 50959969 security use without verdict). 50945349, 50946788 and 50945543 name the model through the thread context. Not counted: load-only tests (50945703), plans to try, cost estimates without own use (50940648), a privacy remark about Mistral's platform (50947923), unspecified Mistral 5 variants (50956425). Reddit could not be read (blocked).",
-   "date": "2026-12-19",
-   "method": "Claude reading HN via Algolia API; mixed counted as 0.5 positive + 0.5 negative",
-   "quotes_withheld": 0
-  },
-  {
    "model": "deepseek-v4.1-flash",
    "pos": 0.68,
    "neg": 0.17,
@@ -4183,11 +4066,154 @@
    "quotes_withheld": 1
   },
   {
-   "model": "gpt-6.3-astra",
+   "model": "gemini-helium",
    "pos": 0.73,
    "neg": 0.27,
    "neu": 0.0,
-   "n_samples": 69,
+   "n_samples": 13,
+   "channels": [
+    "hn"
+   ],
+   "aspects": {
+    "coding": 0.2,
+    "agent": 0.3,
+    "writing": null,
+    "reasoning": -0.2,
+    "speed": 0.7,
+    "cost": 0.5,
+    "stability": null,
+    "instruction": null,
+    "hallucination": null
+   },
+   "praise": [
+    "best Google model on one team's multi-agent Minecraft benchmark (one report)",
+    "fast output, about 100 tok/s for one user",
+    "excellent results for detailed phonetic labelling with tools (one report)",
+    "good value next to Neon (one report)",
+    "good results and easy on quota for one user (since 12-19)",
+    "fast and cheap next to Neon; used for implementation in multi-model workflows (reports since 12-19)",
+    "preferred over a Claude subscription by one user who switched (since 12-19)"
+   ],
+   "complaints": [
+    "felt weaker than Hydrogen in the Gemini app for one user",
+    "app switched users from Hydrogen without notice; higher usage for one user",
+    "many retries and errors in one user's image-to-HTML evaluation",
+    "below Opus 5.5 on one user's storytelling benchmark"
+   ],
+   "quotes": [
+    {
+     "text": "we found Helium to be the best performing Google model.",
+     "url": "https://news.ycombinator.com/item?id=50953733",
+     "channel": "hn",
+     "date": "2026-12-18",
+     "note": "team's multi-agent Minecraft benchmark"
+    },
+    {
+     "text": "I couldn't believe Helium's speed when I switched over to it",
+     "url": "https://news.ycombinator.com/item?id=50956091",
+     "channel": "hn",
+     "date": "2026-12-18"
+    },
+    {
+     "text": "It's very close Neon in terms of production quality and story telling",
+     "url": "https://news.ycombinator.com/item?id=50953739",
+     "channel": "hn",
+     "date": "2026-12-18",
+     "note": "DuoBench; commenter says it is not on par with Opus 5.5"
+    },
+    {
+     "text": "Been using Gemini Helium lately and it's honestly been great",
+     "url": "https://news.ycombinator.com/item?id=50964412",
+     "channel": "hn",
+     "date": "2026-12-19"
+    }
+   ],
+   "summary": "Mostly positive early Hacker News evidence in the first three days after launch (13 first-hand opinions). Users report a strong result on one team's multi-agent benchmark, high output speed, good results for phonetic labelling, good value next to Gemini Neon and, since 12-19, light quota use and a role as the fast, cheap implementation model in multi-model workflows. Critical and mixed reports say it felt weaker than Hydrogen after the Gemini app switched models without notice, that it needed many retries in one image-to-HTML evaluation, and that it trails Opus 5.5 on one storytelling benchmark. Comments on the element-based names, pricing and benchmarks without stated own use are not counted.",
+   "sample_breakdown": "8 first-hand opinions from Hacker News, 12-18..12-19: launch thread 50953587 (blog.google post, 531 comments) found through exact-word comment search 'helium' since 2026-12-18 (91 hits, all read). 4 positive (50953733, 50956091, 50958512, 50958547), 2 mixed (50953739, 50956069), 2 negative (50957325, 50956494). 50958547 states a preference with limited detail on own use. Not counted: naming jokes, pricing and benchmark remarks without own use, a model swap noted without a verdict (50960532, 50954799), a benchmark reply of unclear direction. One counted comment with profanity is not quoted. Reddit could not be read (blocked). 12-21 update: 5 new first-hand opinions from Hacker News, 12-19..12-21: comment search 'helium' since 2026-12-19 00:00 UTC (32 hits, all read) and 'gemini' since 12-19 05:00 UTC. 4 positive (50964412, 50963236, 50981988, 50984175), 1 mixed (50968183). Not counted: naming jokes, price lists and cost-per-task remarks without own use (50962408, 50963242, 50976370), plans or hopes (50973384, 50961423), questions, and matches about helium gas or a browser.",
+   "date": "2026-12-21",
+   "method": "Claude reading HN via Algolia API (search_by_date comment search and item API); mixed counted as 0.5 positive + 0.5 negative; 12-21: HN Algolia search_by_date comment search 'helium' and 'gemini'; old sample merged at its original ratio",
+   "quotes_withheld": 1
+  },
+  {
+   "model": "mistral-5-nano",
+   "pos": 0.91,
+   "neg": 0.09,
+   "neu": 0.0,
+   "n_samples": 11,
+   "channels": [
+    "hn"
+   ],
+   "aspects": {
+    "coding": 0.4,
+    "agent": 0.3,
+    "writing": null,
+    "reasoning": 0.3,
+    "speed": 0.6,
+    "cost": 0.5,
+    "stability": null,
+    "instruction": null,
+    "hallucination": -0.2
+   },
+   "praise": [
+    "runs locally on consumer hardware: about 25 to 32 tok/s with RAM offload, near 100 tok/s on one RTX 3090 with a custom runtime (several reports)",
+    "on the speed-quality frontier in one user's evals, better than Qwen4 though slower",
+    "worked well in a harness building a small web page (one report)",
+    "used with Qwen4 for security testing on the user's own systems (one report)",
+    "caught more bugs than DeepSeek and Astra in one user's early code-review tests (since 12-19)",
+    "used in production on two DGX Spark units; easy self-hosted setup for one team (since 12-19)"
+   ],
+   "complaints": [
+    "prompt processing could be faster (one report)",
+    "still mid-evaluation against Qwen4 on one user's tabular benchmark",
+    "mostly accurate outage diagnosis, but its summaries reported log warnings that did not exist (one report since 12-19)"
+   ],
+   "quotes": [
+    {
+     "text": "From my evals, Mistral 5 Nano is on the Pareto frontier.",
+     "url": "https://news.ycombinator.com/item?id=50945511",
+     "channel": "hn",
+     "date": "2026-12-18"
+    },
+    {
+     "text": "I run mistral 5 nano with only 8GB of vram, at ~25t/s.",
+     "url": "https://news.ycombinator.com/item?id=50961056",
+     "channel": "hn",
+     "date": "2026-12-19"
+    },
+    {
+     "text": "Just got it running with native weights on my machine",
+     "url": "https://news.ycombinator.com/item?id=50945349",
+     "channel": "hn",
+     "date": "2026-12-18",
+     "note": "launch thread"
+    },
+    {
+     "text": "mistral 5 nano is doing really really well",
+     "url": "https://news.ycombinator.com/item?id=50966962",
+     "channel": "hn",
+     "date": "2026-12-19",
+     "note": "code-review tool"
+    },
+    {
+     "text": "Mistral 5 Nano: works mostly OK so far.",
+     "url": "https://news.ycombinator.com/item?id=50976297",
+     "channel": "hn",
+     "date": "2026-12-20",
+     "note": "outage root-causing; commenter adds its writing needs checking"
+    }
+   ],
+   "summary": "Positive early Hacker News evidence in the first four days after the open-weight preview (11 first-hand opinions). Users mainly report that the 95B model runs locally on consumer GPUs with memory offload at usable speed, near 100 tok/s on one RTX 3090 with a custom runtime, that it sits on the speed-quality frontier ahead of Qwen4 in one user's evals, that it handled a small web-page build and, since 12-19, that it did well in one user's code-review tests and runs in production for one team. Mixed notes say prompt processing could be faster, one comparison with Qwen4 is still in progress, and one user found invented log warnings in its outage summaries. Comments on Mistral 5 Flash (7 first-hand) are too few for an entry; license and strategy remarks are not counted.",
+   "sample_breakdown": "8 first-hand opinions from Hacker News, 12-17..12-19: launch thread 50940325 ('Mistral 5 Nano and Flash', 390 comments; item API plus in-thread searches 'my' (45 hits) and 'tried' (11 hits)), Show HN thread 50956530 (chonk.cpp, 82 comments) and comment search 'mistral' since 2026-12-18. 6 positive (50945511, 50961056, 50945349, 50946788, 50956533, 50945543), 2 mixed or neutral (50943869 mid-evaluation, 50959969 security use without verdict). 50945349, 50946788 and 50945543 name the model through the thread context. Not counted: load-only tests (50945703), plans to try, cost estimates without own use (50940648), a privacy remark about Mistral's platform (50947923), unspecified Mistral 5 variants (50956425). Reddit could not be read (blocked). 12-21 update: 3 new first-hand opinions from Hacker News, 12-19..12-20: comment search 'mistral 5' since 2026-12-19 05:00 UTC (18 hits) and the 'Mistral 5 Architecture Notes' thread (50952276, 48 comments). 2 positive (50966962, 50982575 naming NemoChonk Nano), 1 mixed (50976297). Not counted: hardware-speed reports that do not say whether Nano or Flash was run (e.g. 50980314, 50981275, 50981976, 50983437, 50984434, 50984705), a runtime comparison (50969890), recommendations without own use (50974614, 50963727), a weight-audit remark (50981312).",
+   "date": "2026-12-21",
+   "method": "Claude reading HN via Algolia API; mixed counted as 0.5 positive + 0.5 negative; 12-21: HN Algolia search_by_date and item API; old sample merged at its original ratio",
+   "quotes_withheld": 0
+  },
+  {
+   "model": "gpt-6.3-astra",
+   "pos": 0.74,
+   "neg": 0.26,
+   "neu": 0.0,
+   "n_samples": 73,
    "channels": [
     "hn"
    ],
@@ -4213,7 +4239,9 @@
     "fast voice transcription and helpful performance work on an app (one report each since 12-13)",
     "quick UI, web-effect and game builds in Codex (several reports since 12-15)",
     "more methodical research than web search (one report since 12-15)",
-    "solved a customer issue other models missed (one report since 12-17)"
+    "solved a customer issue other models missed (one report since 12-17)",
+    "impressive self-chosen demo written by an agent running it (one report since 12-19)",
+    "preferred for multi-round code review before commits (one report since 12-19)"
    ],
    "complaints": [
     "about 40 minutes of work before hitting the usage limit on the $20 ChatGPT plan (one report)",
@@ -4228,7 +4256,8 @@
     "mediocre concept art (one report since 12-15)",
     "only 13 of 70 CT reports free of major errors on one radiology benchmark, though best of the models tested (benchmark author, 12-16)",
     "a refusal on a database task described as unnecessary (one report since 12-17)",
-    "regression on long-horizon work compared with an older OpenAI model for one user (since 12-17)"
+    "regression on long-horizon work compared with an older OpenAI model for one user (since 12-17)",
+    "gets stuck and cannot work autonomously for one user who still calls it a favourite (since 12-19)"
    ],
    "quotes": [
     {
@@ -4308,11 +4337,72 @@
      "note": "software work"
     }
    ],
-   "summary": "Mostly positive Hacker News evidence in the first week after launch (69 first-hand opinions). Users report a clear step up over GPT-6.2 Astra in coding, strong 3D modeling, rigging and browser-game building in Codex, and in several reports lower quota use or API cost than Claude for comparable 3D or data work; others note fast voice transcription and help with math research. Critical and mixed reports describe usage limits (about 40 minutes on the $20 plan, one movie prompt using up an evening's allowance), early stopping on an ambitious task, body and leg animation in generated videos that still looks unrealistic, and several commenters who call the showcased demo videos generic-looking. Since 12-13, 34 more opinions came mainly from a discussion of a blog post on its video and 3D abilities. Pricing, benchmark and strategy comments without stated own use are not counted. Since 12-15, 11 more Hacker News opinions (6 positive, 3 negative, 2 mixed): users report fast UI and web-effect builds in Codex, music arrangement work and deeper research than web search; critical reports describe a smaller usable context and lower quality on software work for one user, mediocre concept art, and an attributed radiology benchmark in which it wrote 13 clean reports out of 70 while leading the tested models. Since 12-17, 4 more Hacker News opinions (1 positive, 2 mixed, 1 negative): one user reports it alone solved a customer issue, others praise its visual abilities but report a regression on long-horizon work and an unnecessary refusal.",
-   "sample_breakdown": "20 first-hand opinions from Hacker News, 2026-12-11..12-12: launch thread 50857431 (openai.com post, 969 comments), found through comment searches 'tried', 'codex', 'worse' and 'my' within the thread. 13 positive (50867209, 50865667, 50862111, 50867891, 50867363, 50859757, 50865282, 50863943, 50864164, 50861327, 50868661, 50865324, 50862682), 2 negative (50863682 usage limit, 50861458), 5 mixed (50858998, 50864986, 50864858, 50864237, 50862577). Not counted: comments that do not name the model (50859001, 50858806, 50861052), a general remark about Astra models (50857868), second-hand reports, and pricing, benchmark and strategy discussion. One counted opinion containing an allegation is not quoted. 12-15 update: 34 new first-hand opinions from Hacker News, 12-13..12-15: thread 50899404 ('GPT-6.3 Astra is a beast at video creation and 3D modeling', all comments in the search index read) plus comment search 'Astra' and 'GPT-6.3' since 2026-12-13 00:00 UTC. 23 positive (50900769, 50900744, 50900723, 50900705, 50900689, 50900684, 50900683, 50900518, 50900365, 50900362, 50900347, 50900456, 50899945, 50899969, 50900110, 50899808, 50899645, 50899402, 50899236, 50898267, 50895214, 50875425, 50871332), 5 mixed (50900696, 50899965, 50899863, 50890911, 50897742), 6 negative (50900750 usage limit; 50900467, 50900567, 50900063, 50900787, 50900354 criticism of the demo output). Not counted: second-hand reports (50900658, 50900187), questions, link lists, benchmark tables without own use, interface remarks about a third-party site, and comments that do not name the model. Five newly counted comments containing profanity, insults or a speculative allegation are not quoted. 12-17 update: 11 new first-hand opinions from Hacker News, 12-15..12-17: comment searches 'GPT-6.3' (28 hits, all read) and 'Astra' since 2026-12-15 00:00 UTC (windowed by day; partly truncated pages). 6 positive (50926248, 50910854, 50912364, 50912068, 50912341, 50930202), 3 negative (50901452, 50912388, 50920404), 2 mixed (50901230, 50917778). Not counted: benchmark and radiology-article discussion without own use, questions, second-hand reports, comments not naming the version, and pricing or strategy remarks. Three newly counted comments with profanity, an allegation of misconduct or an allegation about unsafe behaviour are not quoted. Reddit could not be read (blocked). 12-19 update: 4 new first-hand opinions from Hacker News, 12-17..12-18: comment search 'GPT-6.3' since 2026-12-17 05:00 UTC (8 hits, all read). 1 positive (50946222), 2 mixed (50934511, 50934089), 1 negative (50934146). Not counted: relayed posts (50942729, 50940276) and comments without own use.",
-   "date": "2026-12-19",
-   "method": "HN Algolia comment search within the launch thread (queries 'tried', 'codex', 'worse', 'my'); individual comments checked through the item API; mixed counted as 0.5 positive + 0.5 negative; the Artificial Analysis article thread and Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read; 12-15: HN Algolia comment search (search_by_date) from 2026-12-13 00:00 UTC and the full comment list of thread 50899404; comments already counted on 12-13 excluded; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN item API text; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-19: HN Algolia search_by_date comment search 'GPT-6.3'; old sample merged at its original ratio",
-   "quotes_withheld": 9
+   "summary": "Mostly positive Hacker News evidence in the first week after launch (73 first-hand opinions). Users report a clear step up over GPT-6.2 Astra in coding, strong 3D modeling, rigging and browser-game building in Codex, and in several reports lower quota use or API cost than Claude for comparable 3D or data work; others note fast voice transcription and help with math research. Critical and mixed reports describe usage limits (about 40 minutes on the $20 plan, one movie prompt using up an evening's allowance), early stopping on an ambitious task, body and leg animation in generated videos that still looks unrealistic, and several commenters who call the showcased demo videos generic-looking. Since 12-13, 34 more opinions came mainly from a discussion of a blog post on its video and 3D abilities. Pricing, benchmark and strategy comments without stated own use are not counted. Since 12-15, 11 more Hacker News opinions (6 positive, 3 negative, 2 mixed): users report fast UI and web-effect builds in Codex, music arrangement work and deeper research than web search; critical reports describe a smaller usable context and lower quality on software work for one user, mediocre concept art, and an attributed radiology benchmark in which it wrote 13 clean reports out of 70 while leading the tested models. Since 12-17, 4 more Hacker News opinions (1 positive, 2 mixed, 1 negative): one user reports it alone solved a customer issue, others praise its visual abilities but report a regression on long-horizon work and an unnecessary refusal. Since 12-19, 4 more Hacker News opinions (3 positive, 1 mixed): users report an impressive agent-written demo, use for code review before commits and stronger results than Opus in one user's tests; one user reports it gets stuck without guidance. Andon Labs' Vending-Bench 3 authors report it in first place on that benchmark (not counted as an opinion).",
+   "sample_breakdown": "20 first-hand opinions from Hacker News, 2026-12-11..12-12: launch thread 50857431 (openai.com post, 969 comments), found through comment searches 'tried', 'codex', 'worse' and 'my' within the thread. 13 positive (50867209, 50865667, 50862111, 50867891, 50867363, 50859757, 50865282, 50863943, 50864164, 50861327, 50868661, 50865324, 50862682), 2 negative (50863682 usage limit, 50861458), 5 mixed (50858998, 50864986, 50864858, 50864237, 50862577). Not counted: comments that do not name the model (50859001, 50858806, 50861052), a general remark about Astra models (50857868), second-hand reports, and pricing, benchmark and strategy discussion. One counted opinion containing an allegation is not quoted. 12-15 update: 34 new first-hand opinions from Hacker News, 12-13..12-15: thread 50899404 ('GPT-6.3 Astra is a beast at video creation and 3D modeling', all comments in the search index read) plus comment search 'Astra' and 'GPT-6.3' since 2026-12-13 00:00 UTC. 23 positive (50900769, 50900744, 50900723, 50900705, 50900689, 50900684, 50900683, 50900518, 50900365, 50900362, 50900347, 50900456, 50899945, 50899969, 50900110, 50899808, 50899645, 50899402, 50899236, 50898267, 50895214, 50875425, 50871332), 5 mixed (50900696, 50899965, 50899863, 50890911, 50897742), 6 negative (50900750 usage limit; 50900467, 50900567, 50900063, 50900787, 50900354 criticism of the demo output). Not counted: second-hand reports (50900658, 50900187), questions, link lists, benchmark tables without own use, interface remarks about a third-party site, and comments that do not name the model. Five newly counted comments containing profanity, insults or a speculative allegation are not quoted. 12-17 update: 11 new first-hand opinions from Hacker News, 12-15..12-17: comment searches 'GPT-6.3' (28 hits, all read) and 'Astra' since 2026-12-15 00:00 UTC (windowed by day; partly truncated pages). 6 positive (50926248, 50910854, 50912364, 50912068, 50912341, 50930202), 3 negative (50901452, 50912388, 50920404), 2 mixed (50901230, 50917778). Not counted: benchmark and radiology-article discussion without own use, questions, second-hand reports, comments not naming the version, and pricing or strategy remarks. Three newly counted comments with profanity, an allegation of misconduct or an allegation about unsafe behaviour are not quoted. Reddit could not be read (blocked). 12-19 update: 4 new first-hand opinions from Hacker News, 12-17..12-18: comment search 'GPT-6.3' since 2026-12-17 05:00 UTC (8 hits, all read). 1 positive (50946222), 2 mixed (50934511, 50934089), 1 negative (50934146). Not counted: relayed posts (50942729, 50940276) and comments without own use. 12-21 update: 4 new first-hand opinions from Hacker News, 12-19..12-20: comment search 'GPT-6.3' since 2026-12-19 05:00 UTC (9 hits, all read) and 'astra'. 3 positive (50966066, 50980004, 50980254), 1 mixed (50979235). Not counted: second-hand remarks (50984129), benchmark authors' statement (50982986), comments without a verdict (50977541, 50975793, 50962019) and comments that do not name the version. One newly counted comment with an insult toward the model is not quoted.",
+   "date": "2026-12-21",
+   "method": "HN Algolia comment search within the launch thread (queries 'tried', 'codex', 'worse', 'my'); individual comments checked through the item API; mixed counted as 0.5 positive + 0.5 negative; the Artificial Analysis article thread and Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read; 12-15: HN Algolia comment search (search_by_date) from 2026-12-13 00:00 UTC and the full comment list of thread 50899404; comments already counted on 12-13 excluded; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN item API text; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-19: HN Algolia search_by_date comment search 'GPT-6.3'; old sample merged at its original ratio; 12-21: HN Algolia search_by_date comment search 'GPT-6.3' and 'astra'",
+   "quotes_withheld": 10
+  },
+  {
+   "model": "muse-glimmer-1.5",
+   "pos": 0.83,
+   "neg": 0.17,
+   "neu": 0.0,
+   "n_samples": 18,
+   "channels": [
+    "hn"
+   ],
+   "aspects": {
+    "coding": 0.5,
+    "agent": 0.2,
+    "writing": 0.4,
+    "reasoning": 0.3,
+    "speed": 0.6,
+    "cost": null,
+    "stability": -0.2,
+    "instruction": -0.2,
+    "hallucination": -0.1
+   },
+   "praise": [
+    "runs locally on one 24 GB GPU: about 70 to 90 tok/s on an RTX 3090 or 4090, up to 524k context loaded (several reports)",
+    "clear step up from Muse Glimmer 1.0 (several reports)",
+    "good C++ and Swift code in local tests (reports)",
+    "better writing than Qwen models for some users",
+    "best result one user had seen from a model this size on an Ada/SPARK benchmark",
+    "high throughput under concurrency on one DGX Spark (one report)"
+   ],
+   "complaints": [
+    "still weak for image-to-HTML work in one evaluation, though much better than 1.0",
+    "instruction-following problems and loops past about 200k tokens for one user",
+    "basic mistakes in one user's Codenames spymaster test, below Qwen4 35B-A3B",
+    "slower than Qwen4 35B-A3B, especially on long contexts (reports)"
+   ],
+   "quotes": [
+    {
+     "text": "It's definitely a contender for a local daily driver",
+     "url": "https://news.ycombinator.com/item?id=50960538",
+     "channel": "hn",
+     "date": "2026-12-19"
+    },
+    {
+     "text": "Amazing model - runs at 70t/s on my 3090.",
+     "url": "https://news.ycombinator.com/item?id=50966121",
+     "channel": "hn",
+     "date": "2026-12-19"
+    },
+    {
+     "text": "I'd still put it in the category of \"barely usable\"",
+     "url": "https://news.ycombinator.com/item?id=50959305",
+     "channel": "hn",
+     "date": "2026-12-18",
+     "note": "image-to-HTML evaluation; commenter calls it a huge improvement over 1.0"
+    }
+   ],
+   "summary": "Mostly positive early Hacker News evidence in the first three days after the open-weight release (18 first-hand opinions). Users report that the 30B dense model runs on a single consumer GPU at about 70 to 90 tok/s with very long context, that it is a clear step up from Muse Glimmer 1.0, and that it writes good code and prose for its size; one user reports the best Ada/SPARK result they have seen from a model this size. Critical and mixed reports describe weak image-to-HTML output, instruction-following problems and loops at very long context, basic mistakes in a word-game test, and lower speed than Qwen4 35B-A3B. License, strategy and benchmark comments without stated own use are not counted.",
+   "sample_breakdown": "18 first-hand opinions from Hacker News, 12-18..12-20: launch thread 50957517 (research.meta.ai post; item API, read in two parts as of 12-20 02:09 UTC, plus later reply 50982798) and comment search 'glimmer' since 2026-12-20. 13 positive (50960161, 50960538, 50960559, 50960984, 50961452, 50962209, 50962442, 50962932, 50966121, 50966177, 50969841, 50970602, 50982798), 4 mixed (50959305, 50962316, 50968044, 50969733), 1 negative (50963343). Not counted: loading or tooling reports without a verdict (50959168, 50959648, 50962625), comments about Glimmer 1.0 (50959595), a comment of unclear version (50969202), second-hand impressions and recommendations (50978967, 50974223, 50974449). One counted comment with mild profanity is not quoted.",
+   "date": "2026-12-21",
+   "method": "Claude reading HN via Algolia API (item API and search_by_date comment search); mixed counted as 0.5 positive + 0.5 negative; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read",
+   "quotes_withheld": 1
   }
  ],
  "signals": [
@@ -4771,128 +4861,128 @@
   {
    "model": "deepseek-v4.1-flash",
    "signal": "openrouter_rank_week",
-   "value": 1,
+   "value": 2,
    "unit": "rank",
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-17; separate listings 'DeepSeek V4.1 Flash 1214' (#2, 63.6T, new) and 'DeepSeek V4.1 Flash' (#4, 12T, -4%)"
+   "note": "weekly top models, data through 2026-12-20; listed as 'DeepSeek V4.1 Flash 1017'; separate listings 'DeepSeek V4.1 Flash 1214' (#1, 110T, new) and 'DeepSeek V4.1 Flash' (#3, 11.6T, -7%)"
   },
   {
    "model": "deepseek-v4.1-flash",
    "signal": "openrouter_tokens_week",
-   "value": 75,
+   "value": 50.7,
    "unit": "T tokens",
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "source": "openrouter-rankings",
-   "note": "+7% week over week"
+   "note": "-40% week over week"
   },
   {
    "model": "muse-ember-1.1",
    "signal": "openrouter_rank_week",
-   "value": 3,
+   "value": 4,
    "unit": "rank",
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-17; listed as 'Muse Ember 1.1 (free)'"
+   "note": "weekly top models, data through 2026-12-20; listed as 'Muse Ember 1.1 (free)'"
   },
   {
    "model": "muse-ember-1.1",
    "signal": "openrouter_tokens_week",
-   "value": 19.8,
+   "value": 9.55,
    "unit": "T tokens",
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "source": "openrouter-rankings",
-   "note": "+365% week over week"
+   "note": "-34% week over week"
   },
   {
    "model": "glm-5.3-flash",
    "signal": "openrouter_rank_week",
    "value": 5,
    "unit": "rank",
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-17"
+   "note": "weekly top models, data through 2026-12-20"
   },
   {
    "model": "glm-5.3-flash",
    "signal": "openrouter_tokens_week",
-   "value": 11.7,
+   "value": 9.17,
    "unit": "T tokens",
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "source": "openrouter-rankings",
-   "note": "-15% week over week"
+   "note": "-38% week over week"
   },
   {
    "model": "claude-opus-5.5",
    "signal": "openrouter_rank_week",
    "value": 6,
    "unit": "rank",
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-17"
+   "note": "weekly top models, data through 2026-12-20"
   },
   {
    "model": "claude-opus-5.5",
    "signal": "openrouter_tokens_week",
-   "value": 9.67,
+   "value": 8.91,
    "unit": "T tokens",
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "source": "openrouter-rankings",
-   "note": "-13% week over week"
+   "note": "-23% week over week"
   },
   {
    "model": "gpt-6-luna",
    "signal": "openrouter_rank_week",
    "value": 7,
    "unit": "rank",
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-17"
+   "note": "weekly top models, data through 2026-12-20"
   },
   {
    "model": "gpt-6-luna",
    "signal": "openrouter_tokens_week",
-   "value": 8.69,
+   "value": 8.42,
    "unit": "T tokens",
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "source": "openrouter-rankings",
-   "note": "+8% week over week"
+   "note": "+0% week over week"
   },
   {
    "model": "hy4-flash",
    "signal": "openrouter_rank_week",
    "value": 8,
    "unit": "rank",
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-17"
+   "note": "weekly top models, data through 2026-12-20"
   },
   {
    "model": "hy4-flash",
    "signal": "openrouter_tokens_week",
-   "value": 6.4,
+   "value": 6.34,
    "unit": "T tokens",
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "source": "openrouter-rankings",
-   "note": "-15% week over week"
+   "note": "-12% week over week"
   },
   {
    "model": "kimi-k3.1-pro",
    "signal": "openrouter_rank_week",
    "value": 9,
    "unit": "rank",
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-17"
+   "note": "weekly top models, data through 2026-12-20"
   },
   {
    "model": "kimi-k3.1-pro",
    "signal": "openrouter_tokens_week",
-   "value": 5.9,
+   "value": 4.82,
    "unit": "T tokens",
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "source": "openrouter-rankings",
-   "note": "-20% week over week"
+   "note": "-43% week over week"
   }
  ],
  "notes": [
@@ -5795,6 +5885,34 @@
    "pos": 0.73,
    "neg": 0.27,
    "n": 69
+  },
+  {
+   "date": "2026-12-21",
+   "model": "gemini-helium",
+   "pos": 0.73,
+   "neg": 0.27,
+   "n": 13
+  },
+  {
+   "date": "2026-12-21",
+   "model": "mistral-5-nano",
+   "pos": 0.91,
+   "neg": 0.09,
+   "n": 11
+  },
+  {
+   "date": "2026-12-21",
+   "model": "gpt-6.3-astra",
+   "pos": 0.74,
+   "neg": 0.26,
+   "n": 73
+  },
+  {
+   "date": "2026-12-21",
+   "model": "muse-glimmer-1.5",
+   "pos": 0.83,
+   "neg": 0.17,
+   "n": 18
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "benchmarks": [
   {
    "id": "3jsbench",
@@ -6327,7 +6327,8 @@
    "added_by": "auto",
    "added": "2026-11-13",
    "internal": false,
-   "leaderboard": null
+   "leaderboard": null,
+   "superseded_by": "vending-bench-3"
   },
   {
    "id": "mka",
@@ -6996,6 +6997,36 @@
    "added": "2026-12-19",
    "internal": false,
    "leaderboard": "https://artificialanalysis.ai/models/comparisons/claude-opus-5-5-vs-claude-sonnet-5-5"
+  },
+  {
+   "id": "vending-bench-3",
+   "name": "Vending-Bench 3",
+   "category": "agentic",
+   "scope": "Andon Labs: two agents of one model jointly run a simulated vending business for 366 days (more machines, taxes, insurance, scripting); score is business value in USD",
+   "feature": "Mean of six runs; starts from $5,550 business value taken over from a run by Claude Opus 5.5; not comparable with Vending-Bench 2",
+   "metric": "USD business value",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://andonlabs.com/evals/vending-bench-3",
+   "added_by": "auto",
+   "added": "2026-12-21",
+   "internal": false,
+   "leaderboard": "https://andonlabs.com/evals/vending-bench-3"
+  },
+  {
+   "id": "vending-bench-3-cost",
+   "name": "Vending-Bench 3 cost per run",
+   "category": "meta",
+   "scope": "USD cost of one Vending-Bench 3 run",
+   "feature": "Lower is better",
+   "metric": "USD/run",
+   "higher_better": false,
+   "status": "new",
+   "url": "https://andonlabs.com/evals/vending-bench-3",
+   "added_by": "auto",
+   "added": "2026-12-21",
+   "internal": false,
+   "leaderboard": "https://andonlabs.com/evals/vending-bench-3"
   }
  ]
 }
