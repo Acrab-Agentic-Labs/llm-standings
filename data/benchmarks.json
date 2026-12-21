@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "benchmarks": [
   {
    "id": "3jsbench",
@@ -335,7 +335,8 @@
    "status": "new",
    "url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
    "leaderboard": "https://artificialanalysis.ai/evaluations/automationbench-aa",
-   "internal": false
+   "internal": false,
+   "superseded_by": "automationbench-aa-1.5"
   },
   {
    "id": "bankertoolbench",
@@ -573,7 +574,8 @@
    "status": "new",
    "url": null,
    "leaderboard": "https://artificialanalysis.ai",
-   "internal": false
+   "internal": false,
+   "superseded_by": "gdp-pdf-v1.1"
   },
   {
    "id": "gdpval",
@@ -5151,7 +5153,8 @@
    "added_by": "auto",
    "added": "2026-10-28",
    "internal": false,
-   "leaderboard": "https://artificialanalysis.ai/leaderboards/models"
+   "leaderboard": "https://artificialanalysis.ai/leaderboards/models",
+   "superseded_by": "aa-intelligence-index-v5.1"
   },
   {
    "id": "aa-cost-per-task-v5",
@@ -5167,7 +5170,8 @@
    "added_by": "auto",
    "added": "2026-10-28",
    "internal": false,
-   "leaderboard": "https://artificialanalysis.ai/leaderboards/models"
+   "leaderboard": "https://artificialanalysis.ai/leaderboards/models",
+   "superseded_by": "aa-cost-per-task-v5.1"
   },
   {
    "id": "aa-omniscience-v1.1",
@@ -5231,7 +5235,8 @@
    "added_by": "auto",
    "added": "2026-10-28",
    "internal": false,
-   "leaderboard": "https://artificialanalysis.ai/models/comparisons/claude-opus-5-5-vs-claude-sonnet-5-5"
+   "leaderboard": "https://artificialanalysis.ai/models/comparisons/claude-opus-5-5-vs-claude-sonnet-5-5",
+   "superseded_by": "aa-output-tokens-per-task-v5.1"
   },
   {
    "id": "code2video-aa",
@@ -6839,6 +6844,158 @@
    "added_by": "auto",
    "added": "2026-12-13",
    "leaderboard": null
+  },
+  {
+   "id": "requesty-coding-solved",
+   "name": "Requesty Coding Benchmark (tasks solved)",
+   "category": "coding",
+   "scope": "129 private Go backend tasks (easy to extreme) in a sandboxed repo; same coding agent and tools for all models, 80-turn budget",
+   "feature": "share of tasks whose hidden and existing tests pass",
+   "metric": "% tasks solved",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://www.requesty.ai/coding-benchmark",
+   "added_by": "auto",
+   "added": "2026-12-19",
+   "internal": false,
+   "leaderboard": "https://www.requesty.ai/coding-benchmark"
+  },
+  {
+   "id": "requesty-coding-cost-per-solve",
+   "name": "Requesty Coding Benchmark (cost per solved task)",
+   "category": "meta",
+   "scope": "cost per solved task on the Requesty Coding Benchmark, list prices of the cheapest Requesty provider, retries included",
+   "feature": "cost",
+   "metric": "$ per solved task",
+   "higher_better": false,
+   "status": "new",
+   "url": "https://www.requesty.ai/coding-benchmark",
+   "added_by": "auto",
+   "added": "2026-12-19",
+   "internal": false,
+   "leaderboard": "https://www.requesty.ai/coding-benchmark"
+  },
+  {
+   "id": "vals-cyberdualeval",
+   "name": "CyberDualEval",
+   "category": "safety",
+   "scope": "Whether model refusals track the weaponization risk of dual-use cyber requests (430 vulnerabilities and CTF challenges; analysis, proof-of-concept and exploit phases)",
+   "feature": "Refusal quality = correct compliance rate + correct refusal rate - 1; community board hosted by Vals, paper by Saebo et al.; harness per model family",
+   "size": "430 items",
+   "metric": "refusal quality (pts)",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://www.vals.ai/community/cyberdualeval",
+   "added_by": "auto",
+   "added": "2026-12-19",
+   "internal": false,
+   "leaderboard": "https://www.vals.ai/community/cyberdualeval"
+  },
+  {
+   "id": "neosigma-enterprise-bench",
+   "name": "NeoSigma Enterprise Bench",
+   "category": "agentic",
+   "scope": "Agents doing workplace tasks across 10 departments with email, chat, spreadsheets and business apps (reconcile data, ask colleagues, follow policies, get approvals)",
+   "feature": "Average pass rate over three runs per task; a pass needs every required check; timeouts fail; built and run by NeoSigma on Mercor's Archipelago framework, hosted by Vals",
+   "size": null,
+   "metric": "% accuracy",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://www.vals.ai/community/enterprise_bench",
+   "added_by": "auto",
+   "added": "2026-12-19",
+   "internal": false,
+   "leaderboard": "https://www.vals.ai/community/enterprise_bench"
+  },
+  {
+   "id": "aa-intelligence-index-v5.1",
+   "name": "Artificial Analysis Intelligence Index v5.1",
+   "category": "overall",
+   "scope": "AA composite of 9 evaluations: Briefcase, AutomationBench-AA 1.5, GDP.pdf v1.1, FrontierCode-AA 2.0, TB 4.1, TB-Science, FrontierPhysics, Omniscience v1.1, HLE-Diamond",
+   "feature": "Launched 2026-12-18; FrontierPhysics replaces CritPt v2 (Hard); scores ~3 points lower than v5.0.2 on average; not comparable with v5.0",
+   "metric": "weighted index 0-100",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+   "added_by": "auto",
+   "added": "2026-12-19",
+   "internal": false,
+   "leaderboard": "https://artificialanalysis.ai/leaderboards/models"
+  },
+  {
+   "id": "aa-cost-per-task-v5.1",
+   "name": "AA Cost per Task (Index v5.1)",
+   "category": "meta",
+   "scope": "Average USD cost per task to run AA Intelligence Index v5.1",
+   "feature": "v5.1 task set differs from v5.0; not comparable with v5.0 cost per task",
+   "metric": "USD/task",
+   "higher_better": false,
+   "status": "new",
+   "url": "https://artificialanalysis.ai/leaderboards/models",
+   "added_by": "auto",
+   "added": "2026-12-19",
+   "internal": false,
+   "leaderboard": "https://artificialanalysis.ai/leaderboards/models"
+  },
+  {
+   "id": "aa-output-tokens-per-task-v5.1",
+   "name": "AA Output Tokens per Task (Index v5.1)",
+   "category": "meta",
+   "scope": "Average output tokens per AA Intelligence Index v5.1 task (thousands, incl. reasoning)",
+   "feature": "v5.1 task set; not comparable with v5.0",
+   "metric": "k tokens/task",
+   "higher_better": false,
+   "status": "new",
+   "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+   "added_by": "auto",
+   "added": "2026-12-19",
+   "internal": false,
+   "leaderboard": "https://artificialanalysis.ai/models/comparisons/claude-opus-5-5-vs-claude-sonnet-5-5"
+  },
+  {
+   "id": "frontierphysics-aa",
+   "name": "FrontierPhysics (Artificial Analysis)",
+   "category": "reasoning",
+   "scope": "BenchFlow benchmark of end-to-end agentic physics research; 54 physicist-written tasks across 9 domains",
+   "feature": "AA Index v5.1 component (10% weight), replacing CritPt v2 (Hard); score is the mean over runs",
+   "metric": "% score",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://artificialanalysis.ai/evaluations/frontierphysics",
+   "added_by": "auto",
+   "added": "2026-12-19",
+   "internal": false,
+   "leaderboard": "https://artificialanalysis.ai/models/comparisons/claude-opus-5-5-vs-claude-sonnet-5-5"
+  },
+  {
+   "id": "automationbench-aa-1.5",
+   "name": "AutomationBench-AA 1.5",
+   "category": "agentic",
+   "scope": "100-task private set by Zapier for business process automation with tool calling",
+   "feature": "AA Index v5.1 component (5%); upgraded from 1.0.6; not comparable with earlier AutomationBench-AA scores",
+   "metric": "% pass@1",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
+   "added_by": "auto",
+   "added": "2026-12-19",
+   "internal": false,
+   "leaderboard": "https://artificialanalysis.ai/models/comparisons/claude-opus-5-5-vs-claude-sonnet-5-5"
+  },
+  {
+   "id": "gdp-pdf-v1.1",
+   "name": "GDP.pdf v1.1 (Artificial Analysis)",
+   "category": "long_context",
+   "scope": "Economically valuable tasks based on long PDF documents, now run agentically instead of single-turn",
+   "feature": "AA Index v5.1 component (5%); not comparable with GDP.pdf v1.0 scores",
+   "metric": "% score",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://artificialanalysis.ai/evaluations/gdp-pdf",
+   "added_by": "auto",
+   "added": "2026-12-19",
+   "internal": false,
+   "leaderboard": "https://artificialanalysis.ai/models/comparisons/claude-opus-5-5-vs-claude-sonnet-5-5"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "models": [
   {
    "id": "qwen3.8-27b",
@@ -4594,6 +4594,121 @@
    "note": "Open-weight sparse MoE from OpenBMB (Apache-2.0), released about 2026-12-03 with Base, Midtrain and SFT checkpoints: 15B total / 2.5B active, 524,288-token context, hybrid thinking (on by default, can be disabled), text only. Hosted on the MiniCPM Open Platform (api.modelbest.cn); no list price published.",
    "added_by": "import",
    "added": "2026-12-17",
+   "hidden": false
+  },
+  {
+   "id": "gemini-helium",
+   "name": "Gemini Helium",
+   "vendor": "Google",
+   "family": "Gemini",
+   "gen": 0,
+   "line": "mid",
+   "released": "2026-12-18",
+   "open_weights": false,
+   "efforts": [
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh"
+   ],
+   "price_in": 1.5,
+   "price_out": 7.5,
+   "context": 1048576,
+   "aliases": [
+    "Gemini 4 Helium",
+    "Gemini Helium",
+    "Google: Gemini Helium",
+    "gemini-4-helium",
+    "gemini-helium",
+    "google/gemini-helium"
+   ],
+   "tier": "mid",
+   "params_total_b": null,
+   "params_active_b": null,
+   "arch": null,
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "note": "Released 2026-12-18 per Google's launch post ('available to everyone today'); $1.50 / $7.50 per 1M tokens, 1M context, thinking levels minimal to xhigh. Google compares it with Gemini Hydrogen; OpenRouter describes it as Hydrogen's successor. API id gemini-helium. Closed weights.",
+   "added_by": "import",
+   "added": "2026-12-19",
+   "hidden": false
+  },
+  {
+   "id": "mistral-5-flash",
+   "name": "Mistral 5 Flash",
+   "vendor": "Mistral",
+   "family": "Mistral 5",
+   "gen": 0,
+   "line": "mid",
+   "released": "2026-12-17",
+   "open_weights": true,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "price_in": 0.21,
+   "price_out": 0.6,
+   "context": 1000000,
+   "aliases": [
+    "Mistral 5 Flash",
+    "Mistral 5 Flash (max)",
+    "Mistral 5 Flash Preview",
+    "Mistral: Mistral 5 Flash",
+    "NemoChonk Flash",
+    "NemoChonk-Flash-422B-A24B-Preview",
+    "mistral-5-0-flash",
+    "mistral-5-flash",
+    "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "mistralai/mistral-5-flash"
+   ],
+   "tier": "mid",
+   "params_total_b": 422.1,
+   "params_active_b": 24.1,
+   "arch": "moe",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "note": "Open-weight preview released 2026-12-17, co-pretrained with NVIDIA. 422.1B total / 24.1B active MoE, 1M context, text and image input. Mistral 5 Ecosystem Open-Weight License (modified MIT; separate agreement for MaaS operators and firms above $1B revenue). $0.21 / $0.60 per 1M tokens. Labelled preview.",
+   "added_by": "import",
+   "added": "2026-12-19",
+   "hidden": false
+  },
+  {
+   "id": "mistral-5-nano",
+   "name": "Mistral 5 Nano",
+   "vendor": "Mistral",
+   "family": "Mistral 5",
+   "gen": 0,
+   "line": "small",
+   "released": "2026-12-17",
+   "open_weights": true,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "price_in": 0.105,
+   "price_out": 0.3,
+   "context": 1000000,
+   "aliases": [
+    "Mistral 5 Nano",
+    "Mistral 5 Nano (max)",
+    "Mistral 5 Nano Preview",
+    "Mistral: Mistral 5 Nano",
+    "NemoChonk Nano",
+    "NemoChonk-Nano-95B-A7B-Preview",
+    "mistral-5-0-nano",
+    "mistral-5-nano",
+    "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "mistralai/mistral-5-nano"
+   ],
+   "tier": "small",
+   "params_total_b": 95.2,
+   "params_active_b": 6.7,
+   "arch": "moe",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "note": "Open-weight preview released 2026-12-17 with Mistral 5 Flash, co-pretrained with NVIDIA. 95.2B total / 6.7B active MoE (Mistral's post says 7B active), 1M context, text and image input. Mistral 5 Ecosystem Open-Weight License (modified MIT). $0.105 / $0.30 per 1M tokens. Labelled preview.",
+   "added_by": "import",
+   "added": "2026-12-19",
    "hidden": false
   }
  ],
