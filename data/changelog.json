@@ -1,6 +1,189 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "entries": [
+  {
+   "date": "2026-12-28",
+   "kind": "highlight",
+   "text": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on 2026-12-21 ($4 / $20 and $2 / $10 per 1M tokens, 1M context). Opus 5.6 enters the overall ranking at #2 (78.0) and Sonnet 5.6 at #5 (72.7); Claude Opus 5.5 and Sonnet 5.5 move to the previous generation, and Claude Opus 5 and Sonnet 5 leave the page."
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "highlight",
+   "text": "Claude Opus 5.6 has the highest Artificial Analysis Intelligence Index v5.1 score at max effort (65, ahead of Claude Fable 5.2 at 62 and GPT-6.3 Astra at 61) and the highest Epoch Capabilities Index (174.70, just ahead of GPT-6.3 Astra at 174.66)."
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "highlight",
+   "text": "New open-weight models: InclusionAI's Ling 3.3 Flash (2026-12-25, MIT license, 560B / 25B active; Intelligence Index 41, up from 30 for Ling 3.2 Flash) and Tencent's Hy4.1 flash (2026-12-24, Tencent Hy License, 220B / 12B active), which entered OpenRouter's weekly top 10 at #4 with 9.64T tokens. Ling 3.3 Flash is now the best-placed open model (#21), on only 6 evaluations."
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "highlight",
+   "text": "Moonshot AI released Kimi K3.2 Flash on 2026-12-22 (weights announced for later; $0.30 / $1.20 per 1M tokens); Intelligence Index 44 at max effort."
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "highlight",
+   "text": "Z.ai released the GLM-5.4 weights on 2026-12-23 under its custom GLM-5.4 License; the model is now listed as open-weight."
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "highlight",
+   "text": "Epoch AI recomputed its Capabilities Index, with first values for Gemini Helium (166.72), Mistral 5 Nano (157.43) and Muse Glimmer 1.5 (156.81). Kaggle re-evaluated SimpleQA Verified (Gemini 4 Carbon now first at 79.1), and Artificial Analysis moved AA-3D to a non-comparable v2, stored under a new benchmark id."
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "highlight",
+   "text": "Early first-hand reactions to Claude Opus 5.6 (92 opinions, mostly Hacker News) are net negative: users report frequent safeguard refusals and plans not being followed, alongside praise for 3D and game builds; Sonnet 5.6 is described more favourably (13 opinions)."
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "summary",
+   "text": "This update: 271 new scores, 638 best-score changes"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "new_scores",
+   "text": "Claude Opus 5.6 gets its first scores (69)"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "new_scores",
+   "text": "Claude Sonnet 5.6 gets its first scores (62)"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "new_scores",
+   "text": "Hy4.1 flash gets its first scores (4)"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "new_scores",
+   "text": "Kimi K3.2 Flash gets its first scores (14)"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "new_scores",
+   "text": "Ling 3.3 Flash gets its first scores (10)"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "new_bench",
+   "text": "New benchmark: AA-3D v2 (Artificial Analysis) (22 models)"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "new_bench",
+   "text": "New benchmark: Harvey LAB 2.0 (Elo) (2 models)"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "chg",
+   "text": "Grok 4.7 · Lech Mazur Creative Story-Writing: 0.013 → -0.206"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "chg",
+   "text": "DeepSeek V4 Pro · Lech Mazur Creative Story-Writing: 0.093 → -0.123"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "chg",
+   "text": "GLM-5.2 · Lech Mazur Creative Story-Writing: 0.127 → -0.079"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "chg",
+   "text": "Muse Spark 1.3 · Lech Mazur Creative Story-Writing: 0.181 → -0.032"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "chg",
+   "text": "Gemini 3.8 Flash · Lech Mazur Creative Story-Writing: -0.222 → -0.436"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "chg",
+   "text": "Step 5 Preview · Lech Mazur Creative Story-Writing: -0.222 → -0.428"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "chg",
+   "text": "Qwen3.8 Max · Lech Mazur Creative Story-Writing: -0.231 → -0.439"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "chg",
+   "text": "Gemini 4 Argon · Lech Mazur Creative Story-Writing: 0.43 → 0.226"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "chg",
+   "text": "MiniMax M3 · Lech Mazur Creative Story-Writing: -0.45 → -0.656"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "chg",
+   "text": "DeepSeek V4.1 Flash · OpenRouter weekly tokens: 50.7 → 29.6"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "chg",
+   "text": "Claude Opus 5.5 · OpenRouter weekly tokens: 8.91 → 5.22"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "chg",
+   "text": "Hy4 flash · OpenRouter weekly tokens: 6.34 → 4.17"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "new_source",
+   "text": "New source: Tencent - Hy4.1 flash model card (Hugging Face)",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "new_source",
+   "text": "New source: Anthropic - Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://www.anthropic.com/news/claude-opus-5-6"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "status",
+   "text": "GLM-5.4 now open weights",
+   "url": "https://huggingface.co/zai-org/GLM-5.4"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "new_model",
+   "text": "New model: Ling 3.3 Flash (InclusionAI (Ant Group))",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "new_model",
+   "text": "New model: Kimi K3.2 Flash (Moonshot AI)",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "new_model",
+   "text": "New model: Hy4.1 flash (Tencent)",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "new_model",
+   "text": "New model: Claude Sonnet 5.6 (Anthropic)",
+   "url": "https://www.anthropic.com/news/claude-opus-5-6"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "new_model",
+   "text": "New model: Claude Opus 5.6 (Anthropic)",
+   "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview"
+  },
   {
    "date": "2026-12-21",
    "kind": "highlight",
@@ -1906,179 +2089,6 @@
    "date": "2026-11-23",
    "kind": "chg",
    "text": "Step 5 Preview · OpenRouter weekly tokens: 6.39 → 3.84"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "chg",
-   "text": "MiniMax M3.1 Flash · OpenRouter weekly tokens: 3.67 → 4.2"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "chg",
-   "text": "Claude Fable 5.2 · Design Arena · Game Dev: 1392 → 1536"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "chg",
-   "text": "Claude Opus 5.5 · OpenRouter weekly tokens: 7.63 → 7.06"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "chg",
-   "text": "GLM-5.3 Flash · OpenRouter weekly tokens: 10.9 → 11.6"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "chg",
-   "text": "Gemini 4 Carbon · Design Arena · Game Dev: 1325 → 1410"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "chg",
-   "text": "MiMo-V2.6-Flash · OpenRouter weekly tokens: 4.05 → 3.83"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "chg",
-   "text": "Claude Sonnet 5.5 · Design Arena · Game Dev: 1373 → 1427"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "chg",
-   "text": "Gemini 4 Carbon · Design Arena · 3D Design: 1412 → 1465"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "chg",
-   "text": "Solar Pro 4 · DataAnalyticsBench (Plotly): 27 → 28"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "chg",
-   "text": "Gemini 4 Carbon · Design Arena · Website: 1304 → 1334"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "new_source",
-   "text": "New source: Thinking Machines - Inkling 2 Mini launch post",
-   "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "new_source",
-   "text": "New source: DAYJOB: Law (Surge AI)",
-   "url": "https://surgehq.ai/benchmarks/dayjob-law"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "new_model",
-   "text": "New model: Inkling 2 Mini (Thinking Machines)",
-   "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "highlight",
-   "text": "New models: GPT-6.2 Astra and GPT-6.2 Sol (OpenAI, released 11-17; $8 / $40 and $2 / $10 per 1M tokens). First results for GPT-6.2 Astra: Epoch Capabilities Index 174.17 (first), Artificial Analysis Intelligence Index 62, Vals Index 67.66, Terminal-Bench 4.1 62.1, ARC-AGI-2 95.8 and first on Lech Mazur's story-writing board (4.302). GPT-6.2 Sol: AA Index 57, Vals Index 66.06, Terminal-Bench 4.1 61.5"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "highlight",
-   "text": "New model: Gemini 4 Neon (Google, released 11-18; $3 / $15 per 1M tokens; Google places it between Gemini 4 Carbon and Gemini 4 Hydrogen and its model card says it is adapted from Carbon). First results: Vals Index 70.87 (second, behind Claude Fable 5.2 at 71.31), AA Index 61, NYT Connections 99.1, Design Arena 3D 1502 and Arena Text 1512.9"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "highlight",
-   "text": "Status: Hy4 and Hy4 flash (Tencent) now have open weights on Hugging Face under the Tencent Hy License. Hy4's model card gives 770B total / 49B active parameters; Hy4 flash's card gives 220B total including 64B Engram parameters and 12B active (Tencent's launch post said 224B)"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "highlight",
-   "text": "New boards: Surge AI's sudo L7 (60 engineering assignments, 25 tracked models: Claude Fable 5.2 52.2, Claude Sonnet 5.5 50.6, Claude Opus 5.5 46.1) and DAYJOB: Tax (50 tax assignments, 26 models: Claude Fable 5.2 15.6, Gemini 4 Neon 12.8), and Vals Autoform-Hard (56 Lean 4 formalization tasks, 8 models: GPT-6.2 Astra 87.50, Claude Fable 5.2 85.71)"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "highlight",
-   "text": "Arena moved all four boards to its 11-19 snapshot: Claude Fable 5.2 leads WebDev (1823.4) and Gemini 4 Carbon leads Text (1527.0). Hy4 flash gets its first independent results on Vals (Vals Index 50.78, Terminal-Bench 4.0 15.15) and Design Arena 3D (1216); Qwen4-Max enters Design Arena Game Dev at 1408"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "highlight",
-   "text": "Scale Labs' HLE Diamond adds GPT-6.1 Sol (53.60), Kimi K3.1 Pro (29.70) and Claude Haiku 5.5 (21.10); CWE-bench v2 (results as of 11-18) adds Gemini 4 Carbon, Claude Sonnet 5.5 and GPT-6.1 Terra. Epoch re-fit its Capabilities Index and Lech Mazur re-scored the story-writing board; both are logged as upstream changes"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "highlight",
-   "text": "Reputation: Gemini 4 Carbon sample 15 → 59 (63% positive; slow responses are the most common complaint), Gemini 4 Hydrogen 13 → 31 (78% positive), Claude Fable 5.2 145 → 171 (39% positive, 58% negative; 19 of the reports come from the Claude Code issue tracker). OpenRouter weekly (data through 11-18): Hy4 flash enters at #2 (46.6T tokens) behind DeepSeek V4.1 Flash (62.1T); GLM-5.3 and GPT-6.1 Sol leave the top 10"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "summary",
-   "text": "This update: 254 new scores, 474 best-score changes"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "new_scores",
-   "text": "Gemini 4 Neon gets its first scores (43)"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "new_scores",
-   "text": "GPT-6.2 Astra gets its first scores (58)"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "new_scores",
-   "text": "GPT-6.2 Sol gets its first scores (46)"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "new_bench",
-   "text": "New benchmark: DAYJOB: Tax (Surge AI) (26 models)"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "new_bench",
-   "text": "New benchmark: sudo L7 (Surge AI) (25 models)"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "new_bench",
-   "text": "New benchmark: Vals Autoform-Hard (8 models)"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "chg",
-   "text": "Qwen3.8 Max · Lech Mazur Creative Story-Writing: -0.052 → -0.174"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "chg",
-   "text": "Gemini 3.8 Flash · Lech Mazur Creative Story-Writing: -0.075 → -0.157"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "chg",
-   "text": "Grok 4.7 · Lech Mazur Creative Story-Writing: 0.183 → 0.029"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "chg",
-   "text": "Step 5 Preview · Lech Mazur Creative Story-Writing: -0.103 → -0.185"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "chg",
-   "text": "DeepSeek V4 Pro · Lech Mazur Creative Story-Writing: 0.258 → 0.14"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "chg",
-   "text": "GLM-5.2 · Lech Mazur Creative Story-Writing: 0.291 → 0.182"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "chg",
-   "text": "MiniMax M3 · Lech Mazur Creative Story-Writing: -0.294 → -0.389"
   }
  ]
 }

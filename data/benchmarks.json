@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "benchmarks": [
   {
    "id": "3jsbench",
@@ -41,7 +41,8 @@
    "status": "new",
    "url": "https://artificialanalysis.ai/evaluations/aa-3d",
    "leaderboard": "https://artificialanalysis.ai/evaluations/aa-3d",
-   "internal": false
+   "internal": false,
+   "superseded_by": "aa-3d-v2"
   },
   {
    "id": "benchcad",
@@ -7027,6 +7028,51 @@
    "added": "2026-12-21",
    "internal": false,
    "leaderboard": "https://andonlabs.com/evals/vending-bench-3"
+  },
+  {
+   "id": "harvey-lab-2-elo",
+   "name": "Harvey LAB 2.0 (Elo)",
+   "category": "agentic",
+   "scope": "Harvey Legal Agent Benchmark 2.0: legal work deliverables, reported as an Elo rating",
+   "feature": "Elo scale; not comparable with the all-pass percentages of Harvey LAB 1.x or Harvey LAB-AA v1.1",
+   "metric": "Elo",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://www.anthropic.com/news/claude-opus-5-6",
+   "added_by": "auto",
+   "added": "2026-12-28",
+   "internal": false,
+   "leaderboard": null
+  },
+  {
+   "id": "anthropic-materials-science-internal",
+   "name": "Computational materials science (Anthropic internal)",
+   "category": "other",
+   "scope": "Anthropic internal benchmark of computational materials science tasks",
+   "feature": "Vendor-internal; reported in the Claude Opus 5.6 / Sonnet 5.6 launch post",
+   "metric": "score",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://www.anthropic.com/news/claude-opus-5-6",
+   "internal": true,
+   "added_by": "auto",
+   "added": "2026-12-28",
+   "leaderboard": null
+  },
+  {
+   "id": "aa-3d-v2",
+   "name": "AA-3D v2 (Artificial Analysis)",
+   "category": "3d",
+   "scope": "Agents build interactive 3D scenes from short briefs; 15 public plus unpublished private tasks",
+   "feature": "Replaces AA-3D v1; new briefs, compute and limits, Elo not comparable with v1; Stirrup harness, blind panel votes, GPT-6 Luna (Max)=1000",
+   "metric": "Elo",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://artificialanalysis.ai/evaluations/aa-3d",
+   "added_by": "auto",
+   "added": "2026-12-28",
+   "internal": false,
+   "leaderboard": "https://artificialanalysis.ai/evaluations"
   }
  ]
 }

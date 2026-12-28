@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "sentiment": [
   {
    "model": "claude-sonnet-5.5",
@@ -4403,6 +4403,181 @@
    "date": "2026-12-21",
    "method": "Claude reading HN via Algolia API (item API and search_by_date comment search); mixed counted as 0.5 positive + 0.5 negative; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read",
    "quotes_withheld": 1
+  },
+  {
+   "model": "claude-opus-5.6",
+   "pos": 0.24,
+   "neg": 0.59,
+   "neu": 0.17,
+   "n_samples": 92,
+   "channels": [
+    "hn",
+    "x"
+   ],
+   "aspects": {
+    "coding": 0.0,
+    "agent": -0.3,
+    "writing": null,
+    "reasoning": 0.1,
+    "speed": 0.1,
+    "cost": 0.1,
+    "stability": -0.4,
+    "instruction": -0.5,
+    "hallucination": -0.2
+   },
+   "praise": [
+    "strong at 3D, graphics and game builds",
+    "good results at low effort",
+    "handles tasks other models refuse"
+   ],
+   "complaints": [
+    "frequent safeguard refusals and fallback to Opus 5.5",
+    "ignores plans and adds unrequested changes",
+    "perceived regression after the first week",
+    "30-day data retention requirement"
+   ],
+   "quotes": [
+    {
+     "text": "Opus 5.6 does everything I need it to do with flying colors.",
+     "url": "https://news.ycombinator.com/item?id=51013764",
+     "channel": "hn",
+     "date": "2026-12-22"
+    },
+    {
+     "text": "Opus 5.6 refuses to do virtually all of the work I need to do",
+     "url": "https://news.ycombinator.com/item?id=51012768",
+     "channel": "hn",
+     "date": "2026-12-22"
+    },
+    {
+     "text": "with Opus 5.6 we were able to find a bug",
+     "url": "https://news.ycombinator.com/item?id=51046553",
+     "channel": "hn",
+     "date": "2026-12-25"
+    },
+    {
+     "text": "since the Opus 5.6 release there has been a lot more confusion",
+     "url": "https://news.ycombinator.com/item?id=51066901",
+     "channel": "hn",
+     "date": "2026-12-26"
+    }
+   ],
+   "summary": "Across 92 first-hand opinions, early praise for capability, creative builds and low-effort quality gave way to reports of frequent safeguard refusals, instructions or plans not being followed, and a perceived regression versus Opus 5.5; Artificial Analysis reported a higher refusal rate on its Intelligence Index (3.0% to 3.9%).",
+   "sample_breakdown": "HN comments 84 (12-21 to 12-22: 24, mostly positive apart from refusal reports; 12-23 to 12-25: 34; 12-26 to 12-27: 26, mostly negative); X posts relayed by an OfficeChai roundup 8 (7 negative). 17 opinions contain insults or allegations of misconduct and were counted but not quoted. Chinese forums: only a reseller promotion found.",
+   "date": "2026-12-28",
+   "method": "first-hand reading of HN comments via the Algolia API (Claude classification)",
+   "quotes_withheld": 17
+  },
+  {
+   "model": "claude-sonnet-5.6",
+   "pos": 0.62,
+   "neg": 0.15,
+   "neu": 0.23,
+   "n_samples": 13,
+   "channels": [
+    "hn"
+   ],
+   "aspects": {
+    "coding": 0.5,
+    "agent": 0.3,
+    "writing": null,
+    "reasoning": 0.3,
+    "speed": 0.3,
+    "cost": 0.5,
+    "stability": null,
+    "instruction": null,
+    "hallucination": null
+   },
+   "praise": [
+    "Opus-level quality at a lower price",
+    "good at code review and design replication",
+    "fast with parallel subagents"
+   ],
+   "complaints": [
+    "safeguard refusals on security work",
+    "slightly higher usage from refinement passes"
+   ],
+   "quotes": [
+    {
+     "text": "switched to sonnet 5.6 as it produce same quality as opus 5.5 but cheaper",
+     "url": "https://news.ycombinator.com/item?id=51071288",
+     "channel": "hn",
+     "date": "2026-12-27"
+    },
+    {
+     "text": "sonnet 5.6 crushes this test, reliably catching the backdoor and flagging it loudly",
+     "url": "https://news.ycombinator.com/item?id=51047323",
+     "channel": "hn",
+     "date": "2026-12-25"
+    },
+    {
+     "text": "It really did NOT want to do firmware analysis.",
+     "url": "https://news.ycombinator.com/item?id=51011649",
+     "channel": "hn",
+     "date": "2026-12-22"
+    }
+   ],
+   "summary": "From 13 first-hand opinions, Sonnet 5.6 is mostly described as close to Opus quality at a lower price, with good results in code review, design replication and puzzles; the main complaint is safeguard refusals on security tasks.",
+   "sample_breakdown": "HN comments 13 (launch thread and later threads, 12-21 to 12-27); most discussion of the 5.6 release concerns Opus 5.6.",
+   "date": "2026-12-28",
+   "method": "first-hand reading of HN comments via the Algolia API (Claude classification)",
+   "quotes_withheld": 0
+  },
+  {
+   "model": "glm-5.4",
+   "pos": 0.56,
+   "neg": 0.31,
+   "neu": 0.13,
+   "n_samples": 16,
+   "channels": [
+    "hn"
+   ],
+   "aspects": {
+    "coding": 0.2,
+    "agent": 0.2,
+    "writing": null,
+    "reasoning": -0.2,
+    "speed": -0.3,
+    "cost": 0.0,
+    "stability": null,
+    "instruction": null,
+    "hallucination": -0.3
+   },
+   "praise": [
+    "closest open model to the frontier",
+    "capable for side projects and planning",
+    "a common alternative to Claude"
+   ],
+   "complaints": [
+    "slow and expensive for its level",
+    "mistakes such as typos",
+    "benchmarks above real-world experience"
+   ],
+   "quotes": [
+    {
+     "text": "GLM-5.4 is plenty capable for my side projects.",
+     "url": "https://news.ycombinator.com/item?id=51030568",
+     "channel": "hn",
+     "date": "2026-12-23"
+    },
+    {
+     "text": "glm-5.4 or kimi 3.1 pro work well for me most of the task",
+     "url": "https://news.ycombinator.com/item?id=51033757",
+     "channel": "hn",
+     "date": "2026-12-24"
+    },
+    {
+     "text": "I experienced GLM 5.4 making many mistakes like typos",
+     "url": "https://news.ycombinator.com/item?id=51024880",
+     "channel": "hn",
+     "date": "2026-12-23"
+    }
+   ],
+   "summary": "From 16 first-hand opinions after the 2026-12-23 weights release, GLM-5.4 is often named as an open alternative to Claude for planning and side projects; critics report errors, slow and costly output, and a gap between benchmark results and use.",
+   "sample_breakdown": "HN comments 16 (weights-release thread, Claude-alternatives threads, Hy4.1 flash thread), 12-21 to 12-26. 3 opinions with insults or an unsupported allegation counted but not quoted.",
+   "date": "2026-12-28",
+   "method": "first-hand reading of HN comments via the Algolia API (Claude classification)",
+   "quotes_withheld": 3
   }
  ],
  "signals": [
@@ -4863,126 +5038,200 @@
    "signal": "openrouter_rank_week",
    "value": 2,
    "unit": "rank",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-20; listed as 'DeepSeek V4.1 Flash 1017'; separate listings 'DeepSeek V4.1 Flash 1214' (#1, 110T, new) and 'DeepSeek V4.1 Flash' (#3, 11.6T, -7%)"
+   "url": "https://openrouter.ai/rankings",
+   "note": "weekly top models, data through 2026-12-26; listed as 'DeepSeek V4.1 Flash 1017'; separate listings 'DeepSeek V4.1 Flash 1214' (#1, 110T, +12%) and 'DeepSeek V4.1 Flash' (#3, 10.7T, -8%)"
   },
   {
    "model": "deepseek-v4.1-flash",
    "signal": "openrouter_tokens_week",
-   "value": 50.7,
+   "value": 29.6,
    "unit": "T tokens",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "source": "openrouter-rankings",
-   "note": "-40% week over week"
+   "url": "https://openrouter.ai/rankings",
+   "note": "-49% week over week"
   },
   {
-   "model": "muse-ember-1.1",
-   "signal": "openrouter_rank_week",
-   "value": 4,
-   "unit": "rank",
-   "date": "2026-12-21",
-   "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-20; listed as 'Muse Ember 1.1 (free)'"
-  },
-  {
-   "model": "muse-ember-1.1",
-   "signal": "openrouter_tokens_week",
-   "value": 9.55,
-   "unit": "T tokens",
-   "date": "2026-12-21",
-   "source": "openrouter-rankings",
-   "note": "-34% week over week"
-  },
-  {
-   "model": "glm-5.3-flash",
+   "model": "gpt-6-luna",
    "signal": "openrouter_rank_week",
    "value": 5,
    "unit": "rank",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-20"
+   "url": "https://openrouter.ai/rankings",
+   "note": "weekly top models, data through 2026-12-26"
+  },
+  {
+   "model": "gpt-6-luna",
+   "signal": "openrouter_tokens_week",
+   "value": 7.39,
+   "unit": "T tokens",
+   "date": "2026-12-28",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "-14% week over week"
+  },
+  {
+   "model": "glm-5.3-flash",
+   "signal": "openrouter_rank_week",
+   "value": 6,
+   "unit": "rank",
+   "date": "2026-12-28",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "weekly top models, data through 2026-12-26"
   },
   {
    "model": "glm-5.3-flash",
    "signal": "openrouter_tokens_week",
-   "value": 9.17,
+   "value": 6.54,
    "unit": "T tokens",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "source": "openrouter-rankings",
-   "note": "-38% week over week"
+   "url": "https://openrouter.ai/rankings",
+   "note": "-35% week over week"
   },
   {
-   "model": "claude-opus-5.5",
-   "signal": "openrouter_rank_week",
-   "value": 6,
-   "unit": "rank",
-   "date": "2026-12-21",
-   "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-20"
-  },
-  {
-   "model": "claude-opus-5.5",
-   "signal": "openrouter_tokens_week",
-   "value": 8.91,
-   "unit": "T tokens",
-   "date": "2026-12-21",
-   "source": "openrouter-rankings",
-   "note": "-23% week over week"
-  },
-  {
-   "model": "gpt-6-luna",
+   "model": "muse-ember-1.1",
    "signal": "openrouter_rank_week",
    "value": 7,
    "unit": "rank",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-20"
+   "url": "https://openrouter.ai/rankings",
+   "note": "weekly top models, data through 2026-12-26; now listed without the '(free)' suffix"
   },
   {
-   "model": "gpt-6-luna",
+   "model": "muse-ember-1.1",
    "signal": "openrouter_tokens_week",
-   "value": 8.42,
+   "value": 6.48,
    "unit": "T tokens",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "source": "openrouter-rankings",
-   "note": "+0% week over week"
+   "url": "https://openrouter.ai/rankings",
+   "note": "+128% week over week"
   },
   {
-   "model": "hy4-flash",
+   "model": "claude-opus-5.5",
    "signal": "openrouter_rank_week",
    "value": 8,
    "unit": "rank",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-20"
+   "url": "https://openrouter.ai/rankings",
+   "note": "weekly top models, data through 2026-12-26"
   },
   {
-   "model": "hy4-flash",
+   "model": "claude-opus-5.5",
    "signal": "openrouter_tokens_week",
-   "value": 6.34,
+   "value": 5.22,
    "unit": "T tokens",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "source": "openrouter-rankings",
-   "note": "-12% week over week"
+   "url": "https://openrouter.ai/rankings",
+   "note": "-43% week over week"
   },
   {
    "model": "kimi-k3.1-pro",
    "signal": "openrouter_rank_week",
    "value": 9,
    "unit": "rank",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "source": "openrouter-rankings",
-   "note": "weekly top models, data through 2026-12-20"
+   "url": "https://openrouter.ai/rankings",
+   "note": "weekly top models, data through 2026-12-26"
   },
   {
    "model": "kimi-k3.1-pro",
    "signal": "openrouter_tokens_week",
-   "value": 4.82,
+   "value": 5.16,
    "unit": "T tokens",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "source": "openrouter-rankings",
-   "note": "-43% week over week"
+   "url": "https://openrouter.ai/rankings",
+   "note": "+12% week over week"
+  },
+  {
+   "model": "hy4-flash",
+   "signal": "openrouter_rank_week",
+   "value": 10,
+   "unit": "rank",
+   "date": "2026-12-28",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "weekly top models, data through 2026-12-26"
+  },
+  {
+   "model": "hy4-flash",
+   "signal": "openrouter_tokens_week",
+   "value": 4.17,
+   "unit": "T tokens",
+   "date": "2026-12-28",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "-35% week over week"
+  },
+  {
+   "model": "hy4.1-flash",
+   "signal": "openrouter_trending_rank",
+   "value": 1,
+   "unit": "rank",
+   "date": "2026-12-28",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "new and trending; new this week, 9.64T tokens; data through 2026-12-26; also #4 in the weekly top 10"
+  },
+  {
+   "model": "claude-opus-5.6",
+   "signal": "openrouter_trending_rank",
+   "value": 2,
+   "unit": "rank",
+   "date": "2026-12-28",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "new and trending; new this week, 1.34T tokens; data through 2026-12-26; not in top 10"
+  },
+  {
+   "model": "claude-sonnet-5.6",
+   "signal": "openrouter_trending_rank",
+   "value": 3,
+   "unit": "rank",
+   "date": "2026-12-28",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "new and trending; new this week, 681B tokens; data through 2026-12-26; not in top 10"
+  },
+  {
+   "model": "kimi-k3.2-flash",
+   "signal": "openrouter_trending_rank",
+   "value": 4,
+   "unit": "rank",
+   "date": "2026-12-28",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "new and trending; new this week, 461B tokens; data through 2026-12-26; not in top 10"
+  },
+  {
+   "model": "hy4.1-flash",
+   "signal": "openrouter_rank_week",
+   "value": 4,
+   "unit": "rank",
+   "date": "2026-12-28",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "weekly top models, data through 2026-12-26"
+  },
+  {
+   "model": "hy4.1-flash",
+   "signal": "openrouter_tokens_week",
+   "value": 9.64,
+   "unit": "T tokens",
+   "date": "2026-12-28",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "new this week"
   }
  ],
  "notes": [
@@ -5913,6 +6162,27 @@
    "pos": 0.83,
    "neg": 0.17,
    "n": 18
+  },
+  {
+   "date": "2026-12-28",
+   "model": "claude-opus-5.6",
+   "pos": 0.24,
+   "neg": 0.59,
+   "n": 92
+  },
+  {
+   "date": "2026-12-28",
+   "model": "claude-sonnet-5.6",
+   "pos": 0.62,
+   "neg": 0.15,
+   "n": 13
+  },
+  {
+   "date": "2026-12-28",
+   "model": "glm-5.4",
+   "pos": 0.56,
+   "neg": 0.31,
+   "n": 16
   }
  ]
 }

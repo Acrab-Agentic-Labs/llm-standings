@@ -8,7 +8,7 @@ How close is a 100B open model to the frontier? Updated every two days.
 **[Live leaderboard →](https://acrab-agentic-labs.github.io/llm-standings/)**
 
 <!-- badges:start -->
-![updated every 2 days](https://img.shields.io/badge/updated-every%202%20days-4c78a8) ![code MIT](https://img.shields.io/badge/code-MIT-555) ![data CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-555) ![models 135](https://img.shields.io/badge/models-135-d9734e) ![benchmarks 476](https://img.shields.io/badge/benchmarks-476-d9734e) ![sources 228](https://img.shields.io/badge/sources-228-d9734e)
+![updated every 2 days](https://img.shields.io/badge/updated-every%202%20days-4c78a8) ![code MIT](https://img.shields.io/badge/code-MIT-555) ![data CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-555) ![models 137](https://img.shields.io/badge/models-137-d9734e) ![benchmarks 479](https://img.shields.io/badge/benchmarks-479-d9734e) ![sources 229](https://img.shields.io/badge/sources-229-d9734e)
 <!-- badges:end -->
 
 ---
@@ -31,15 +31,15 @@ The full method, including how saturated and stale benchmarks are handled, is in
 
 ## Snapshot
 
-Overall percentile across categories, independent results only. As of **2026-12-21**; see the [live leaderboard](https://acrab-agentic-labs.github.io/llm-standings/) for today's numbers.
+Overall percentile across categories, independent results only. As of **2026-12-28**; see the [live leaderboard](https://acrab-agentic-labs.github.io/llm-standings/) for today's numbers.
 
 | | Model | Size | Overall | Rank | Evidence |
 |---|---|---|---:|---:|---|
-| Closed frontier | GPT-6.3 Astra | undisclosed | 80.0 | 1 / 108 | 63 evals · 9 categories |
-| Best open model | Kimi K3.1 Pro | 2.8T, 104B active | 57.9 | 22 / 108 | 66 evals · 10 categories |
-| Best open, 40–150B | Mistral 5 Nano | 95.2B, 6.7B active | 55.2 | 28 / 108 | 7 evals · 2 categories |
+| Closed frontier | GPT-6.3 Astra | undisclosed | 79.8 | 1 / 109 | 67 evals · 10 categories |
+| Best open model | Ling 3.3 Flash | 560B, 25B active | 60.0 | 21 / 109 | 6 evals · 2 categories |
+| Best open, 40–150B | Qwen3.8 Flash-Next | 125B, 6B active | 52.7 | 33 / 109 | 10 evals · 4 categories |
 
-GPT-6.3 Astra leads with 63 evals in 9 of 11 categories, ahead of Claude Fable 5.2 (78.2, 64 evals, 9 categories) and Gemini 4 Neon (76.6, 57 evals, 8 categories). Claude Opus 5.5 is #5 (73.2) and the only model with results in all 11 categories. Gemini Helium, added on 2026-12-19, now sits at #7 (70.5) on 25 evals in 5 categories, so its position is still less certain. The open-weight Mistral 5 Nano tops the 40–150B band on just 7 evals in 2 categories.
+GPT-6.3 Astra leads with 67 evals in 10 of 11 categories, ahead of Claude Opus 5.6 (78.0, 55 evals, 9 categories), released on 2026-12-21, and Claude Fable 5.2 (76.7, 66 evals, 9 categories). Claude Sonnet 5.6 enters at #5 (72.7, 49 evals, 9 categories), and Claude Opus 5.5 (#7, 71.9) remains the only model with results in all 11 categories. The open-weight Ling 3.3 Flash, released on 2026-12-25, is the best-placed open model, but only on 6 evals in 2 categories, so its position is still uncertain.
 
 ## Using the data
 
