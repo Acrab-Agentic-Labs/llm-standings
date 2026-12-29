@@ -2,6 +2,12 @@
  "note": "Errors found in this leaderboard's data or method, and upstream benchmark changes that forced data to be replaced. Newest first. Add an entry whenever published data is changed for a reason other than a normal source update.",
  "entries": [
   {
+   "date": "2026-12-29",
+   "type": "upstream",
+   "what": "Epoch AI recomputed its Epoch Capabilities Index; 63 of the 77 stored values for tracked models moved, the largest by 1.09 (Claude Opus 5.6 174.7 to 175.79).",
+   "fix": "Rows replaced with the current values; no tracked model was added or removed."
+  },
+  {
    "date": "2026-12-28",
    "type": "upstream",
    "what": "Kaggle re-evaluated its SimpleQA Verified leaderboard on 2026-12-23; all 20 stored values of still-listed tracked models moved, the largest by 8.2 (Grok 4.6 52.9 to 44.7), and Gemini 3.7 Flash, gpt-oss-20b, Ergo 1.0 and a plain \"Deepseek V4.1 Flash\" entry are no longer listed.",
@@ -254,5 +260,5 @@
    "fix": "Source priority added (independent > paper > vendor > aggregator); ProgramBench split into 'fully resolved' and 'almost resolved'."
   }
  ],
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }

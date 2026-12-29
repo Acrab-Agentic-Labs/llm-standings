@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "models": [
   {
    "id": "qwen3.8-27b",
@@ -3220,7 +3220,7 @@
    "line": "mid",
    "added_by": "import",
    "added": "2026-10-28",
-   "note": "Diffusion LLM from Inception, announced 2026-10-19 ('Diffusion at Scale: Introducing Mercury 3'). Inception's model documentation listed $0.20 / $0.70 per 1M input / output tokens (cached input $0.02), 50% off at launch ($0.10 / $0.35), and a 1M-token context window for chat; API id mercury-3. Weights are not public. Inception's wind-down notice (docs.inceptionlabs.ai) says the Mercury API and platform stay available through 2026-12-28, after which API requests are no longer served and access to submitted data ends. OpenRouter lists no provider for the model since 2026-11-08."
+   "note": "Diffusion LLM from Inception, announced 2026-10-19 ('Diffusion at Scale: Introducing Mercury 3'). Inception's model documentation listed $0.20 / $0.70 per 1M input / output tokens (cached input $0.02), 50% off at launch ($0.10 / $0.35), and a 1M-token context window for chat; API id mercury-3. Weights are not public. Inception's wind-down notice (docs.inceptionlabs.ai) says the Mercury API and platform stay available through 2026-12-28, after which API requests are no longer served and access to submitted data ends; on 2026-12-29 the notice was unchanged and no confirmation of the shutdown had been published. OpenRouter lists no provider for the model since 2026-11-08."
   },
   {
    "family": "Solar Mini 4",
@@ -4939,8 +4939,8 @@
    "open_weights": true,
    "efforts": [],
    "default_effort": null,
-   "price_in": null,
-   "price_out": null,
+   "price_in": 0.35,
+   "price_out": 1.4,
    "context": 1000000,
    "aliases": [
     "Ling 3.3 Flash",
@@ -4954,8 +4954,8 @@
    "params_total_b": 560,
    "params_active_b": 25,
    "arch": "moe",
-   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-   "note": "Native multimodal successor of Ling 3.2 Flash at the same size (560B total / 25B active per the model card; safetensors show 564B): text, image and video input, 1M context. Open weights under the MIT license; release date 2026-12-25 per Artificial Analysis. No public API price listed.",
+   "url": "https://developer.ant-ling.com/en/docs/models/price/",
+   "note": "Native multimodal successor of Ling 3.2 Flash at the same size (560B total / 25B active per the model card; safetensors show 564B): text, image and video input, 1M context. Open weights under the MIT license; release date 2026-12-25 per Artificial Analysis. Ant Ling's pricing page (updated 2026-12-26) lists direct API prices of CNY 2.20 / 8.80 per 1M input / output tokens (cache read CNY 0.22) and US$0.35 / US$1.40 (cache read US$0.035) on OpenRouter and ZenMux; the USD prices are stored.",
    "added_by": "import",
    "added": "2026-12-28",
    "hidden": false

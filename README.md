@@ -31,7 +31,7 @@ The full method, including how saturated and stale benchmarks are handled, is in
 
 ## Snapshot
 
-Overall percentile across categories, independent results only. As of **2026-12-28**; see the [live leaderboard](https://acrab-agentic-labs.github.io/llm-standings/) for today's numbers.
+Overall percentile across categories, independent results only. As of **2026-12-29**; see the [live leaderboard](https://acrab-agentic-labs.github.io/llm-standings/) for today's numbers.
 
 | | Model | Size | Overall | Rank | Evidence |
 |---|---|---|---:|---:|---|
@@ -39,7 +39,7 @@ Overall percentile across categories, independent results only. As of **2026-12-
 | Best open model | Ling 3.3 Flash | 560B, 25B active | 60.0 | 21 / 109 | 6 evals · 2 categories |
 | Best open, 40–150B | Qwen3.8 Flash-Next | 125B, 6B active | 52.7 | 33 / 109 | 10 evals · 4 categories |
 
-GPT-6.3 Astra leads with 67 evals in 10 of 11 categories, ahead of Claude Opus 5.6 (78.0, 55 evals, 9 categories), released on 2026-12-21, and Claude Fable 5.2 (76.7, 66 evals, 9 categories). Claude Sonnet 5.6 enters at #5 (72.7, 49 evals, 9 categories), and Claude Opus 5.5 (#7, 71.9) remains the only model with results in all 11 categories. The open-weight Ling 3.3 Flash, released on 2026-12-25, is the best-placed open model, but only on 6 evals in 2 categories, so its position is still uncertain.
+GPT-6.3 Astra leads with 67 evals in 10 of 11 categories, ahead of Claude Opus 5.6 (78.1, 56 evals, 9 categories) and Claude Fable 5.2 (76.7, 66 evals, 9 categories). Claude Sonnet 5.6 is #5 (72.5, 49 evals, 9 categories), and Claude Opus 5.5 (#7, 71.9) remains the only model with results in all 11 categories. The open-weight Ling 3.3 Flash is the best-placed open model, but only on 6 evals in 2 categories, so its position is still uncertain.
 
 ## Using the data
 
