@@ -2,6 +2,12 @@
  "note": "Errors found in this leaderboard's data or method, and upstream benchmark changes that forced data to be replaced. Newest first. Add an entry whenever published data is changed for a reason other than a normal source update.",
  "entries": [
   {
+   "date": "2027-01-01",
+   "type": "upstream",
+   "what": "Epoch AI recomputed its Epoch Capabilities Index; 76 of the 77 stored values for tracked models moved, the largest by 0.67 (Claude Opus 5.6 175.79 to 176.46).",
+   "fix": "Rows replaced with the current values; two tracked models (MiMo-V2.6 Pro, Seed 2.0 Pro) received first values and none was removed."
+  },
+  {
    "date": "2026-12-29",
    "type": "upstream",
    "what": "Epoch AI recomputed its Epoch Capabilities Index; 63 of the 77 stored values for tracked models moved, the largest by 1.09 (Claude Opus 5.6 174.7 to 175.79).",
@@ -260,5 +266,5 @@
    "fix": "Source priority added (independent > paper > vendor > aggregator); ProgramBench split into 'fully resolved' and 'almost resolved'."
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2027-01-01"
 }

@@ -8,7 +8,7 @@ How close is a 100B open model to the frontier? Updated every two days.
 **[Live leaderboard →](https://acrab-agentic-labs.github.io/llm-standings/)**
 
 <!-- badges:start -->
-![updated every 2 days](https://img.shields.io/badge/updated-every%202%20days-4c78a8) ![code MIT](https://img.shields.io/badge/code-MIT-555) ![data CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-555) ![models 137](https://img.shields.io/badge/models-137-d9734e) ![benchmarks 479](https://img.shields.io/badge/benchmarks-479-d9734e) ![sources 229](https://img.shields.io/badge/sources-229-d9734e)
+![updated every 2 days](https://img.shields.io/badge/updated-every%202%20days-4c78a8) ![code MIT](https://img.shields.io/badge/code-MIT-555) ![data CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-555) ![models 137](https://img.shields.io/badge/models-137-d9734e) ![benchmarks 480](https://img.shields.io/badge/benchmarks-480-d9734e) ![sources 230](https://img.shields.io/badge/sources-230-d9734e)
 <!-- badges:end -->
 
 ---
@@ -31,15 +31,15 @@ The full method, including how saturated and stale benchmarks are handled, is in
 
 ## Snapshot
 
-Overall percentile across categories, independent results only. As of **2026-12-29**; see the [live leaderboard](https://acrab-agentic-labs.github.io/llm-standings/) for today's numbers.
+Overall percentile across categories, independent results only. As of **2027-01-01**; see the [live leaderboard](https://acrab-agentic-labs.github.io/llm-standings/) for today's numbers.
 
 | | Model | Size | Overall | Rank | Evidence |
 |---|---|---|---:|---:|---|
-| Closed frontier | GPT-6.3 Astra | undisclosed | 79.8 | 1 / 109 | 67 evals · 10 categories |
-| Best open model | Ling 3.3 Flash | 560B, 25B active | 60.0 | 21 / 109 | 6 evals · 2 categories |
-| Best open, 40–150B | Qwen3.8 Flash-Next | 125B, 6B active | 52.7 | 33 / 109 | 10 evals · 4 categories |
+| Closed frontier | GPT-6.3 Astra | undisclosed | 79.8 | 1 / 110 | 68 evals · 10 categories |
+| Best open model | Ling 3.3 Flash | 560B, 25B active | 60.0 | 20 / 110 | 6 evals · 2 categories |
+| Best open, 40–150B | Qwen3.8 Flash-Next | 125B, 6B active | 52.7 | 33 / 110 | 10 evals · 4 categories |
 
-GPT-6.3 Astra leads with 67 evals in 10 of 11 categories, ahead of Claude Opus 5.6 (78.1, 56 evals, 9 categories) and Claude Fable 5.2 (76.7, 66 evals, 9 categories). Claude Sonnet 5.6 is #5 (72.5, 49 evals, 9 categories), and Claude Opus 5.5 (#7, 71.9) remains the only model with results in all 11 categories. The open-weight Ling 3.3 Flash is the best-placed open model, but only on 6 evals in 2 categories, so its position is still uncertain.
+GPT-6.3 Astra leads with 68 evals in 10 of 11 categories, ahead of Claude Opus 5.6 (78.7, 58 evals, 9 categories) and Claude Fable 5.2 (76.6, 67 evals, 9 categories). Claude Sonnet 5.6 is #5 (73.1, 51 evals, 9 categories); Claude Opus 5.5 (#7, 71.5) and GPT-6 Astra (#8, 69.8) have results in all 11 categories. The open-weight Ling 3.3 Flash is the best-placed open model, but only on 6 evals in 2 categories, so its position is still uncertain.
 
 ## Using the data
 

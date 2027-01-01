@@ -159,10 +159,11 @@ Category rankings are used in the heatmap, each category tab and the Size tab. E
 - Old values are not silently overwritten: earlier best scores remain in the dated snapshots and the changelog.
 - Changes made by a benchmark's own publisher, such as a new version or a revised dataset, are logged too, because they replace data.
 
-**Log** (as of 2026-12-29; the live list is in `data/corrections.json`):
+**Log** (as of 2027-01-01; the live list is in `data/corrections.json`):
 
 | Date | Type | What was wrong / changed | Fix |
 |---|---|---|---|
+| 2027-01-01 | Upstream | Epoch AI recomputed its Epoch Capabilities Index; 76 of the 77 stored values for tracked models moved, the largest by 0.67 (Claude Opus 5.6 175.79 to 176.46). | Rows replaced with the current values; two tracked models (MiMo-V2.6 Pro, Seed 2.0 Pro) received first values and none was removed. |
 | 2026-12-29 | Upstream | Epoch AI recomputed its Epoch Capabilities Index; 63 of the 77 stored values for tracked models moved, the largest by 1.09 (Claude Opus 5.6 174.7 to 175.79). | Rows replaced with the current values; no tracked model was added or removed. |
 | 2026-12-28 | Upstream | Kaggle re-evaluated its SimpleQA Verified leaderboard on 2026-12-23; all 20 stored values of still-listed tracked models moved, the largest by 8.2 (Grok 4.6 52.9 to 44.7), and Gemini 3.7 Flash, gpt-oss-20b, Ergo 1.0 and a plain "Deepseek V4.1 Flash" entry are no longer listed. | Rows replaced with the current board; the rows of entries no longer listed were removed. |
 | 2026-12-28 | Upstream | Epoch AI recomputed its Epoch Capabilities Index after adding models; all 72 stored values for tracked models moved, the largest by 1.08 (Mistral Large 4 154.98 to 153.9). | Rows replaced with the current values; Gemini Helium, Mistral 5 Nano and Muse Glimmer 1.5 gained their first ECI values. |

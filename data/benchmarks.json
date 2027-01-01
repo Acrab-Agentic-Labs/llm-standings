@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2027-01-01",
  "benchmarks": [
   {
    "id": "3jsbench",
@@ -7073,6 +7073,21 @@
    "added": "2026-12-28",
    "internal": false,
    "leaderboard": "https://artificialanalysis.ai/evaluations"
+  },
+  {
+   "id": "ethbench-index",
+   "name": "EthBench Index",
+   "category": "coding",
+   "scope": "AI coding agents implement new synthetic Ethereum protocol specifications as working client code across execution, consensus and cross-layer clients",
+   "feature": "Hidden tests plus build and client tests; Medium and Large tasks on geth, nethermind, reth, prysm, lighthouse; Large weighs twice a Medium; only fully solved tasks count",
+   "metric": "index 0-100 (90% interval)",
+   "higher_better": true,
+   "status": "new",
+   "url": "https://ethbench.ai",
+   "added_by": "auto",
+   "added": "2027-01-01",
+   "internal": false,
+   "leaderboard": "https://ethbench.ai"
   }
  ]
 }

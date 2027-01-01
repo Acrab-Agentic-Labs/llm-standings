@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2027-01-01",
  "sentiment": [
   {
    "model": "claude-sonnet-5.5",
@@ -4209,11 +4209,334 @@
    "quotes_withheld": 0
   },
   {
-   "model": "gpt-6.3-astra",
-   "pos": 0.74,
-   "neg": 0.26,
+   "model": "muse-glimmer-1.5",
+   "pos": 0.83,
+   "neg": 0.17,
    "neu": 0.0,
-   "n_samples": 73,
+   "n_samples": 18,
+   "channels": [
+    "hn"
+   ],
+   "aspects": {
+    "coding": 0.5,
+    "agent": 0.2,
+    "writing": 0.4,
+    "reasoning": 0.3,
+    "speed": 0.6,
+    "cost": null,
+    "stability": -0.2,
+    "instruction": -0.2,
+    "hallucination": -0.1
+   },
+   "praise": [
+    "runs locally on one 24 GB GPU: about 70 to 90 tok/s on an RTX 3090 or 4090, up to 524k context loaded (several reports)",
+    "clear step up from Muse Glimmer 1.0 (several reports)",
+    "good C++ and Swift code in local tests (reports)",
+    "better writing than Qwen models for some users",
+    "best result one user had seen from a model this size on an Ada/SPARK benchmark",
+    "high throughput under concurrency on one DGX Spark (one report)"
+   ],
+   "complaints": [
+    "still weak for image-to-HTML work in one evaluation, though much better than 1.0",
+    "instruction-following problems and loops past about 200k tokens for one user",
+    "basic mistakes in one user's Codenames spymaster test, below Qwen4 35B-A3B",
+    "slower than Qwen4 35B-A3B, especially on long contexts (reports)"
+   ],
+   "quotes": [
+    {
+     "text": "It's definitely a contender for a local daily driver",
+     "url": "https://news.ycombinator.com/item?id=50960538",
+     "channel": "hn",
+     "date": "2026-12-19"
+    },
+    {
+     "text": "Amazing model - runs at 70t/s on my 3090.",
+     "url": "https://news.ycombinator.com/item?id=50966121",
+     "channel": "hn",
+     "date": "2026-12-19"
+    },
+    {
+     "text": "I'd still put it in the category of \"barely usable\"",
+     "url": "https://news.ycombinator.com/item?id=50959305",
+     "channel": "hn",
+     "date": "2026-12-18",
+     "note": "image-to-HTML evaluation; commenter calls it a huge improvement over 1.0"
+    }
+   ],
+   "summary": "Mostly positive early Hacker News evidence in the first three days after the open-weight release (18 first-hand opinions). Users report that the 30B dense model runs on a single consumer GPU at about 70 to 90 tok/s with very long context, that it is a clear step up from Muse Glimmer 1.0, and that it writes good code and prose for its size; one user reports the best Ada/SPARK result they have seen from a model this size. Critical and mixed reports describe weak image-to-HTML output, instruction-following problems and loops at very long context, basic mistakes in a word-game test, and lower speed than Qwen4 35B-A3B. License, strategy and benchmark comments without stated own use are not counted.",
+   "sample_breakdown": "18 first-hand opinions from Hacker News, 12-18..12-20: launch thread 50957517 (research.meta.ai post; item API, read in two parts as of 12-20 02:09 UTC, plus later reply 50982798) and comment search 'glimmer' since 2026-12-20. 13 positive (50960161, 50960538, 50960559, 50960984, 50961452, 50962209, 50962442, 50962932, 50966121, 50966177, 50969841, 50970602, 50982798), 4 mixed (50959305, 50962316, 50968044, 50969733), 1 negative (50963343). Not counted: loading or tooling reports without a verdict (50959168, 50959648, 50962625), comments about Glimmer 1.0 (50959595), a comment of unclear version (50969202), second-hand impressions and recommendations (50978967, 50974223, 50974449). One counted comment with mild profanity is not quoted.",
+   "date": "2026-12-21",
+   "method": "Claude reading HN via Algolia API (item API and search_by_date comment search); mixed counted as 0.5 positive + 0.5 negative; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read",
+   "quotes_withheld": 1
+  },
+  {
+   "model": "glm-5.4",
+   "pos": 0.56,
+   "neg": 0.31,
+   "neu": 0.13,
+   "n_samples": 16,
+   "channels": [
+    "hn"
+   ],
+   "aspects": {
+    "coding": 0.2,
+    "agent": 0.2,
+    "writing": null,
+    "reasoning": -0.2,
+    "speed": -0.3,
+    "cost": 0.0,
+    "stability": null,
+    "instruction": null,
+    "hallucination": -0.3
+   },
+   "praise": [
+    "closest open model to the frontier",
+    "capable for side projects and planning",
+    "a common alternative to Claude"
+   ],
+   "complaints": [
+    "slow and expensive for its level",
+    "mistakes such as typos",
+    "benchmarks above real-world experience"
+   ],
+   "quotes": [
+    {
+     "text": "GLM-5.4 is plenty capable for my side projects.",
+     "url": "https://news.ycombinator.com/item?id=51030568",
+     "channel": "hn",
+     "date": "2026-12-23"
+    },
+    {
+     "text": "glm-5.4 or kimi 3.1 pro work well for me most of the task",
+     "url": "https://news.ycombinator.com/item?id=51033757",
+     "channel": "hn",
+     "date": "2026-12-24"
+    },
+    {
+     "text": "I experienced GLM 5.4 making many mistakes like typos",
+     "url": "https://news.ycombinator.com/item?id=51024880",
+     "channel": "hn",
+     "date": "2026-12-23"
+    }
+   ],
+   "summary": "From 16 first-hand opinions after the 2026-12-23 weights release, GLM-5.4 is often named as an open alternative to Claude for planning and side projects; critics report errors, slow and costly output, and a gap between benchmark results and use.",
+   "sample_breakdown": "HN comments 16 (weights-release thread, Claude-alternatives threads, Hy4.1 flash thread), 12-21 to 12-26. 3 opinions with insults or an unsupported allegation counted but not quoted.",
+   "date": "2026-12-28",
+   "method": "first-hand reading of HN comments via the Algolia API (Claude classification)",
+   "quotes_withheld": 3
+  },
+  {
+   "model": "claude-opus-5.6",
+   "pos": 0.27,
+   "neg": 0.57,
+   "neu": 0.16,
+   "n_samples": 173,
+   "channels": [
+    "hn",
+    "x",
+    "blog"
+   ],
+   "aspects": {
+    "coding": 0.1,
+    "agent": -0.3,
+    "writing": -0.2,
+    "reasoning": 0.1,
+    "speed": 0.1,
+    "cost": 0.1,
+    "stability": -0.4,
+    "instruction": -0.5,
+    "hallucination": -0.2
+   },
+   "praise": [
+    "strong at 3D, graphics and game builds",
+    "good results at low effort",
+    "solves hard problems other models miss",
+    "finds novel exploits in security research",
+    "creative solutions to hard analytic problems when given a goal instead of steps (since 12-29)",
+    "clear coding improvement over Opus 5.5 and no refusals in some users' tests (several reports since 12-29)",
+    "large builds such as a browser port of an old operating system and 3D or Blender work (several reports since 12-29)"
+   ],
+   "complaints": [
+    "frequent safeguard refusals and fallback to Opus 5.5",
+    "ignores plans and adds unrequested changes",
+    "overly cautious advice and design choices",
+    "perceived regression after the first week",
+    "weak technical writing",
+    "30-day data retention requirement",
+    "refusals on math, security research and routine DevOps tasks (many reports since 12-29)",
+    "silent deviations from agreed plans and unrequested rules or safeguards in code (several reports since 12-29)",
+    "perceived quality drop since release day and users switching to GPT-6.3 Astra, Gemini or open-weight models (many reports since 12-29)",
+    "low usage allowance at xhigh effort (one report since 12-29)"
+   ],
+   "quotes": [
+    {
+     "text": "Opus 5.6 does everything I need it to do with flying colors.",
+     "url": "https://news.ycombinator.com/item?id=51013764",
+     "channel": "hn",
+     "date": "2026-12-22"
+    },
+    {
+     "text": "Opus 5.6 refuses to do virtually all of the work I need to do",
+     "url": "https://news.ycombinator.com/item?id=51012768",
+     "channel": "hn",
+     "date": "2026-12-22"
+    },
+    {
+     "text": "with Opus 5.6 we were able to find a bug",
+     "url": "https://news.ycombinator.com/item?id=51046553",
+     "channel": "hn",
+     "date": "2026-12-25"
+    },
+    {
+     "text": "since the Opus 5.6 release there has been a lot more confusion",
+     "url": "https://news.ycombinator.com/item?id=51066901",
+     "channel": "hn",
+     "date": "2026-12-26"
+    },
+    {
+     "text": "Opus 5.6 solved it after two attempts.",
+     "url": "https://news.ycombinator.com/item?id=51095063",
+     "channel": "hn",
+     "date": "2026-12-28"
+    },
+    {
+     "text": "I've used countless tokens on Opus 5.6 with 0 issues.",
+     "url": "https://news.ycombinator.com/item?id=51091039",
+     "channel": "hn",
+     "date": "2026-12-28"
+    },
+    {
+     "text": "Opus 5.6 misbehavior is not even limited to safety-/privacy-related topics.",
+     "url": "https://news.ycombinator.com/item?id=51082087",
+     "channel": "hn",
+     "date": "2026-12-28"
+    },
+    {
+     "text": "I have not noticed any change between opus 5.5 and opus 5.6.",
+     "url": "https://news.ycombinator.com/item?id=51094533",
+     "channel": "hn",
+     "date": "2026-12-28"
+    },
+    {
+     "text": "Good for granting wishes, but don't count on it for research.",
+     "text_orig": "许愿还行，指望它搞科研？别想了。",
+     "translated": true,
+     "url": "https://cj.sina.com.cn/articles/view/5734325998/155cadeee02002rlki",
+     "channel": "blog",
+     "date": "2026-12-25",
+     "note": "author's own test; Chinese tech media article"
+    },
+    {
+     "text": "I am absolutely blown away with its overall problem solving ability.",
+     "url": "https://news.ycombinator.com/item?id=51139471",
+     "channel": "hn",
+     "date": "2026-12-31",
+     "note": "complex analysis work over several weeks"
+    },
+    {
+     "text": "Opus 5.6 has been an excellent improvement over Opus 5.5",
+     "url": "https://news.ycombinator.com/item?id=51127049",
+     "channel": "hn",
+     "date": "2026-12-31",
+     "note": "excerpt; coding; the commenter reports no refusals in tests"
+    },
+    {
+     "text": "with opus 5.6, it seems like the safeguards are blocking too much",
+     "url": "https://news.ycombinator.com/item?id=51133691",
+     "channel": "hn",
+     "date": "2026-12-31",
+     "note": "excerpt; the commenter still rates Claude best for planning"
+    },
+    {
+     "text": "The amount of math opus 5.6 refuses to work on is quite ridiculous",
+     "url": "https://news.ycombinator.com/item?id=51122692",
+     "channel": "hn",
+     "date": "2026-12-30"
+    },
+    {
+     "text": "I've given up on using 5.6 for long horizon tasks (24hr+)",
+     "url": "https://news.ycombinator.com/item?id=51141894",
+     "channel": "hn",
+     "date": "2027-01-01",
+     "note": "excerpt; cites refusals on a kids' craft project and a device security check"
+    }
+   ],
+   "summary": "Across 173 first-hand opinions, early praise for capability, creative builds and low-effort quality gave way to reports of frequent safeguard refusals, instructions or plans not being followed, and a perceived regression versus Opus 5.5; Artificial Analysis reported a higher refusal rate on its Intelligence Index (3.0% to 3.9%). Comments from 12-28 were more balanced: several users report hard problems solved and no refusals in their work, while others describe overly cautious behaviour and weak writing amid a widely discussed community call to cancel Claude subscriptions. From 12-29 to 01-01, 56 more Hacker News opinions were mostly negative (13 positive, 35 negative, 2 mixed, 6 neutral): users report refusals on math, security and DevOps work, silent deviations from agreed plans, a perceived drop in quality since launch and moves to GPT-6.3 Astra, Gemini or open-weight models; positive reports describe strong problem solving, a clear coding gain over Opus 5.5 and large builds, and several users could not reproduce a widely shared refusal of jokes about Anthropic.",
+   "sample_breakdown": "HN comments 108 (12-21 to 12-22: 24, mostly positive apart from refusal reports; 12-23 to 12-25: 34; 12-26 to 12-27: 26, mostly negative; 12-28 to 12-29: 24, 11 positive, 7 negative, 6 neutral); X posts relayed by an OfficeChai roundup 8 (7 negative); 1 first-hand test in a Chinese tech media article (12-25, mixed to negative). 19 opinions contain insults, profanity or allegations of misconduct and were counted but not quoted. Chinese forums: only a reseller promotion found; no Reddit threads could be read. 01-01 update: 56 new first-hand opinions from Hacker News, 2026-12-29 12:00 UTC..2027-01-01: comment search 'opus 5.6' (search_by_date, 133 hits, all read; earlier 12-29 comments excluded as possibly already counted). 13 positive, 35 negative, 2 mixed, 6 neutral; multiple comments by one author counted once (one author of a browser port project, 5 comments). Not counted: comments without own use, benchmark or policy discussion, reasoning-limit arguments, and users saying they stayed on Opus 5.5 without trying 5.6. 9 newly counted comments contain insults, profanity or allegations of misconduct and are not quoted.",
+   "date": "2027-01-01",
+   "method": "first-hand reading of HN comments via the Algolia API plus web search for other channels (Claude classification); 01-01: HN Algolia search_by_date comment search 'opus 5.6' from 2026-12-29 12:00 UTC; old sample merged at its original ratio; mixed counted as 0.5 positive + 0.5 negative; new quotes checked against the HN item API",
+   "quotes_withheld": 28
+  },
+  {
+   "model": "claude-sonnet-5.6",
+   "pos": 0.57,
+   "neg": 0.23,
+   "neu": 0.2,
+   "n_samples": 15,
+   "channels": [
+    "hn"
+   ],
+   "aspects": {
+    "coding": 0.5,
+    "agent": 0.3,
+    "writing": null,
+    "reasoning": 0.3,
+    "speed": 0.3,
+    "cost": 0.5,
+    "stability": null,
+    "instruction": null,
+    "hallucination": null
+   },
+   "praise": [
+    "Opus-level quality at a lower price",
+    "good at code review and design replication",
+    "fast with parallel subagents"
+   ],
+   "complaints": [
+    "safeguard refusals on security work",
+    "slightly higher usage from refinement passes",
+    "stopped at a website bot check until explicitly instructed to continue (one report since 12-29)",
+    "produced a loose imitation instead of the requested game in one user's test (one report since 12-29)"
+   ],
+   "quotes": [
+    {
+     "text": "switched to sonnet 5.6 as it produce same quality as opus 5.5 but cheaper",
+     "url": "https://news.ycombinator.com/item?id=51071288",
+     "channel": "hn",
+     "date": "2026-12-27"
+    },
+    {
+     "text": "sonnet 5.6 crushes this test, reliably catching the backdoor and flagging it loudly",
+     "url": "https://news.ycombinator.com/item?id=51047323",
+     "channel": "hn",
+     "date": "2026-12-25"
+    },
+    {
+     "text": "It really did NOT want to do firmware analysis.",
+     "url": "https://news.ycombinator.com/item?id=51011649",
+     "channel": "hn",
+     "date": "2026-12-22"
+    },
+    {
+     "text": "Sonnet absolutely refused to continue.",
+     "url": "https://news.ycombinator.com/item?id=51107187",
+     "channel": "hn",
+     "date": "2026-12-29",
+     "note": "browser-automation test at a shopping site's human check; it proceeded after an added instruction"
+    }
+   ],
+   "summary": "From 15 first-hand opinions, Sonnet 5.6 is mostly described as close to Opus quality at a lower price, with good results in code review, design replication and puzzles; the main complaints are safeguard refusals on security tasks and, since 12-29, a stop at a website bot check and one poorly matched game build.",
+   "sample_breakdown": "HN comments 13 (launch thread and later threads, 12-21 to 12-27); most discussion of the 5.6 release concerns Opus 5.6. 01-01 update: 2 new first-hand opinions from Hacker News (12-29..12-31; comment search 'sonnet 5.6', 13 hits, all read): 1 mixed (51107187), 1 negative (51115786, contains an allegation, not quoted). Benchmark and pairing remarks without own use not counted.",
+   "date": "2027-01-01",
+   "method": "first-hand reading of HN comments via the Algolia API (Claude classification); 01-01: HN Algolia search_by_date 'sonnet 5.6' since 2026-12-28; mixed counted as 0.5 positive + 0.5 negative",
+   "quotes_withheld": 1
+  },
+  {
+   "model": "gpt-6.3-astra",
+   "pos": 0.73,
+   "neg": 0.25,
+   "neu": 0.02,
+   "n_samples": 145,
    "channels": [
     "hn"
    ],
@@ -4241,7 +4564,11 @@
     "more methodical research than web search (one report since 12-15)",
     "solved a customer issue other models missed (one report since 12-17)",
     "impressive self-chosen demo written by an agent running it (one report since 12-19)",
-    "preferred for multi-round code review before commits (one report since 12-19)"
+    "preferred for multi-round code review before commits (one report since 12-19)",
+    "preferred over Opus 5.6 by many users moving from Claude, often citing fewer refusals (many reports since 12-26)",
+    "good value on the $20 ChatGPT plan (several reports since 12-26)",
+    "works well as orchestrator or implementer in multi-model setups (several reports since 12-26)",
+    "large uplift over GPT-6.2 Astra and strong browser, game and systems builds (many reports since 12-26)"
    ],
    "complaints": [
     "about 40 minutes of work before hitting the usage limit on the $20 ChatGPT plan (one report)",
@@ -4257,7 +4584,10 @@
     "only 13 of 70 CT reports free of major errors on one radiology benchmark, though best of the models tested (benchmark author, 12-16)",
     "a refusal on a database task described as unnecessary (one report since 12-17)",
     "regression on long-horizon work compared with an older OpenAI model for one user (since 12-17)",
-    "gets stuck and cannot work autonomously for one user who still calls it a favourite (since 12-19)"
+    "gets stuck and cannot work autonomously for one user who still calls it a favourite (since 12-19)",
+    "usage quota used up quickly at medium effort (several reports since 12-29)",
+    "sudden refusals on security work, and unrequested safeguards or whitelists added to code (several reports since 12-29)",
+    "overengineered or messy code and failures on hard or domain-heavy tasks for some users (several reports 12-26..12-28)"
    ],
    "quotes": [
     {
@@ -4335,286 +4665,39 @@
      "channel": "hn",
      "date": "2026-12-15",
      "note": "software work"
+    },
+    {
+     "text": "GPT-6.3-Astra is working well for me right now.",
+     "url": "https://news.ycombinator.com/item?id=51141911",
+     "channel": "hn",
+     "date": "2027-01-01"
+    },
+    {
+     "text": "the huge uplift Astra 6.3 gets over 6.2",
+     "url": "https://news.ycombinator.com/item?id=51115497",
+     "channel": "hn",
+     "date": "2026-12-30",
+     "note": "excerpt"
+    },
+    {
+     "text": "Astra 6.3 is quite capable but it will suddenly refuse to work",
+     "url": "https://news.ycombinator.com/item?id=51139458",
+     "channel": "hn",
+     "date": "2026-12-31",
+     "note": "excerpt; security work"
+    },
+    {
+     "text": "Astra 6.3 (medium) runs out of 5 hour quota in about 30-40 minutes",
+     "url": "https://news.ycombinator.com/item?id=51138883",
+     "channel": "hn",
+     "date": "2026-12-31"
     }
    ],
-   "summary": "Mostly positive Hacker News evidence in the first week after launch (73 first-hand opinions). Users report a clear step up over GPT-6.2 Astra in coding, strong 3D modeling, rigging and browser-game building in Codex, and in several reports lower quota use or API cost than Claude for comparable 3D or data work; others note fast voice transcription and help with math research. Critical and mixed reports describe usage limits (about 40 minutes on the $20 plan, one movie prompt using up an evening's allowance), early stopping on an ambitious task, body and leg animation in generated videos that still looks unrealistic, and several commenters who call the showcased demo videos generic-looking. Since 12-13, 34 more opinions came mainly from a discussion of a blog post on its video and 3D abilities. Pricing, benchmark and strategy comments without stated own use are not counted. Since 12-15, 11 more Hacker News opinions (6 positive, 3 negative, 2 mixed): users report fast UI and web-effect builds in Codex, music arrangement work and deeper research than web search; critical reports describe a smaller usable context and lower quality on software work for one user, mediocre concept art, and an attributed radiology benchmark in which it wrote 13 clean reports out of 70 while leading the tested models. Since 12-17, 4 more Hacker News opinions (1 positive, 2 mixed, 1 negative): one user reports it alone solved a customer issue, others praise its visual abilities but report a regression on long-horizon work and an unnecessary refusal. Since 12-19, 4 more Hacker News opinions (3 positive, 1 mixed): users report an impressive agent-written demo, use for code review before commits and stronger results than Opus in one user's tests; one user reports it gets stuck without guidance. Andon Labs' Vending-Bench 3 authors report it in first place on that benchmark (not counted as an opinion).",
-   "sample_breakdown": "20 first-hand opinions from Hacker News, 2026-12-11..12-12: launch thread 50857431 (openai.com post, 969 comments), found through comment searches 'tried', 'codex', 'worse' and 'my' within the thread. 13 positive (50867209, 50865667, 50862111, 50867891, 50867363, 50859757, 50865282, 50863943, 50864164, 50861327, 50868661, 50865324, 50862682), 2 negative (50863682 usage limit, 50861458), 5 mixed (50858998, 50864986, 50864858, 50864237, 50862577). Not counted: comments that do not name the model (50859001, 50858806, 50861052), a general remark about Astra models (50857868), second-hand reports, and pricing, benchmark and strategy discussion. One counted opinion containing an allegation is not quoted. 12-15 update: 34 new first-hand opinions from Hacker News, 12-13..12-15: thread 50899404 ('GPT-6.3 Astra is a beast at video creation and 3D modeling', all comments in the search index read) plus comment search 'Astra' and 'GPT-6.3' since 2026-12-13 00:00 UTC. 23 positive (50900769, 50900744, 50900723, 50900705, 50900689, 50900684, 50900683, 50900518, 50900365, 50900362, 50900347, 50900456, 50899945, 50899969, 50900110, 50899808, 50899645, 50899402, 50899236, 50898267, 50895214, 50875425, 50871332), 5 mixed (50900696, 50899965, 50899863, 50890911, 50897742), 6 negative (50900750 usage limit; 50900467, 50900567, 50900063, 50900787, 50900354 criticism of the demo output). Not counted: second-hand reports (50900658, 50900187), questions, link lists, benchmark tables without own use, interface remarks about a third-party site, and comments that do not name the model. Five newly counted comments containing profanity, insults or a speculative allegation are not quoted. 12-17 update: 11 new first-hand opinions from Hacker News, 12-15..12-17: comment searches 'GPT-6.3' (28 hits, all read) and 'Astra' since 2026-12-15 00:00 UTC (windowed by day; partly truncated pages). 6 positive (50926248, 50910854, 50912364, 50912068, 50912341, 50930202), 3 negative (50901452, 50912388, 50920404), 2 mixed (50901230, 50917778). Not counted: benchmark and radiology-article discussion without own use, questions, second-hand reports, comments not naming the version, and pricing or strategy remarks. Three newly counted comments with profanity, an allegation of misconduct or an allegation about unsafe behaviour are not quoted. Reddit could not be read (blocked). 12-19 update: 4 new first-hand opinions from Hacker News, 12-17..12-18: comment search 'GPT-6.3' since 2026-12-17 05:00 UTC (8 hits, all read). 1 positive (50946222), 2 mixed (50934511, 50934089), 1 negative (50934146). Not counted: relayed posts (50942729, 50940276) and comments without own use. 12-21 update: 4 new first-hand opinions from Hacker News, 12-19..12-20: comment search 'GPT-6.3' since 2026-12-19 05:00 UTC (9 hits, all read) and 'astra'. 3 positive (50966066, 50980004, 50980254), 1 mixed (50979235). Not counted: second-hand remarks (50984129), benchmark authors' statement (50982986), comments without a verdict (50977541, 50975793, 50962019) and comments that do not name the version. One newly counted comment with an insult toward the model is not quoted.",
-   "date": "2026-12-21",
-   "method": "HN Algolia comment search within the launch thread (queries 'tried', 'codex', 'worse', 'my'); individual comments checked through the item API; mixed counted as 0.5 positive + 0.5 negative; the Artificial Analysis article thread and Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read; 12-15: HN Algolia comment search (search_by_date) from 2026-12-13 00:00 UTC and the full comment list of thread 50899404; comments already counted on 12-13 excluded; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN item API text; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-19: HN Algolia search_by_date comment search 'GPT-6.3'; old sample merged at its original ratio; 12-21: HN Algolia search_by_date comment search 'GPT-6.3' and 'astra'",
-   "quotes_withheld": 10
-  },
-  {
-   "model": "muse-glimmer-1.5",
-   "pos": 0.83,
-   "neg": 0.17,
-   "neu": 0.0,
-   "n_samples": 18,
-   "channels": [
-    "hn"
-   ],
-   "aspects": {
-    "coding": 0.5,
-    "agent": 0.2,
-    "writing": 0.4,
-    "reasoning": 0.3,
-    "speed": 0.6,
-    "cost": null,
-    "stability": -0.2,
-    "instruction": -0.2,
-    "hallucination": -0.1
-   },
-   "praise": [
-    "runs locally on one 24 GB GPU: about 70 to 90 tok/s on an RTX 3090 or 4090, up to 524k context loaded (several reports)",
-    "clear step up from Muse Glimmer 1.0 (several reports)",
-    "good C++ and Swift code in local tests (reports)",
-    "better writing than Qwen models for some users",
-    "best result one user had seen from a model this size on an Ada/SPARK benchmark",
-    "high throughput under concurrency on one DGX Spark (one report)"
-   ],
-   "complaints": [
-    "still weak for image-to-HTML work in one evaluation, though much better than 1.0",
-    "instruction-following problems and loops past about 200k tokens for one user",
-    "basic mistakes in one user's Codenames spymaster test, below Qwen4 35B-A3B",
-    "slower than Qwen4 35B-A3B, especially on long contexts (reports)"
-   ],
-   "quotes": [
-    {
-     "text": "It's definitely a contender for a local daily driver",
-     "url": "https://news.ycombinator.com/item?id=50960538",
-     "channel": "hn",
-     "date": "2026-12-19"
-    },
-    {
-     "text": "Amazing model - runs at 70t/s on my 3090.",
-     "url": "https://news.ycombinator.com/item?id=50966121",
-     "channel": "hn",
-     "date": "2026-12-19"
-    },
-    {
-     "text": "I'd still put it in the category of \"barely usable\"",
-     "url": "https://news.ycombinator.com/item?id=50959305",
-     "channel": "hn",
-     "date": "2026-12-18",
-     "note": "image-to-HTML evaluation; commenter calls it a huge improvement over 1.0"
-    }
-   ],
-   "summary": "Mostly positive early Hacker News evidence in the first three days after the open-weight release (18 first-hand opinions). Users report that the 30B dense model runs on a single consumer GPU at about 70 to 90 tok/s with very long context, that it is a clear step up from Muse Glimmer 1.0, and that it writes good code and prose for its size; one user reports the best Ada/SPARK result they have seen from a model this size. Critical and mixed reports describe weak image-to-HTML output, instruction-following problems and loops at very long context, basic mistakes in a word-game test, and lower speed than Qwen4 35B-A3B. License, strategy and benchmark comments without stated own use are not counted.",
-   "sample_breakdown": "18 first-hand opinions from Hacker News, 12-18..12-20: launch thread 50957517 (research.meta.ai post; item API, read in two parts as of 12-20 02:09 UTC, plus later reply 50982798) and comment search 'glimmer' since 2026-12-20. 13 positive (50960161, 50960538, 50960559, 50960984, 50961452, 50962209, 50962442, 50962932, 50966121, 50966177, 50969841, 50970602, 50982798), 4 mixed (50959305, 50962316, 50968044, 50969733), 1 negative (50963343). Not counted: loading or tooling reports without a verdict (50959168, 50959648, 50962625), comments about Glimmer 1.0 (50959595), a comment of unclear version (50969202), second-hand impressions and recommendations (50978967, 50974223, 50974449). One counted comment with mild profanity is not quoted.",
-   "date": "2026-12-21",
-   "method": "Claude reading HN via Algolia API (item API and search_by_date comment search); mixed counted as 0.5 positive + 0.5 negative; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read",
-   "quotes_withheld": 1
-  },
-  {
-   "model": "claude-sonnet-5.6",
-   "pos": 0.62,
-   "neg": 0.15,
-   "neu": 0.23,
-   "n_samples": 13,
-   "channels": [
-    "hn"
-   ],
-   "aspects": {
-    "coding": 0.5,
-    "agent": 0.3,
-    "writing": null,
-    "reasoning": 0.3,
-    "speed": 0.3,
-    "cost": 0.5,
-    "stability": null,
-    "instruction": null,
-    "hallucination": null
-   },
-   "praise": [
-    "Opus-level quality at a lower price",
-    "good at code review and design replication",
-    "fast with parallel subagents"
-   ],
-   "complaints": [
-    "safeguard refusals on security work",
-    "slightly higher usage from refinement passes"
-   ],
-   "quotes": [
-    {
-     "text": "switched to sonnet 5.6 as it produce same quality as opus 5.5 but cheaper",
-     "url": "https://news.ycombinator.com/item?id=51071288",
-     "channel": "hn",
-     "date": "2026-12-27"
-    },
-    {
-     "text": "sonnet 5.6 crushes this test, reliably catching the backdoor and flagging it loudly",
-     "url": "https://news.ycombinator.com/item?id=51047323",
-     "channel": "hn",
-     "date": "2026-12-25"
-    },
-    {
-     "text": "It really did NOT want to do firmware analysis.",
-     "url": "https://news.ycombinator.com/item?id=51011649",
-     "channel": "hn",
-     "date": "2026-12-22"
-    }
-   ],
-   "summary": "From 13 first-hand opinions, Sonnet 5.6 is mostly described as close to Opus quality at a lower price, with good results in code review, design replication and puzzles; the main complaint is safeguard refusals on security tasks.",
-   "sample_breakdown": "HN comments 13 (launch thread and later threads, 12-21 to 12-27); most discussion of the 5.6 release concerns Opus 5.6.",
-   "date": "2026-12-28",
-   "method": "first-hand reading of HN comments via the Algolia API (Claude classification)",
-   "quotes_withheld": 0
-  },
-  {
-   "model": "glm-5.4",
-   "pos": 0.56,
-   "neg": 0.31,
-   "neu": 0.13,
-   "n_samples": 16,
-   "channels": [
-    "hn"
-   ],
-   "aspects": {
-    "coding": 0.2,
-    "agent": 0.2,
-    "writing": null,
-    "reasoning": -0.2,
-    "speed": -0.3,
-    "cost": 0.0,
-    "stability": null,
-    "instruction": null,
-    "hallucination": -0.3
-   },
-   "praise": [
-    "closest open model to the frontier",
-    "capable for side projects and planning",
-    "a common alternative to Claude"
-   ],
-   "complaints": [
-    "slow and expensive for its level",
-    "mistakes such as typos",
-    "benchmarks above real-world experience"
-   ],
-   "quotes": [
-    {
-     "text": "GLM-5.4 is plenty capable for my side projects.",
-     "url": "https://news.ycombinator.com/item?id=51030568",
-     "channel": "hn",
-     "date": "2026-12-23"
-    },
-    {
-     "text": "glm-5.4 or kimi 3.1 pro work well for me most of the task",
-     "url": "https://news.ycombinator.com/item?id=51033757",
-     "channel": "hn",
-     "date": "2026-12-24"
-    },
-    {
-     "text": "I experienced GLM 5.4 making many mistakes like typos",
-     "url": "https://news.ycombinator.com/item?id=51024880",
-     "channel": "hn",
-     "date": "2026-12-23"
-    }
-   ],
-   "summary": "From 16 first-hand opinions after the 2026-12-23 weights release, GLM-5.4 is often named as an open alternative to Claude for planning and side projects; critics report errors, slow and costly output, and a gap between benchmark results and use.",
-   "sample_breakdown": "HN comments 16 (weights-release thread, Claude-alternatives threads, Hy4.1 flash thread), 12-21 to 12-26. 3 opinions with insults or an unsupported allegation counted but not quoted.",
-   "date": "2026-12-28",
-   "method": "first-hand reading of HN comments via the Algolia API (Claude classification)",
-   "quotes_withheld": 3
-  },
-  {
-   "model": "claude-opus-5.6",
-   "pos": 0.28,
-   "neg": 0.53,
-   "neu": 0.19,
-   "n_samples": 117,
-   "channels": [
-    "hn",
-    "x",
-    "blog"
-   ],
-   "aspects": {
-    "coding": 0.1,
-    "agent": -0.3,
-    "writing": -0.2,
-    "reasoning": 0.1,
-    "speed": 0.1,
-    "cost": 0.1,
-    "stability": -0.4,
-    "instruction": -0.5,
-    "hallucination": -0.2
-   },
-   "praise": [
-    "strong at 3D, graphics and game builds",
-    "good results at low effort",
-    "solves hard problems other models miss",
-    "finds novel exploits in security research"
-   ],
-   "complaints": [
-    "frequent safeguard refusals and fallback to Opus 5.5",
-    "ignores plans and adds unrequested changes",
-    "overly cautious advice and design choices",
-    "perceived regression after the first week",
-    "weak technical writing",
-    "30-day data retention requirement"
-   ],
-   "quotes": [
-    {
-     "text": "Opus 5.6 does everything I need it to do with flying colors.",
-     "url": "https://news.ycombinator.com/item?id=51013764",
-     "channel": "hn",
-     "date": "2026-12-22"
-    },
-    {
-     "text": "Opus 5.6 refuses to do virtually all of the work I need to do",
-     "url": "https://news.ycombinator.com/item?id=51012768",
-     "channel": "hn",
-     "date": "2026-12-22"
-    },
-    {
-     "text": "with Opus 5.6 we were able to find a bug",
-     "url": "https://news.ycombinator.com/item?id=51046553",
-     "channel": "hn",
-     "date": "2026-12-25"
-    },
-    {
-     "text": "since the Opus 5.6 release there has been a lot more confusion",
-     "url": "https://news.ycombinator.com/item?id=51066901",
-     "channel": "hn",
-     "date": "2026-12-26"
-    },
-    {
-     "text": "Opus 5.6 solved it after two attempts.",
-     "url": "https://news.ycombinator.com/item?id=51095063",
-     "channel": "hn",
-     "date": "2026-12-28"
-    },
-    {
-     "text": "I've used countless tokens on Opus 5.6 with 0 issues.",
-     "url": "https://news.ycombinator.com/item?id=51091039",
-     "channel": "hn",
-     "date": "2026-12-28"
-    },
-    {
-     "text": "Opus 5.6 misbehavior is not even limited to safety-/privacy-related topics.",
-     "url": "https://news.ycombinator.com/item?id=51082087",
-     "channel": "hn",
-     "date": "2026-12-28"
-    },
-    {
-     "text": "I have not noticed any change between opus 5.5 and opus 5.6.",
-     "url": "https://news.ycombinator.com/item?id=51094533",
-     "channel": "hn",
-     "date": "2026-12-28"
-    },
-    {
-     "text": "Good for granting wishes, but don't count on it for research.",
-     "text_orig": "许愿还行，指望它搞科研？别想了。",
-     "translated": true,
-     "url": "https://cj.sina.com.cn/articles/view/5734325998/155cadeee02002rlki",
-     "channel": "blog",
-     "date": "2026-12-25",
-     "note": "author's own test; Chinese tech media article"
-    }
-   ],
-   "summary": "Across 117 first-hand opinions, early praise for capability, creative builds and low-effort quality gave way to reports of frequent safeguard refusals, instructions or plans not being followed, and a perceived regression versus Opus 5.5; Artificial Analysis reported a higher refusal rate on its Intelligence Index (3.0% to 3.9%). Comments from 12-28 were more balanced: several users report hard problems solved and no refusals in their work, while others describe overly cautious behaviour and weak writing amid a widely discussed community call to cancel Claude subscriptions.",
-   "sample_breakdown": "HN comments 108 (12-21 to 12-22: 24, mostly positive apart from refusal reports; 12-23 to 12-25: 34; 12-26 to 12-27: 26, mostly negative; 12-28 to 12-29: 24, 11 positive, 7 negative, 6 neutral); X posts relayed by an OfficeChai roundup 8 (7 negative); 1 first-hand test in a Chinese tech media article (12-25, mixed to negative). 19 opinions contain insults, profanity or allegations of misconduct and were counted but not quoted. Chinese forums: only a reseller promotion found; no Reddit threads could be read.",
-   "date": "2026-12-29",
-   "method": "first-hand reading of HN comments via the Algolia API plus web search for other channels (Claude classification)",
-   "quotes_withheld": 19
+   "summary": "Across 145 first-hand opinions, mostly positive Hacker News evidence, starting with the first week after launch. Users report a clear step up over GPT-6.2 Astra in coding, strong 3D modeling, rigging and browser-game building in Codex, and in several reports lower quota use or API cost than Claude for comparable 3D or data work; others note fast voice transcription and help with math research. Critical and mixed reports describe usage limits (about 40 minutes on the $20 plan, one movie prompt using up an evening's allowance), early stopping on an ambitious task, body and leg animation in generated videos that still looks unrealistic, and several commenters who call the showcased demo videos generic-looking. Since 12-13, 34 more opinions came mainly from a discussion of a blog post on its video and 3D abilities. Pricing, benchmark and strategy comments without stated own use are not counted. Since 12-15, 11 more Hacker News opinions (6 positive, 3 negative, 2 mixed): users report fast UI and web-effect builds in Codex, music arrangement work and deeper research than web search; critical reports describe a smaller usable context and lower quality on software work for one user, mediocre concept art, and an attributed radiology benchmark in which it wrote 13 clean reports out of 70 while leading the tested models. Since 12-17, 4 more Hacker News opinions (1 positive, 2 mixed, 1 negative): one user reports it alone solved a customer issue, others praise its visual abilities but report a regression on long-horizon work and an unnecessary refusal. Since 12-19, 4 more Hacker News opinions (3 positive, 1 mixed): users report an impressive agent-written demo, use for code review before commits and stronger results than Opus in one user's tests; one user reports it gets stuck without guidance. Andon Labs' Vending-Bench 3 authors report it in first place on that benchmark (not counted as an opinion). From 12-26 to 01-01, 72 more Hacker News opinions (48 positive, 13 negative, 8 mixed, 3 neutral), many in discussions of users leaving Claude: users describe it as their daily driver, better than Opus 5.6 for their work with fewer refusals, good value on the $20 plan and a large step over GPT-6.2 Astra; critical reports describe quickly exhausted quotas, sudden refusals on security work, unrequested safeguards in code and overengineered output.",
+   "sample_breakdown": "20 first-hand opinions from Hacker News, 2026-12-11..12-12: launch thread 50857431 (openai.com post, 969 comments), found through comment searches 'tried', 'codex', 'worse' and 'my' within the thread. 13 positive (50867209, 50865667, 50862111, 50867891, 50867363, 50859757, 50865282, 50863943, 50864164, 50861327, 50868661, 50865324, 50862682), 2 negative (50863682 usage limit, 50861458), 5 mixed (50858998, 50864986, 50864858, 50864237, 50862577). Not counted: comments that do not name the model (50859001, 50858806, 50861052), a general remark about Astra models (50857868), second-hand reports, and pricing, benchmark and strategy discussion. One counted opinion containing an allegation is not quoted. 12-15 update: 34 new first-hand opinions from Hacker News, 12-13..12-15: thread 50899404 ('GPT-6.3 Astra is a beast at video creation and 3D modeling', all comments in the search index read) plus comment search 'Astra' and 'GPT-6.3' since 2026-12-13 00:00 UTC. 23 positive (50900769, 50900744, 50900723, 50900705, 50900689, 50900684, 50900683, 50900518, 50900365, 50900362, 50900347, 50900456, 50899945, 50899969, 50900110, 50899808, 50899645, 50899402, 50899236, 50898267, 50895214, 50875425, 50871332), 5 mixed (50900696, 50899965, 50899863, 50890911, 50897742), 6 negative (50900750 usage limit; 50900467, 50900567, 50900063, 50900787, 50900354 criticism of the demo output). Not counted: second-hand reports (50900658, 50900187), questions, link lists, benchmark tables without own use, interface remarks about a third-party site, and comments that do not name the model. Five newly counted comments containing profanity, insults or a speculative allegation are not quoted. 12-17 update: 11 new first-hand opinions from Hacker News, 12-15..12-17: comment searches 'GPT-6.3' (28 hits, all read) and 'Astra' since 2026-12-15 00:00 UTC (windowed by day; partly truncated pages). 6 positive (50926248, 50910854, 50912364, 50912068, 50912341, 50930202), 3 negative (50901452, 50912388, 50920404), 2 mixed (50901230, 50917778). Not counted: benchmark and radiology-article discussion without own use, questions, second-hand reports, comments not naming the version, and pricing or strategy remarks. Three newly counted comments with profanity, an allegation of misconduct or an allegation about unsafe behaviour are not quoted. Reddit could not be read (blocked). 12-19 update: 4 new first-hand opinions from Hacker News, 12-17..12-18: comment search 'GPT-6.3' since 2026-12-17 05:00 UTC (8 hits, all read). 1 positive (50946222), 2 mixed (50934511, 50934089), 1 negative (50934146). Not counted: relayed posts (50942729, 50940276) and comments without own use. 12-21 update: 4 new first-hand opinions from Hacker News, 12-19..12-20: comment search 'GPT-6.3' since 2026-12-19 05:00 UTC (9 hits, all read) and 'astra'. 3 positive (50966066, 50980004, 50980254), 1 mixed (50979235). Not counted: second-hand remarks (50984129), benchmark authors' statement (50982986), comments without a verdict (50977541, 50975793, 50962019) and comments that do not name the version. One newly counted comment with an insult toward the model is not quoted. 01-01 update: 72 new first-hand opinions from Hacker News, 2026-12-26..2027-01-01: comment search 'astra 6.3' (search_by_date, read in two windows; comments from 12-21 to 12-25 not read). 48 positive, 13 negative, 8 mixed, 3 neutral; several comments by one author counted once. Not counted: recommendations without own use, benchmark remarks, and comments about other Astra versions. 8 newly counted comments with profanity, insults or allegations are not quoted.",
+   "date": "2027-01-01",
+   "method": "HN Algolia comment search within the launch thread (queries 'tried', 'codex', 'worse', 'my'); individual comments checked through the item API; mixed counted as 0.5 positive + 0.5 negative; the Artificial Analysis article thread and Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read; 12-15: HN Algolia comment search (search_by_date) from 2026-12-13 00:00 UTC and the full comment list of thread 50899404; comments already counted on 12-13 excluded; mixed counted as 0.5 positive + 0.5 negative; old sample merged at its original ratio; new quotes checked against the HN item API text; Reddit, linux.do, X, V2EX, Zhihu and GitHub issues not read in this update; 12-19: HN Algolia search_by_date comment search 'GPT-6.3'; old sample merged at its original ratio; 12-21: HN Algolia search_by_date comment search 'GPT-6.3' and 'astra'; 01-01: HN Algolia search_by_date comment search 'astra 6.3' since 2026-12-26 (12-21..12-25 not read); old sample merged at its original ratio",
+   "quotes_withheld": 18
   }
  ],
  "signals": [
@@ -5071,166 +5154,6 @@
    "note": "new and trending; more than 999% week over week, 20.4B tokens; not in top 10; data through 2026-12-11"
   },
   {
-   "model": "deepseek-v4.1-flash",
-   "signal": "openrouter_rank_week",
-   "value": 2,
-   "unit": "rank",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "weekly top models, data through 2026-12-28; listed as 'DeepSeek V4.1 Flash 1017'; separate listings 'DeepSeek V4.1 Flash 1214' (#1) and 'DeepSeek V4.1 Flash' (#4, 9.95T, -14%)"
-  },
-  {
-   "model": "deepseek-v4.1-flash",
-   "signal": "openrouter_tokens_week",
-   "value": 27.6,
-   "unit": "T tokens",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "-37% week over week"
-  },
-  {
-   "model": "hy4.1-flash",
-   "signal": "openrouter_rank_week",
-   "value": 3,
-   "unit": "rank",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "weekly top models, data through 2026-12-28; marked with an asterisk: BYOK traffic capped on a day in the period"
-  },
-  {
-   "model": "hy4.1-flash",
-   "signal": "openrouter_tokens_week",
-   "value": 18.2,
-   "unit": "T tokens",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "new this week"
-  },
-  {
-   "model": "gpt-6-luna",
-   "signal": "openrouter_rank_week",
-   "value": 5,
-   "unit": "rank",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "weekly top models, data through 2026-12-28"
-  },
-  {
-   "model": "gpt-6-luna",
-   "signal": "openrouter_tokens_week",
-   "value": 7.54,
-   "unit": "T tokens",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "-8% week over week"
-  },
-  {
-   "model": "glm-5.3-flash",
-   "signal": "openrouter_rank_week",
-   "value": 6,
-   "unit": "rank",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "weekly top models, data through 2026-12-28"
-  },
-  {
-   "model": "glm-5.3-flash",
-   "signal": "openrouter_tokens_week",
-   "value": 6.59,
-   "unit": "T tokens",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "-22% week over week"
-  },
-  {
-   "model": "muse-ember-1.1",
-   "signal": "openrouter_rank_week",
-   "value": 7,
-   "unit": "rank",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "weekly top models, data through 2026-12-28"
-  },
-  {
-   "model": "muse-ember-1.1",
-   "signal": "openrouter_tokens_week",
-   "value": 6.32,
-   "unit": "T tokens",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "+37% week over week"
-  },
-  {
-   "model": "kimi-k3.1-pro",
-   "signal": "openrouter_rank_week",
-   "value": 8,
-   "unit": "rank",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "weekly top models, data through 2026-12-28"
-  },
-  {
-   "model": "kimi-k3.1-pro",
-   "signal": "openrouter_tokens_week",
-   "value": 5.67,
-   "unit": "T tokens",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "+18% week over week"
-  },
-  {
-   "model": "claude-opus-5.5",
-   "signal": "openrouter_rank_week",
-   "value": 9,
-   "unit": "rank",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "weekly top models, data through 2026-12-28"
-  },
-  {
-   "model": "claude-opus-5.5",
-   "signal": "openrouter_tokens_week",
-   "value": 4.58,
-   "unit": "T tokens",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "-47% week over week"
-  },
-  {
-   "model": "nemotron-3.5-super-vl",
-   "signal": "openrouter_rank_week",
-   "value": 10,
-   "unit": "rank",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "weekly top models, data through 2026-12-28; listed as 'Nemotron 3.5 Super VL (free)'; free variant listing"
-  },
-  {
-   "model": "nemotron-3.5-super-vl",
-   "signal": "openrouter_tokens_week",
-   "value": 3.41,
-   "unit": "T tokens",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "-15% week over week"
-  },
-  {
    "model": "hy4.1-flash",
    "signal": "openrouter_trending_rank",
    "value": 1,
@@ -5251,16 +5174,6 @@
    "note": "new and trending; new this week, 1.53T tokens; data through 2026-12-28; not in top 10"
   },
   {
-   "model": "kimi-k3.2-flash",
-   "signal": "openrouter_trending_rank",
-   "value": 3,
-   "unit": "rank",
-   "date": "2026-12-29",
-   "source": "openrouter-rankings",
-   "url": "https://openrouter.ai/rankings",
-   "note": "new and trending; new this week, 969B tokens; data through 2026-12-28; not in top 10"
-  },
-  {
    "model": "claude-sonnet-5.6",
    "signal": "openrouter_trending_rank",
    "value": 4,
@@ -5269,6 +5182,176 @@
    "source": "openrouter-rankings",
    "url": "https://openrouter.ai/rankings",
    "note": "new and trending; new this week, 804B tokens; data through 2026-12-28; not in top 10"
+  },
+  {
+   "model": "deepseek-v4.1-flash",
+   "signal": "openrouter_rank_week",
+   "value": 2,
+   "unit": "rank",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "weekly top models, data through 2026-12-31; listed as 'DeepSeek V4.1 Flash 1017'; separate listings 'DeepSeek V4.1 Flash 1214' (#1, 128T, +16%) and 'DeepSeek V4.1 Flash' (#4, 8.92T, -20%)"
+  },
+  {
+   "model": "deepseek-v4.1-flash",
+   "signal": "openrouter_tokens_week",
+   "value": 26.2,
+   "unit": "T tokens",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "-22% week over week"
+  },
+  {
+   "model": "hy4.1-flash",
+   "signal": "openrouter_rank_week",
+   "value": 3,
+   "unit": "rank",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "weekly top models, data through 2026-12-31"
+  },
+  {
+   "model": "hy4.1-flash",
+   "signal": "openrouter_tokens_week",
+   "value": 25.7,
+   "unit": "T tokens",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "change >999% week over week"
+  },
+  {
+   "model": "gpt-6-luna",
+   "signal": "openrouter_rank_week",
+   "value": 5,
+   "unit": "rank",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "weekly top models, data through 2026-12-31"
+  },
+  {
+   "model": "gpt-6-luna",
+   "signal": "openrouter_tokens_week",
+   "value": 6.99,
+   "unit": "T tokens",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "-8% week over week"
+  },
+  {
+   "model": "glm-5.3-flash",
+   "signal": "openrouter_rank_week",
+   "value": 6,
+   "unit": "rank",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "weekly top models, data through 2026-12-31"
+  },
+  {
+   "model": "glm-5.3-flash",
+   "signal": "openrouter_tokens_week",
+   "value": 6.71,
+   "unit": "T tokens",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "-2% week over week"
+  },
+  {
+   "model": "kimi-k3.1-pro",
+   "signal": "openrouter_rank_week",
+   "value": 7,
+   "unit": "rank",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "weekly top models, data through 2026-12-31"
+  },
+  {
+   "model": "kimi-k3.1-pro",
+   "signal": "openrouter_tokens_week",
+   "value": 5.7,
+   "unit": "T tokens",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "+13% week over week"
+  },
+  {
+   "model": "muse-ember-1.1",
+   "signal": "openrouter_rank_week",
+   "value": 8,
+   "unit": "rank",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "weekly top models, data through 2026-12-31"
+  },
+  {
+   "model": "muse-ember-1.1",
+   "signal": "openrouter_tokens_week",
+   "value": 5.22,
+   "unit": "T tokens",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "-17% week over week"
+  },
+  {
+   "model": "minimax-m4",
+   "signal": "openrouter_rank_week",
+   "value": 9,
+   "unit": "rank",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "weekly top models, data through 2026-12-31"
+  },
+  {
+   "model": "minimax-m4",
+   "signal": "openrouter_tokens_week",
+   "value": 4.89,
+   "unit": "T tokens",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "new in top 10; +130% week over week"
+  },
+  {
+   "model": "claude-opus-5.5",
+   "signal": "openrouter_rank_week",
+   "value": 10,
+   "unit": "rank",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "weekly top models, data through 2026-12-31"
+  },
+  {
+   "model": "claude-opus-5.5",
+   "signal": "openrouter_tokens_week",
+   "value": 4.03,
+   "unit": "T tokens",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "-40% week over week"
+  },
+  {
+   "model": "kimi-k3.2-flash",
+   "signal": "openrouter_trending_rank",
+   "value": 1,
+   "unit": "rank",
+   "date": "2027-01-01",
+   "source": "openrouter-rankings",
+   "url": "https://openrouter.ai/rankings",
+   "note": "#1 on New & Trending, 3.15T tokens, marked new; not in weekly top 10; data through 2026-12-31"
   }
  ],
  "notes": [
@@ -6227,6 +6310,27 @@
    "pos": 0.28,
    "neg": 0.53,
    "n": 117
+  },
+  {
+   "date": "2027-01-01",
+   "model": "claude-opus-5.6",
+   "pos": 0.27,
+   "neg": 0.57,
+   "n": 173
+  },
+  {
+   "date": "2027-01-01",
+   "model": "claude-sonnet-5.6",
+   "pos": 0.57,
+   "neg": 0.23,
+   "n": 15
+  },
+  {
+   "date": "2027-01-01",
+   "model": "gpt-6.3-astra",
+   "pos": 0.73,
+   "neg": 0.25,
+   "n": 145
   }
  ]
 }

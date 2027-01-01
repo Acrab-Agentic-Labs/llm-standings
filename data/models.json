@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2027-01-01",
  "models": [
   {
    "id": "qwen3.8-27b",
@@ -3220,7 +3220,7 @@
    "line": "mid",
    "added_by": "import",
    "added": "2026-10-28",
-   "note": "Diffusion LLM from Inception, announced 2026-10-19 ('Diffusion at Scale: Introducing Mercury 3'). Inception's model documentation listed $0.20 / $0.70 per 1M input / output tokens (cached input $0.02), 50% off at launch ($0.10 / $0.35), and a 1M-token context window for chat; API id mercury-3. Weights are not public. Inception's wind-down notice (docs.inceptionlabs.ai) says the Mercury API and platform stay available through 2026-12-28, after which API requests are no longer served and access to submitted data ends; on 2026-12-29 the notice was unchanged and no confirmation of the shutdown had been published. OpenRouter lists no provider for the model since 2026-11-08."
+   "note": "Diffusion LLM from Inception, announced 2026-10-19 ('Diffusion at Scale: Introducing Mercury 3'). Inception's model documentation listed $0.20 / $0.70 per 1M input / output tokens (cached input $0.02), 50% off at launch ($0.10 / $0.35), and a 1M-token context window for chat; API id mercury-3. Weights are not public. Inception's wind-down notice (docs.inceptionlabs.ai) says the Mercury API and platform stay available through 2026-12-28, after which API requests are no longer served; on 2027-01-01 the banner was unchanged and no confirmation of the shutdown had been published. Vercel AI Gateway marks the Inception provider 'Going away Dec 28, 2026'."
   },
   {
    "family": "Solar Mini 4",
@@ -3247,7 +3247,8 @@
    ],
    "line": "small",
    "added_by": "import",
-   "added": "2026-10-28"
+   "added": "2026-10-28",
+   "note": "Upstage's changelog (2026-12-03) set full deprecation of solar-mini-4-260922 for 2026-12-30 (KST) and routes the solar-mini-4 alias to Solar Mini 4.5; Upstage's API pricing page (read 2026-12-31) now lists 'End of service on 2027-01-04 (KST)'. OpenRouter still listed Upstage as provider on 2027-01-01."
   },
   {
    "family": "K2 Horizon 375B A23B",
